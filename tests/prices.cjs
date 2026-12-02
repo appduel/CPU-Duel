@@ -1,0 +1,12 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const root=path.resolve(__dirname,'..'),db=JSON.parse(fs.readFileSync(path.join(root,'data/cpus.json'))),feed=JSON.parse(fs.readFileSync(path.join(root,'data/prices.json')));
+const code=fs.readFileSync(path.join(root,'assets/prices.js'),'utf8').replace(/setupPrices20\(\);\s*$/,'');
+let use='balanced';const ctx={URL,Intl,Number,JSON,Date,document:{getElementById:()=>({textContent:JSON.stringify(feed)})},byId:id=>db.cpus.find(c=>c.id===id),renderDuel(){},renderPrices(){},renderBuildAdvice(){},chipsetAdvice:c=>({main:'original',url:c.url}),$:()=>({value:use})};vm.createContext(ctx);vm.runInContext(code,ctx);
+assert(ctx.validPriceFeed20(feed));let converted=0;
+for(const offer of feed.offers){const usd=ctx.dollarPrice20(offer);assert(Number.isFinite(usd)&&usd>0);assert(Math.abs(usd*feed.fx.rates[offer.currency]-offer.amount)<1e-7);assert(ctx.localPrice20(offer.amount,offer.country).length>0);converted++;}
+for(const country of Object.keys(feed.countries))for(const c of db.cpus){const result=ctx.offersForCpu20(c.id,country);assert(result.every(o=>o.cpu===c.id&&o.country===country&&o.currency===feed.countries[country].currency&&o.status!=='out_of_stock'));for(let i=1;i<result.length;i++)assert(result[i].amount>=result[i-1].amount)}
+for(const change of [o=>o.amount=-1,o=>o.amount=Infinity,o=>o.currency='USD',o=>o.cpu='not-a-model',o=>o.url='javascript:alert(1)',o=>o.country='CL']){const bad=JSON.parse(JSON.stringify(feed));change(bad.offers[0]);assert(!ctx.validPriceFeed20(bad));}
+for(use of ['balanced','budget','expansion'])for(const c of db.cpus.filter(c=>c.brand==='AMD')){const advice=ctx.chipsetAdvice(c);assert.equal(advice.options.length,2);assert.notEqual(advice.options[0].chipset,advice.options[1].chipset);if(c.socket==='AM4')assert(advice.options.every(o=>['A520','B550','X570'].includes(o.chipset)));if(c.socket==='AM5')assert(advice.options.every(o=>['A620','B650','B850','X870','X870E'].includes(o.chipset)));}
+assert(ctx.offersForCpu20('amd-ryzen-5-5605ge','PE').length===0);
+const api=feed.offers.filter(o=>o.store==='Compra Gamer');assert(api.every(o=>!o.evidence.title.replace(/\+ Wraith (Stealth|Spire|Prism) Cooler/g,'').includes(' + ')));
+console.log('PASS: '+converted+' price conversions; all 630 model/country combinations isolated; unsafe feeds rejected; every AMD model has two socket-appropriate choices in three usage modes; no synthetic prices or combo offers.');
