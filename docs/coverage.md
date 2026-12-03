@@ -21,7 +21,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 9 9950X3D | 31 | 17 | 0 | 8 | 13 | 2 | PE, AR |
 | Ryzen 9 9950X | 68 | 29 | 0 | 12 | 15 | 5 | PE, AR |
 | Ryzen 9 9900X3D | 35 | 17 | 0 | 8 | 13 | 1 | AR |
-| Ryzen 9 9900X | 50 | 25 | 0 | 12 | 15 | 1 | PE |
+| Ryzen 9 9900X | 50 | 25 | 0 | 12 | 15 | 1 | PE, AR |
 | Ryzen 7 9800X3D | 86 | 39 | 0 | 12 | 20 | 3 | PE, MX, AR, BR |
 | Ryzen 7 9700X | 65 | 29 | 0 | 12 | 18 | 1 | PE, MX, AR |
 | Ryzen 5 9600X | 59 | 25 | 0 | 12 | 15 | 1 | PE, MX, AR |

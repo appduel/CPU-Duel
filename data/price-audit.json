@@ -1,6 +1,26 @@
 {
-  "runAt": "2026-12-03T00:10:11.048141+00:00",
+  "runAt": "2026-12-03T00:59:59.649325+00:00",
   "checked": [
+    {
+      "url": "https://compragamer.com/producto/14664",
+      "result": "not_verified",
+      "retainedDate": "2026-12-03"
+    },
+    {
+      "url": "https://compragamer.com/producto/15238",
+      "result": "not_verified",
+      "retainedDate": "2026-12-03"
+    },
+    {
+      "url": "https://compragamer.com/producto/16540",
+      "result": "not_verified",
+      "retainedDate": "2026-12-03"
+    },
+    {
+      "url": "https://compragamer.com/producto/16835",
+      "result": "not_verified",
+      "retainedDate": "2026-12-03"
+    },
     {
       "url": "https://compragamer.com/producto/12369",
       "result": "verified",
@@ -107,11 +127,6 @@
       "date": "2026-12-03"
     },
     {
-      "url": "https://compragamer.com/producto/14664",
-      "result": "verified",
-      "date": "2026-12-03"
-    },
-    {
       "url": "https://compragamer.com/producto/15206",
       "result": "verified",
       "date": "2026-12-03"
@@ -123,11 +138,6 @@
     },
     {
       "url": "https://compragamer.com/producto/15236",
-      "result": "verified",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://compragamer.com/producto/15238",
       "result": "verified",
       "date": "2026-12-03"
     },
@@ -182,6 +192,11 @@
       "date": "2026-12-03"
     },
     {
+      "url": "https://compragamer.com/producto/16038",
+      "result": "verified",
+      "date": "2026-12-03"
+    },
+    {
       "url": "https://compragamer.com/producto/16099",
       "result": "verified",
       "date": "2026-12-03"
@@ -202,22 +217,12 @@
       "date": "2026-12-03"
     },
     {
-      "url": "https://compragamer.com/producto/16540",
-      "result": "verified",
-      "date": "2026-12-03"
-    },
-    {
       "url": "https://compragamer.com/producto/16708",
       "result": "verified",
       "date": "2026-12-03"
     },
     {
       "url": "https://compragamer.com/producto/16757",
-      "result": "verified",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://compragamer.com/producto/16835",
       "result": "verified",
       "date": "2026-12-03"
     },
@@ -420,15 +425,15 @@
     },
     {
       "url": "https://www.kabum.com.br/produto/523518/processador-amd-ryzen-5-5600gt-4-6ghz-cache-19mb-am4-6-nucleos-12-threads-placa-de-video-com-cooler-100-100001488",
-      "result": "not_verified",
-      "reason": "HTTP Error 403: Forbidden",
-      "retainedDate": "2026-12-02"
+      "result": "verified",
+      "reason": null,
+      "retainedDate": null
     },
     {
       "url": "https://www.kabum.com.br/produto/662405/processador-amd-ryzen-7-9800x3d-4-7ghz-5-2ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100001084wof",
-      "result": "not_verified",
-      "reason": "HTTP Error 403: Forbidden",
-      "retainedDate": "2026-12-02"
+      "result": "verified",
+      "reason": null,
+      "retainedDate": null
     },
     {
       "url": "https://www.terabyteshop.com.br/produto/27611/processador-intel-core-i5-14400-35-ghz-47ghz-turbo-14-geracao-10-cores-16-threads-lga-1700-bx8071514400",
@@ -438,9 +443,9 @@
     },
     {
       "url": "https://www.kabum.com.br/produto/497579/processador-intel-core-i5-14600kf-3-5ghz-5-3-ghz-max-turbo-cache-24mb-14-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071514600kf",
-      "result": "not_verified",
-      "reason": "HTTP Error 403: Forbidden",
-      "retainedDate": "2026-12-02"
+      "result": "verified",
+      "reason": null,
+      "retainedDate": null
     },
     {
       "url": "https://www.terabyteshop.com.br/produto/27110/processador-intel-core-i7-14700-34-ghz-54ghz-turbo-14-geracao-20-cores-28-threads-lga-1700-bx8071514700",
@@ -475,8 +480,8 @@
     {
       "url": "https://www.winpy.cl/venta/procesador-amd-ryzen-5-8600g-am5-6-cores-12-hilos-4-3-5-0ghz-16mb-cache/",
       "result": "not_verified",
-      "reason": "HTTP Error 403: Forbidden",
-      "retainedDate": "2026-12-02"
+      "reason": "No hay un único producto exacto en los metadatos",
+      "retainedDate": "2026-12-03"
     },
     {
       "url": "https://www.spdigital.cl/procesador-amd-ryzen-7-7700x3d-socket-am5-4-ghz45-ghz-8core16hilos-amd-radeon-graphics/",
@@ -493,7 +498,7 @@
     {
       "url": "https://www.winpy.cl/venta/procesador-amd-ryzen-7-8700g-am5-8-cores-16-hilos-4-2-5-1ghz-16mb-de-cache-l3/",
       "result": "not_verified",
-      "reason": "HTTP Error 403: Forbidden",
+      "reason": "No hay un único producto exacto en los metadatos",
       "retainedDate": "2026-12-02"
     },
     {
@@ -560,7 +565,7 @@
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-AMD-Ryzen-7-5800XT-Socket-AM4-4-80GHz-8-Nucleos-36MB-Cache-No-incluye-Disipador.html",
       "result": "not_verified",
       "reason": "No hay un único producto exacto en los metadatos",
-      "retainedDate": "2026-12-02"
+      "retainedDate": "2026-12-03"
     },
     {
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-AMD-Ryzen-7-7700-con-AMD-Radeon-Graphics-Socket-AM5-5GHz-8-Nucleos-32MB-Cache-Incluye-Disipador-2.html",
@@ -864,9 +869,9 @@
     },
     {
       "url": "https://crishardwarestore.com.pe/p/intel-core-i9-12900kf/",
-      "result": "verified",
-      "reason": null,
-      "retainedDate": null
+      "result": "not_verified",
+      "reason": "HTTP Error 404: Not Found",
+      "retainedDate": "2026-12-03"
     },
     {
       "url": "https://crishardwarestore.com.pe/p/intel-core-i9-14900k/",
@@ -903,6 +908,30 @@
       "result": "verified",
       "reason": null,
       "retainedDate": null
+    },
+    {
+      "url": "https://www.winpy.cl/venta/procesador-intel-core-i3-12100f-alder-lake-lga1700-4-cores-8-hilos-3-30-4-30-ghz-sin-video/",
+      "result": "not_verified",
+      "reason": "No hay un único producto exacto en los metadatos",
+      "retainedDate": "2026-12-03"
+    },
+    {
+      "url": "https://www.winpy.cl/venta/procesador-intel-core-ultra-5-245k-lga1851-3-6-5-2-ghz-6-p-cores-8-e-cores-24mb-cache/",
+      "result": "not_verified",
+      "reason": "No hay un único producto exacto en los metadatos",
+      "retainedDate": "2026-12-03"
+    },
+    {
+      "url": "https://www.kabum.com.br/produto/520365/processador-amd-ryzen-5-8600g-4-3-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001237box",
+      "result": "verified",
+      "reason": null,
+      "retainedDate": null
+    },
+    {
+      "url": "https://www.spdigital.cl/procesador-amd-ryzen-5-8600g/",
+      "result": "not_verified",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "retainedDate": "2026-12-03"
     }
   ],
   "errors": []

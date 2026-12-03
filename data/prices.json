@@ -400,20 +400,19 @@
       "cpu": "amd-ryzen-5-5600gt",
       "country": "BR",
       "currency": "BRL",
-      "amount": 1679.99,
+      "amount": 1879.99,
       "store": "KaBuM!",
       "url": "https://www.kabum.com.br/produto/523518/processador-amd-ryzen-5-5600gt-4-6ghz-cache-19mb-am4-6-nucleos-12-threads-placa-de-video-com-cooler-100-100001488",
-      "payment": "Al contado con PIX",
+      "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
-      "status": "listed",
-      "checkedAt": "2026-12-02",
+      "status": "in_stock",
+      "checkedAt": "2026-12-03",
       "shippingIncluded": false,
       "evidence": {
         "title": "Processador AMD Ryzen 5 5600GT, 3.6GHz (4.6GHz Turbo), Cache 19MB, 6 Núcleos, Vídeo Integrado Radeon, AM4 - 100-100001488BOX",
         "sourceUrl": "https://www.kabum.com.br/produto/523518/processador-amd-ryzen-5-5600gt-4-6ghz-cache-19mb-am4-6-nucleos-12-threads-placa-de-video-com-cooler-100-100001488",
-        "retrievedAt": "2026-12-02",
-        "method": "Ficha pública del producto; precio individual e impuestos según publicación.",
-        "sourceCrawl": "2 days ago"
+        "retrievedAt": "2026-12-03",
+        "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
     {
@@ -421,20 +420,19 @@
       "cpu": "amd-ryzen-7-9800x3d",
       "country": "BR",
       "currency": "BRL",
-      "amount": 2299.99,
+      "amount": 2399.99,
       "store": "KaBuM!",
       "url": "https://www.kabum.com.br/produto/662405/processador-amd-ryzen-7-9800x3d-4-7ghz-5-2ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100001084wof",
-      "payment": "Al contado con PIX",
+      "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
-      "status": "listed",
-      "checkedAt": "2026-12-02",
+      "status": "in_stock",
+      "checkedAt": "2026-12-03",
       "shippingIncluded": false,
       "evidence": {
         "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Max Turbo), Cache 104MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100001084WOF",
         "sourceUrl": "https://www.kabum.com.br/produto/662405/processador-amd-ryzen-7-9800x3d-4-7ghz-5-2ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100001084wof",
-        "retrievedAt": "2026-12-02",
-        "method": "Ficha pública del producto; precio individual e impuestos según publicación.",
-        "sourceCrawl": "3 days ago"
+        "retrievedAt": "2026-12-03",
+        "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
     {
@@ -466,17 +464,16 @@
       "amount": 1199.99,
       "store": "KaBuM!",
       "url": "https://www.kabum.com.br/produto/497579/processador-intel-core-i5-14600kf-3-5ghz-5-3-ghz-max-turbo-cache-24mb-14-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071514600kf",
-      "payment": "Al contado con PIX",
+      "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
-      "status": "listed",
-      "checkedAt": "2026-12-02",
+      "status": "in_stock",
+      "checkedAt": "2026-12-03",
       "shippingIncluded": false,
       "evidence": {
         "title": "Processador Intel Core i5-14600KF, 3.5GHz (5.3 GHz Max Turbo), Cache 24MB, 14 Núcleos, 20 Threads, LGA 1700, Sem Vídeo Integrado - BX8071514600KF",
         "sourceUrl": "https://www.kabum.com.br/produto/497579/processador-intel-core-i5-14600kf-3-5ghz-5-3-ghz-max-turbo-cache-24mb-14-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071514600kf",
-        "retrievedAt": "2026-12-02",
-        "method": "Ficha pública del producto; precio individual e impuestos según publicación.",
-        "sourceCrawl": "3 days ago"
+        "retrievedAt": "2026-12-03",
+        "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
     {
@@ -904,7 +901,7 @@
       "cpu": "amd-ryzen-7-7700",
       "country": "MX",
       "currency": "MXN",
-      "amount": 6039.0,
+      "amount": 6049.0,
       "store": "Cyberpuerta",
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-AMD-Ryzen-7-7700-con-AMD-Radeon-Graphics-Socket-AM5-5GHz-8-Nucleos-32MB-Cache-Incluye-Disipador-2.html",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
@@ -1132,7 +1129,7 @@
       "cpu": "intel-core-i7-12700f",
       "country": "MX",
       "currency": "MXN",
-      "amount": 6869.0,
+      "amount": 6889.0,
       "store": "Cyberpuerta",
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-Intel-Core-i7-12700F-LGA-1700-4-90GHz-12-Nucleos-25MB-Cache-Incluye-Disipador-12va-Generacion-Alder-Lake.html",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
@@ -1194,7 +1191,7 @@
       "cpu": "intel-core-i9-12900k",
       "country": "MX",
       "currency": "MXN",
-      "amount": 9759.0,
+      "amount": 9779.0,
       "store": "Cyberpuerta",
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-Intel-Core-i9-12900K-con-Intel-UHD-Graphics-770-LGA-1700-5-20GHz-16-Nucleos-30MB-Cache-No-incluye-Disipador-12va-Generacion-Alder-Lake.html",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
@@ -1214,7 +1211,7 @@
       "cpu": "intel-core-i9-12900kf",
       "country": "MX",
       "currency": "MXN",
-      "amount": 8889.0,
+      "amount": 8899.0,
       "store": "Cyberpuerta",
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-Intel-Core-i9-12900KF-LGA-1700-5-20GHz-16-Nucleos-30MB-Cache-No-incluye-Disipador-12va-Generacion-Alder-Lake.html",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
@@ -1318,7 +1315,7 @@
       "cpu": "intel-core-ultra-9-285",
       "country": "MX",
       "currency": "MXN",
-      "amount": 14869.0,
+      "amount": 14889.0,
       "store": "Cyberpuerta",
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-Intel-Core-Ultra-9-285-con-Intel-Graphics-LGA-1851-5-6GHz-24-Nucleos-36MB-Cache-Incluye-Disipador-Ultra-Series-2-Arrow-Lake.html",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
@@ -2061,6 +2058,169 @@
       }
     },
     {
+      "id": "5354c08f8ce19bdf",
+      "cpu": "amd-ryzen-7-7800x3d",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 729900,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14664",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "out_of_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 7800X3D 5.0GHz Turbo AM5 - No incluye cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-03",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "65496b841b7ad5be",
+      "cpu": "intel-core-i9-14900kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 964500,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15238",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "out_of_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 14900KF 6.0GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-03",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "4c128b0dc079a964",
+      "cpu": "amd-ryzen-5-5600xt",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 295900,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16540",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "out_of_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 5600XT 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-03",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "c8b488f99b4883c4",
+      "cpu": "intel-core-ultra-7-265kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 590100,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16835",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "out_of_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 7 265KF 5.5Ghz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-03",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "a9e1f1ab9bda5659",
+      "cpu": "intel-core-i3-12100f",
+      "country": "CL",
+      "currency": "CLP",
+      "amount": 110656,
+      "store": "Winpy",
+      "url": "https://www.winpy.cl/venta/procesador-intel-core-i3-12100f-alder-lake-lga1700-4-cores-8-hilos-3-30-4-30-ghz-sin-video/",
+      "payment": "Transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i3-12100F Alder Lake",
+        "sourceUrl": "https://www.winpy.cl/venta/procesador-intel-core-i3-12100f-alder-lake-lga1700-4-cores-8-hilos-3-30-4-30-ghz-sin-video/",
+        "retrievedAt": "2026-12-03",
+        "method": "Ficha primaria indexada: precio de producto, modelo exacto y modalidad; no productos relacionados.",
+        "sourceCrawl": "La fecha de consulta no garantiza el instante de actualización de la tienda."
+      }
+    },
+    {
+      "id": "260802ca68787e0a",
+      "cpu": "intel-core-ultra-5-245k",
+      "country": "CL",
+      "currency": "CLP",
+      "amount": 232256,
+      "store": "Winpy",
+      "url": "https://www.winpy.cl/venta/procesador-intel-core-ultra-5-245k-lga1851-3-6-5-2-ghz-6-p-cores-8-e-cores-24mb-cache/",
+      "payment": "Transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 5 245K",
+        "sourceUrl": "https://www.winpy.cl/venta/procesador-intel-core-ultra-5-245k-lga1851-3-6-5-2-ghz-6-p-cores-8-e-cores-24mb-cache/",
+        "retrievedAt": "2026-12-03",
+        "method": "Ficha primaria indexada: precio de producto, modelo exacto y modalidad; no productos relacionados.",
+        "sourceCrawl": "La fecha de consulta no garantiza el instante de actualización de la tienda."
+      }
+    },
+    {
+      "id": "f7770932315351c7",
+      "cpu": "amd-ryzen-5-8600g",
+      "country": "BR",
+      "currency": "BRL",
+      "amount": 1512.09,
+      "store": "KaBuM!",
+      "url": "https://www.kabum.com.br/produto/520365/processador-amd-ryzen-5-8600g-4-3-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001237box",
+      "payment": "Precio estructurado; confirma modalidad en la tienda",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Processador AMD Ryzen 5 8600G, 4.3 GHz (5.0GHz Max Turbo), Cache 22MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo Integrado - 100-100001237BOX",
+        "sourceUrl": "https://www.kabum.com.br/produto/520365/processador-amd-ryzen-5-8600g-4-3-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001237box",
+        "retrievedAt": "2026-12-03",
+        "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
+      }
+    },
+    {
+      "id": "ffe0f97111999b5b",
+      "cpu": "amd-ryzen-5-8600g",
+      "country": "CL",
+      "currency": "CLP",
+      "amount": 199990,
+      "store": "SP Digital",
+      "url": "https://www.spdigital.cl/procesador-amd-ryzen-5-8600g/",
+      "payment": "Transferencia",
+      "condition": "Producto individual",
+      "status": "listed",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 8600G",
+        "sourceUrl": "https://www.spdigital.cl/procesador-amd-ryzen-5-8600g/",
+        "retrievedAt": "2026-12-03",
+        "method": "Ficha primaria indexada: precio de producto, modelo exacto y modalidad; no productos relacionados.",
+        "sourceCrawl": "La fecha de consulta no garantiza el instante de actualización de la tienda."
+      }
+    },
+    {
       "id": "a3999a2b6b5275e4",
       "cpu": "amd-ryzen-7-5700g",
       "country": "AR",
@@ -2481,26 +2641,6 @@
       }
     },
     {
-      "id": "5354c08f8ce19bdf",
-      "cpu": "amd-ryzen-7-7800x3d",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 729900,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14664",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "out_of_stock",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 7800X3D 5.0GHz Turbo AM5 - No incluye cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-03",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
       "id": "60e4452c96caf7d1",
       "cpu": "amd-ryzen-5-8600g",
       "country": "AR",
@@ -2555,26 +2695,6 @@
       "shippingIncluded": false,
       "evidence": {
         "title": "Procesador Intel Core i7 14700F 5.4GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-03",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "65496b841b7ad5be",
-      "cpu": "intel-core-i9-14900kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 964500,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15238",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "out_of_stock",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 14900KF 6.0GHz Turbo Socket 1700 Raptor Lake",
         "sourceUrl": "https://static.compragamer.com/productos",
         "retrievedAt": "2026-12-03",
         "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
@@ -2781,6 +2901,26 @@
       }
     },
     {
+      "id": "a1c15ad14db4905f",
+      "cpu": "amd-ryzen-9-9900x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 793550,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16038",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-03",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 9900X 5.6GHz Turbo AM5 - No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-03",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
       "id": "ed3e150063d226e6",
       "cpu": "amd-ryzen-5-9600x",
       "country": "AR",
@@ -2861,26 +3001,6 @@
       }
     },
     {
-      "id": "4c128b0dc079a964",
-      "cpu": "amd-ryzen-5-5600xt",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 295900,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16540",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "out_of_stock",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 5600XT 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-03",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
       "id": "f5b83d14aff8f06a",
       "cpu": "amd-ryzen-7-9800x3d",
       "country": "AR",
@@ -2915,26 +3035,6 @@
       "shippingIncluded": false,
       "evidence": {
         "title": "Procesador AMD Ryzen 5 5600T 4.5GHz Turbo AM4 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-03",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "c8b488f99b4883c4",
-      "cpu": "intel-core-ultra-7-265kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 590100,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16835",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "out_of_stock",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 7 265KF 5.5Ghz Turbo Socket 1851 Arrow Lake",
         "sourceUrl": "https://static.compragamer.com/productos",
         "retrievedAt": "2026-12-03",
         "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
@@ -3318,90 +3418,6 @@
         "sourceUrl": "https://static.compragamer.com/productos",
         "retrievedAt": "2026-12-03",
         "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "a9e1f1ab9bda5659",
-      "cpu": "intel-core-i3-12100f",
-      "country": "CL",
-      "currency": "CLP",
-      "amount": 110656,
-      "store": "Winpy",
-      "url": "https://www.winpy.cl/venta/procesador-intel-core-i3-12100f-alder-lake-lga1700-4-cores-8-hilos-3-30-4-30-ghz-sin-video/",
-      "payment": "Transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i3-12100F Alder Lake",
-        "sourceUrl": "https://www.winpy.cl/venta/procesador-intel-core-i3-12100f-alder-lake-lga1700-4-cores-8-hilos-3-30-4-30-ghz-sin-video/",
-        "retrievedAt": "2026-12-03",
-        "method": "Ficha primaria indexada: precio de producto, modelo exacto y modalidad; no productos relacionados.",
-        "sourceCrawl": "La fecha de consulta no garantiza el instante de actualización de la tienda."
-      }
-    },
-    {
-      "id": "260802ca68787e0a",
-      "cpu": "intel-core-ultra-5-245k",
-      "country": "CL",
-      "currency": "CLP",
-      "amount": 232256,
-      "store": "Winpy",
-      "url": "https://www.winpy.cl/venta/procesador-intel-core-ultra-5-245k-lga1851-3-6-5-2-ghz-6-p-cores-8-e-cores-24mb-cache/",
-      "payment": "Transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 5 245K",
-        "sourceUrl": "https://www.winpy.cl/venta/procesador-intel-core-ultra-5-245k-lga1851-3-6-5-2-ghz-6-p-cores-8-e-cores-24mb-cache/",
-        "retrievedAt": "2026-12-03",
-        "method": "Ficha primaria indexada: precio de producto, modelo exacto y modalidad; no productos relacionados.",
-        "sourceCrawl": "La fecha de consulta no garantiza el instante de actualización de la tienda."
-      }
-    },
-    {
-      "id": "f7770932315351c7",
-      "cpu": "amd-ryzen-5-8600g",
-      "country": "BR",
-      "currency": "BRL",
-      "amount": 969.99,
-      "store": "KaBuM!",
-      "url": "https://www.kabum.com.br/produto/520365/processador-amd-ryzen-5-8600g-4-3-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001237box",
-      "payment": "Al contado con PIX",
-      "condition": "Producto individual",
-      "status": "listed",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Processador AMD Ryzen 5 8600G",
-        "sourceUrl": "https://www.kabum.com.br/produto/520365/processador-amd-ryzen-5-8600g-4-3-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001237box",
-        "retrievedAt": "2026-12-03",
-        "method": "Ficha primaria indexada: precio de producto, modelo exacto y modalidad; no productos relacionados.",
-        "sourceCrawl": "La fecha de consulta no garantiza el instante de actualización de la tienda."
-      }
-    },
-    {
-      "id": "ffe0f97111999b5b",
-      "cpu": "amd-ryzen-5-8600g",
-      "country": "CL",
-      "currency": "CLP",
-      "amount": 199990,
-      "store": "SP Digital",
-      "url": "https://www.spdigital.cl/procesador-amd-ryzen-5-8600g/",
-      "payment": "Transferencia",
-      "condition": "Producto individual",
-      "status": "listed",
-      "checkedAt": "2026-12-03",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 8600G",
-        "sourceUrl": "https://www.spdigital.cl/procesador-amd-ryzen-5-8600g/",
-        "retrievedAt": "2026-12-03",
-        "method": "Ficha primaria indexada: precio de producto, modelo exacto y modalidad; no productos relacionados.",
-        "sourceCrawl": "La fecha de consulta no garantiza el instante de actualización de la tienda."
       }
     }
   ]
