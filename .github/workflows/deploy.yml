@@ -1,0 +1,59 @@
+name: CPU Duel prices and Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '30 0 * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: cpu-duel-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        if: github.event.repository.private == false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh exact-model prices on scheduled or manual runs
+        if: github.event_name != 'push'
+        run: python scripts/update_prices.py
+      - run: python scripts/audit_data.py && python scripts/build.py
+      - run: python scripts/validate.py && python tests/test_price_updater.py
+      - run: node tests/prices.cjs && node tests/offline.cjs && node tests/performance.cjs
+      - name: Preserve refreshed catalogue and audit
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'CPU Duel updater'
+          git config user.email 'actions@users.noreply.github.com'
+          git add data/prices.json data/price-audit.json data/coverage.json docs/coverage.md docs/price-coverage.json index.html sw.js
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualizar precios verificados y conservar fechas pendientes'
+            git push origin HEAD:main
+          fi
+      - name: Include the signed installable APK
+        run: |
+          mkdir -p dist/downloads
+          cp downloads/CPU-Duel.apk dist/downloads/CPU-Duel.apk
+          cp downloads/SHA256SUMS.txt dist/downloads/SHA256SUMS.txt
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event.repository.private == false
+        with:
+          path: dist
+      - name: Publish web and APK
+        if: github.event.repository.private == false
+        id: deployment
+        uses: actions/deploy-pages@v4

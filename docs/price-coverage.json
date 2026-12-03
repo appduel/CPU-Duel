@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02",
+  "updated": "2026-12-03",
   "countries": {
     "PE": {
       "offers": 36,
@@ -10,17 +10,16 @@
       "models": 29
     },
     "AR": {
-      "offers": 76,
-      "models": 63
+      "offers": 75,
+      "models": 62
     },
     "BR": {
-      "offers": 9,
-      "models": 9
+      "offers": 10,
+      "models": 10
     },
     "CL": {
-      "offers": 6,
-      "models": 5
+      "offers": 9,
+      "models": 7
     }
-  },
-  "excludedRule": "No kits, no PC completas, no cuotas, no importes sin impuestos, no sustitución de variante; agotados fuera de ofertas utilizables."
+  }
 }

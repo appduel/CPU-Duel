@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "app": "CPU Duel",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "method": "Se distinguen pruebas de laboratorio, índices sintéticos y resultados públicos de equipos distintos. Los porcentajes requieren el mismo banco, versión y prueba. No se infieren datos ausentes ni resultados de variantes parecidas. Las especificaciones TDP/PBP no se presentan como consumo medido.",
   "cpus": [
     {
@@ -2662,7 +2662,13 @@
         "date": "2026-12-01",
         "benchmarkVersion": "PerformanceTest V10"
       },
-      "highLoad": null
+      "highLoad": {
+        "watts": 174.0,
+        "test": "Cinebench 2024 · Pico durante 10 minutos",
+        "source": "mogalabo-265f-2026",
+        "scope": "CPU package · HWiNFO",
+        "metric": "maximumObserved"
+      }
     },
     {
       "id": "intel-core-ultra-7-265",
@@ -7342,6 +7348,56 @@
       "published": "2026-08-17",
       "consulted": "2026-12-02",
       "methodology": "Resultados originales del mismo ensayo, perfil y fecha. Solo filas sin ajustes OC/Curve Optimizer/TBOC. Los percentiles 1% y 0,1% no se etiquetan como mínimos absolutos."
+    },
+    {
+      "id": "nbc-alder-raptor-2023",
+      "publisher": "Notebookcheck",
+      "language": "en",
+      "url": "https://www.notebookcheck.net/Intel-Alder-Lake-and-Raptor-Lake-compared-What-makes-the-smaller-processors-so-interesting.702776.0.html",
+      "title": "Alder Lake y Raptor Lake · modelos sin K y Core i5-12400F",
+      "published": "2023-03-23",
+      "consulted": "2026-12-03",
+      "methodology": "Asus ROG Maximus Z690 Hero BIOS 2204, DDR5-5200 2×16 GB, RTX 4090, Windows 11 22H2; límites de potencia desactivados. Solo se importan filas propias sin enlaces a equipos de otras reseñas; no equivalen a configuración Intel de fábrica."
+    },
+    {
+      "id": "mogalabo-265f-2026",
+      "publisher": "Mogalabo",
+      "language": "ja",
+      "url": "https://mogalabo-gaming.jp/core-ultra-7-265f/",
+      "title": "Core Ultra 7 265F · juegos, Blender y codificación AviUtl",
+      "published": "2026-10-26",
+      "consulted": "2026-12-03",
+      "methodology": "RX 9070 XT, DDR5-4800 2×16 GB, Windows 11 24H2; Intel 265F a valores por defecto. Configuración de memoria de las otras plataformas no detallada. Se excluyen Shadows (DLSS sobre Radeon), los títulos con generación de cuadros y el promedio mixto. Potencia CPU registrada con HWiNFO durante 10 minutos de Cinebench 2024; no equivale a consumo total del PC."
+    },
+    {
+      "id": "blender-open-cda79106-483f-48c6-b6d7-0d6dbe25c9b5",
+      "publisher": "Blender Open Data",
+      "language": "en",
+      "url": "https://opendata.blender.org/benchmarks/cda79106-483f-48c6-b6d7-0d6dbe25c9b5/",
+      "title": "Blender 4.5.0 · resultado individual de amd-ryzen-5-5600gt",
+      "published": "2026-05-10",
+      "consulted": "2026-12-03",
+      "methodology": "Resultado comunitario individual, CPU, Linux, Blender 4.5.0; puntuación total de escenas en muestras/min. Consultado mediante índice público de la ficha oficial. No es una media ni un laboratorio compartido; no se calcula ventaja frente a otro equipo."
+    },
+    {
+      "id": "blender-open-67523945-db17-46ec-ae62-dd06feb62d86",
+      "publisher": "Blender Open Data",
+      "language": "en",
+      "url": "https://opendata.blender.org/benchmarks/67523945-db17-46ec-ae62-dd06feb62d86/",
+      "title": "Blender 5.1.1 · resultado individual de amd-ryzen-5-5600gt",
+      "published": "2026-05-24",
+      "consulted": "2026-12-03",
+      "methodology": "Resultado comunitario individual, CPU, Windows, Blender 5.1.1; puntuación total de escenas en muestras/min. Consultado mediante índice público de la ficha oficial. No es una media ni un laboratorio compartido; no se calcula ventaja frente a otro equipo."
+    },
+    {
+      "id": "blender-open-34c277cc-9a20-4b0b-b8b5-8c9bc122039f",
+      "publisher": "Blender Open Data",
+      "language": "en",
+      "url": "https://opendata.blender.org/benchmarks/34c277cc-9a20-4b0b-b8b5-8c9bc122039f/",
+      "title": "Blender 4.3.0 · resultado individual de amd-ryzen-7-5800xt",
+      "published": "2026-06-04",
+      "consulted": "2026-12-03",
+      "methodology": "Resultado comunitario individual, CPU, Linux, Blender 4.3.0; puntuación total de escenas en muestras/min. Consultado mediante índice público de la ficha oficial. No es una media ni un laboratorio compartido; no se calcula ventaja frente a otro equipo."
     }
   ],
   "benchmarks": [
@@ -35219,6 +35275,1801 @@
         }
       },
       "rayTracing": false
+    },
+    {
+      "id": "nbc-alder-raptor-2023-1-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Cinebench R15 · CPU Single 64Bit",
+      "version": "2023",
+      "unit": "puntos",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 303.0,
+        "intel-core-i7-13700": 291.0,
+        "intel-core-i7-12700k": 272.0,
+        "intel-core-i7-12700": 272.0,
+        "intel-core-i5-13400": 257.0,
+        "intel-core-i5-12400f": 244.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-1-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Cinebench R15 · CPU Multi 64Bit",
+      "version": "2023",
+      "unit": "puntos",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 4577.0,
+        "intel-core-i7-13700": 4398.0,
+        "intel-core-i7-12700k": 3325.0,
+        "intel-core-i7-12700": 3151.0,
+        "intel-core-i5-13400": 2358.0,
+        "intel-core-i5-12400f": 1759.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-2-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Cinebench R20 · CPU (Single Core)",
+      "version": "2023",
+      "unit": "puntos",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 815.0,
+        "intel-core-i7-13700": 776.0,
+        "intel-core-i7-12700k": 731.0,
+        "intel-core-i7-12700": 731.0,
+        "intel-core-i5-13400": 688.0,
+        "intel-core-i5-12400f": 653.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-2-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Cinebench R20 · CPU (Multi Core)",
+      "version": "2023",
+      "unit": "puntos",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 11742.0,
+        "intel-core-i7-13700": 11361.0,
+        "intel-core-i7-12700k": 8648.0,
+        "intel-core-i7-12700": 8338.0,
+        "intel-core-i5-13400": 6135.0,
+        "intel-core-i5-12400f": 4740.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-5-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Blender - v2.79 BMW27 CPU · ",
+      "version": "2023",
+      "unit": "s",
+      "category": "Productividad",
+      "direction": "lower",
+      "resolution": null,
+      "values": {
+        "intel-core-i5-12400f": 269.0,
+        "intel-core-i5-13400": 206.0,
+        "intel-core-i7-12700k": 152.3,
+        "intel-core-i7-12700": 151.0,
+        "intel-core-i7-13700": 111.0,
+        "intel-core-i7-13700k": 106.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-7-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "X264 HD Benchmark 4.0 · Pass 1",
+      "version": "2023",
+      "unit": "muestras/s",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 406.0,
+        "intel-core-i7-13700": 393.0,
+        "intel-core-i7-12700k": 349.5,
+        "intel-core-i7-12700": 347.0,
+        "intel-core-i5-13400": 311.0,
+        "intel-core-i5-12400f": 252.5
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-7-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "X264 HD Benchmark 4.0 · Pass 2",
+      "version": "2023",
+      "unit": "muestras/s",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 232.0,
+        "intel-core-i7-13700": 224.0,
+        "intel-core-i7-12700k": 179.0,
+        "intel-core-i7-12700": 172.35,
+        "intel-core-i5-13400": 135.8,
+        "intel-core-i5-12400f": 101.35
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-8-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "WinRAR - Result · ",
+      "version": "2023",
+      "unit": "KB/s",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 12835.0,
+        "intel-core-i7-13700": 12289.0,
+        "intel-core-i7-12700k": 10389.0,
+        "intel-core-i7-12700": 9328.0,
+        "intel-core-i5-13400": 7979.0,
+        "intel-core-i5-12400f": 7816.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-14-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "7-Zip 18.03 · 7z b 4",
+      "version": "2023",
+      "unit": "MIPS",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 112359.0,
+        "intel-core-i7-13700": 108733.0,
+        "intel-core-i7-12700k": 81369.0,
+        "intel-core-i7-12700": 78331.0,
+        "intel-core-i5-13400": 59510.0,
+        "intel-core-i5-12400f": 45043.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-14-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "7-Zip 18.03 · 7z b 4 -mmt1",
+      "version": "2023",
+      "unit": "MIPS",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 7062.0,
+        "intel-core-i7-13700": 6819.0,
+        "intel-core-i7-12700": 6292.0,
+        "intel-core-i7-12700k": 6117.0,
+        "intel-core-i5-13400": 5829.0,
+        "intel-core-i5-12400f": 5476.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-15-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "HWBOT x265 Benchmark v2.2 - 4k Preset · ",
+      "version": "2023",
+      "unit": "muestras/s",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-i7-13700k": 34.0,
+        "intel-core-i7-13700": 33.1,
+        "intel-core-i7-12700k": 26.1,
+        "intel-core-i7-12700": 25.5,
+        "intel-core-i5-13400": 19.1,
+        "intel-core-i5-12400f": 15.2
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-17-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "LibreOffice - 20 Documents To PDF · ",
+      "version": "2023",
+      "unit": "s",
+      "category": "Productividad",
+      "direction": "lower",
+      "resolution": null,
+      "values": {
+        "intel-core-i5-12400f": 46.5,
+        "intel-core-i7-12700k": 39.8,
+        "intel-core-i5-13400": 38.7,
+        "intel-core-i7-12700": 38.3,
+        "intel-core-i7-13700": 34.1,
+        "intel-core-i7-13700k": 33.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-41-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 22 · 1920x1080 Low Preset AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 380.0,
+        "intel-core-i7-13700": 378.0,
+        "intel-core-i7-12700": 313.0,
+        "intel-core-i5-12400f": 271.0,
+        "intel-core-i5-13400": 249.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 280.0,
+        "intel-core-i7-13700": 244.0,
+        "intel-core-i7-12700": 235.0,
+        "intel-core-i5-12400f": 200.0,
+        "intel-core-i5-13400": 197.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-41-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 22 · 1920x1080 Ultra High Preset AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 189.3,
+        "intel-core-i7-13700": 186.4,
+        "intel-core-i7-12700": 163.5,
+        "intel-core-i5-12400f": 149.0,
+        "intel-core-i5-13400": 148.7
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 155.0,
+        "intel-core-i7-13700": 158.0,
+        "intel-core-i7-12700": 135.0,
+        "intel-core-i5-12400f": 120.0,
+        "intel-core-i5-13400": 114.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-41-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 22 · 2560x1440 Ultra High Preset AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 152.0,
+        "intel-core-i7-13700": 151.0,
+        "intel-core-i7-12700": 149.3,
+        "intel-core-i5-12400f": 142.6,
+        "intel-core-i5-13400": 140.2
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 128.0,
+        "intel-core-i7-13700": 129.0,
+        "intel-core-i7-12700": 121.0,
+        "intel-core-i5-12400f": 115.0,
+        "intel-core-i5-13400": 112.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-41-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 22 · 3840x2160 Ultra High Preset AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 82.4,
+        "intel-core-i5-12400f": 81.7,
+        "intel-core-i7-13700": 81.6,
+        "intel-core-i7-12700": 81.3,
+        "intel-core-i5-13400": 81.2
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 72.0,
+        "intel-core-i5-12400f": 71.0,
+        "intel-core-i7-13700": 71.0,
+        "intel-core-i7-12700": 71.0,
+        "intel-core-i5-13400": 72.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-42-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry 5 · 1280x720 Low Preset AA:T",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700k": 242.0,
+        "intel-core-i7-13700": 232.0,
+        "intel-core-i7-12700": 204.0,
+        "intel-core-i5-13400": 185.0,
+        "intel-core-i5-12400f": 173.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 183.0,
+        "intel-core-i7-13700": 161.0,
+        "intel-core-i7-12700": 156.0,
+        "intel-core-i5-13400": 144.0,
+        "intel-core-i5-12400f": 124.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-42-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry 5 · 1920x1080 Ultra Preset AA:T",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700": 185.0,
+        "intel-core-i7-13700k": 185.0,
+        "intel-core-i7-12700": 156.0,
+        "intel-core-i5-13400": 144.0,
+        "intel-core-i5-12400f": 133.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 139.0,
+        "intel-core-i7-13700k": 144.0,
+        "intel-core-i7-12700": 117.0,
+        "intel-core-i5-13400": 109.0,
+        "intel-core-i5-12400f": 103.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-42-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry 5 · 2560x1440 Ultra Preset AA:T",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 184.0,
+        "intel-core-i7-13700": 183.0,
+        "intel-core-i7-12700": 155.0,
+        "intel-core-i5-13400": 142.0,
+        "intel-core-i5-12400f": 132.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 139.0,
+        "intel-core-i7-13700": 137.0,
+        "intel-core-i7-12700": 119.0,
+        "intel-core-i5-13400": 102.0,
+        "intel-core-i5-12400f": 96.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-42-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry 5 · 3840x2160 Ultra Preset AA:T",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 172.0,
+        "intel-core-i7-13700": 171.0,
+        "intel-core-i7-12700": 153.0,
+        "intel-core-i5-13400": 142.0,
+        "intel-core-i5-12400f": 131.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 137.0,
+        "intel-core-i7-13700": 140.0,
+        "intel-core-i7-12700": 117.0,
+        "intel-core-i5-13400": 108.0,
+        "intel-core-i5-12400f": 97.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-43-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "X-Plane 11.11 · 1920x1080 high (fps_test=3)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 144.0,
+        "intel-core-i7-13700": 142.1,
+        "intel-core-i7-12700": 122.1,
+        "intel-core-i5-13400": 108.9,
+        "intel-core-i5-12400f": 100.8
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-43-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "X-Plane 11.11 · 1280x720 low (fps_test=1)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700k": 224.0,
+        "intel-core-i7-13700": 218.0,
+        "intel-core-i7-12700": 181.4,
+        "intel-core-i5-13400": 155.7,
+        "intel-core-i5-12400f": 113.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-43-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "X-Plane 11.11 · 3840x2160 high (fps_test=3)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 121.8,
+        "intel-core-i7-13700": 119.3,
+        "intel-core-i7-12700": 105.4,
+        "intel-core-i5-13400": 95.0,
+        "intel-core-i5-12400f": 77.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-44-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Final Fantasy XV Benchmark · 1280x720 Lite Quality",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700": 236.0,
+        "intel-core-i7-13700k": 236.0,
+        "intel-core-i7-12700": 232.0,
+        "intel-core-i5-12400f": 217.0,
+        "intel-core-i5-13400": 217.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-44-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Final Fantasy XV Benchmark · 1920x1080 High Quality",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 227.0,
+        "intel-core-i7-13700": 225.0,
+        "intel-core-i7-12700": 204.0,
+        "intel-core-i5-13400": 183.9,
+        "intel-core-i5-12400f": 175.9
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-44-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Final Fantasy XV Benchmark · 2560x1440 High Quality",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 219.0,
+        "intel-core-i7-13700": 218.0,
+        "intel-core-i7-12700": 203.0,
+        "intel-core-i5-13400": 183.9,
+        "intel-core-i5-12400f": 176.9
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-44-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Final Fantasy XV Benchmark · 3840x2160 High Quality",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700": 157.9,
+        "intel-core-i7-13700k": 155.9,
+        "intel-core-i7-12700": 153.4,
+        "intel-core-i5-12400f": 151.9,
+        "intel-core-i5-13400": 149.8
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-45-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Dota 2 Reborn · 1280x720 min (0/3) fastest",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700k": 251.2,
+        "intel-core-i7-13700": 245.0,
+        "intel-core-i7-12700": 202.4,
+        "intel-core-i5-12400f": 182.1,
+        "intel-core-i5-13400": 182.1
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 215.9,
+        "intel-core-i7-13700": 213.8,
+        "intel-core-i7-12700": 178.0,
+        "intel-core-i5-12400f": 159.5,
+        "intel-core-i5-13400": 160.5
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-45-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Dota 2 Reborn · 1920x1080 ultra (3/3) best looking",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 204.0,
+        "intel-core-i7-13700": 198.4,
+        "intel-core-i7-12700": 168.0,
+        "intel-core-i5-13400": 153.8,
+        "intel-core-i5-12400f": 153.7
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 175.6,
+        "intel-core-i7-13700": 172.2,
+        "intel-core-i7-12700": 146.7,
+        "intel-core-i5-13400": 133.2,
+        "intel-core-i5-12400f": 134.4
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-45-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Dota 2 Reborn · 3840x2160 ultra (3/3) best looking",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 200.2,
+        "intel-core-i7-13700": 196.8,
+        "intel-core-i7-12700": 163.7,
+        "intel-core-i5-12400f": 150.3,
+        "intel-core-i5-13400": 149.8
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 165.5,
+        "intel-core-i7-13700": 166.7,
+        "intel-core-i7-12700": 141.2,
+        "intel-core-i5-12400f": 129.4,
+        "intel-core-i5-13400": 129.3
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-46-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "The Witcher 3 · 1024x768 Low Graphics & Postprocessing",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1024x768",
+      "values": {
+        "intel-core-i7-13700k": 687.5,
+        "intel-core-i7-13700": 670.4,
+        "intel-core-i7-12700": 522.0,
+        "intel-core-i5-13400": 451.7,
+        "intel-core-i5-12400f": 414.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-46-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "The Witcher 3 · 1920x1080 Ultra Graphics & Postprocessing (HBAO+)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 307.7,
+        "intel-core-i7-13700": 305.2,
+        "intel-core-i7-12700": 301.0,
+        "intel-core-i5-13400": 277.3,
+        "intel-core-i5-12400f": 276.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-46-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "The Witcher 3 · 3840x2160 High Graphics & Postprocessing (Nvidia HairWorks Off)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i5-13400": 282.2,
+        "intel-core-i7-13700": 282.1,
+        "intel-core-i7-12700": 282.0,
+        "intel-core-i7-13700k": 278.9,
+        "intel-core-i5-12400f": 254.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-47-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "GTA V · 1024x768 Lowest Settings possible",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1024x768",
+      "values": {
+        "intel-core-i7-13700": 187.7,
+        "intel-core-i7-13700k": 187.6,
+        "intel-core-i7-12700": 187.1,
+        "intel-core-i5-13400": 186.8,
+        "intel-core-i5-12400f": 186.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 5.01,
+        "intel-core-i7-13700k": 3.74,
+        "intel-core-i7-12700": 2.4,
+        "intel-core-i5-13400": 1.87,
+        "intel-core-i5-12400f": 2.09
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-47-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "GTA V · 1920x1080 Highest AA:4xMSAA + FX AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 158.2,
+        "intel-core-i7-13700": 154.2,
+        "intel-core-i7-12700": 135.4,
+        "intel-core-i5-13400": 124.5,
+        "intel-core-i5-12400f": 118.7
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 13.6,
+        "intel-core-i7-13700": 6.9,
+        "intel-core-i7-12700": 13.2,
+        "intel-core-i5-13400": 13.2,
+        "intel-core-i5-12400f": 4.84
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-47-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "GTA V · 2560x1440 Highest AA:4xMSAA + FX AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 158.9,
+        "intel-core-i7-13700": 155.7,
+        "intel-core-i7-12700": 134.9,
+        "intel-core-i5-13400": 125.9,
+        "intel-core-i5-12400f": 118.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 9.12,
+        "intel-core-i7-13700": 3.67,
+        "intel-core-i7-12700": 6.41,
+        "intel-core-i5-13400": 8.49,
+        "intel-core-i5-12400f": 12.4
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-47-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "GTA V · 3840x2160 High/On (Advanced Graphics Off) AA:FX AF:8x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 187.5,
+        "intel-core-i7-13700": 187.2,
+        "intel-core-i7-12700": 182.0,
+        "intel-core-i5-13400": 178.2,
+        "intel-core-i5-12400f": 175.6
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 6.22,
+        "intel-core-i7-13700": 1.451,
+        "intel-core-i7-12700": 2.29,
+        "intel-core-i5-13400": 2.26,
+        "intel-core-i5-12400f": 3.48
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-48-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Borderlands 3 · 1280x720 Very Low Overall Quality (DX11)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700": 222.0,
+        "intel-core-i7-13700k": 222.0,
+        "intel-core-i7-12700": 185.6,
+        "intel-core-i5-13400": 169.0,
+        "intel-core-i5-12400f": 155.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-48-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Borderlands 3 · 1920x1080 Badass Overall Quality (DX11)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 172.2,
+        "intel-core-i7-13700": 168.9,
+        "intel-core-i7-12700": 141.8,
+        "intel-core-i5-13400": 128.8,
+        "intel-core-i5-12400f": 120.6
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-48-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Borderlands 3 · 2560x1440 Badass Overall Quality (DX11)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 170.5,
+        "intel-core-i7-13700": 167.5,
+        "intel-core-i7-12700": 143.3,
+        "intel-core-i5-13400": 123.7,
+        "intel-core-i5-12400f": 118.9
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-48-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Borderlands 3 · 3840x2160 Badass Overall Quality (DX11)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 143.4,
+        "intel-core-i7-13700": 132.4,
+        "intel-core-i7-12700": 125.5,
+        "intel-core-i5-13400": 120.5,
+        "intel-core-i5-12400f": 114.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-49-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry New Dawn · 1280x720 Low Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700": 203.0,
+        "intel-core-i7-13700k": 203.0,
+        "intel-core-i7-12700": 174.0,
+        "intel-core-i5-13400": 159.0,
+        "intel-core-i5-12400f": 147.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 144.0,
+        "intel-core-i7-13700k": 157.0,
+        "intel-core-i7-12700": 103.0,
+        "intel-core-i5-13400": 110.0,
+        "intel-core-i5-12400f": 102.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-49-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry New Dawn · 1920x1080 Ultra Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 153.0,
+        "intel-core-i7-13700": 152.0,
+        "intel-core-i7-12700": 130.0,
+        "intel-core-i5-13400": 121.0,
+        "intel-core-i5-12400f": 112.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 108.0,
+        "intel-core-i7-13700": 109.0,
+        "intel-core-i7-12700": 93.0,
+        "intel-core-i5-13400": 87.0,
+        "intel-core-i5-12400f": 80.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-49-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry New Dawn · 2560x1440 Ultra Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 152.0,
+        "intel-core-i7-13700": 151.0,
+        "intel-core-i7-12700": 128.0,
+        "intel-core-i5-13400": 118.0,
+        "intel-core-i5-12400f": 111.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 108.0,
+        "intel-core-i7-13700": 107.0,
+        "intel-core-i7-12700": 93.0,
+        "intel-core-i5-13400": 84.0,
+        "intel-core-i5-12400f": 75.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-49-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Far Cry New Dawn · 3840x2160 Ultra Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700": 145.0,
+        "intel-core-i7-13700k": 145.0,
+        "intel-core-i7-12700": 127.0,
+        "intel-core-i5-13400": 119.0,
+        "intel-core-i5-12400f": 110.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 106.0,
+        "intel-core-i7-13700k": 109.0,
+        "intel-core-i7-12700": 92.0,
+        "intel-core-i5-13400": 88.0,
+        "intel-core-i5-12400f": 79.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-50-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Shadow of the Tomb Raider · 1280x720 Lowest Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700": 272.0,
+        "intel-core-i7-13700k": 272.0,
+        "intel-core-i7-12700": 231.0,
+        "intel-core-i5-13400": 204.0,
+        "intel-core-i5-12400f": 196.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-50-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Shadow of the Tomb Raider · 1920x1080 Highest Preset AA:T",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 257.0,
+        "intel-core-i7-13700": 254.0,
+        "intel-core-i7-12700": 219.0,
+        "intel-core-i5-13400": 188.9,
+        "intel-core-i5-12400f": 185.1
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-50-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Shadow of the Tomb Raider · 2560x1440 Highest Preset AA:T",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 250.0,
+        "intel-core-i7-13700": 247.0,
+        "intel-core-i7-12700": 214.0,
+        "intel-core-i5-13400": 185.9,
+        "intel-core-i5-12400f": 183.7
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-50-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Shadow of the Tomb Raider · 3840x2160 Highest Preset AA:T",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 187.8,
+        "intel-core-i7-13700": 187.6,
+        "intel-core-i7-12700": 184.5,
+        "intel-core-i5-13400": 173.1,
+        "intel-core-i5-12400f": 168.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-51-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Tiny Tina's Wonderlands · 1920x1080 Low Preset (DX12)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700": 378.0,
+        "intel-core-i7-13700k": 371.0,
+        "intel-core-i7-12700": 303.0,
+        "intel-core-i5-13400": 275.0,
+        "intel-core-i5-12400f": 258.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-51-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Tiny Tina's Wonderlands · 1920x1080 Badass Preset (DX12)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700": 267.0,
+        "intel-core-i7-13700k": 267.0,
+        "intel-core-i7-12700": 227.0,
+        "intel-core-i5-13400": 207.0,
+        "intel-core-i5-12400f": 173.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-51-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Tiny Tina's Wonderlands · 2560x1440 Badass Preset (DX12)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 224.0,
+        "intel-core-i7-13700": 223.0,
+        "intel-core-i7-12700": 212.0,
+        "intel-core-i5-13400": 198.3,
+        "intel-core-i5-12400f": 196.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-51-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Tiny Tina's Wonderlands · 3840x2160 Badass Preset (DX12)",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700": 130.2,
+        "intel-core-i7-12700": 129.7,
+        "intel-core-i5-13400": 129.7,
+        "intel-core-i7-13700k": 129.6,
+        "intel-core-i5-12400f": 114.2
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel"
+    },
+    {
+      "id": "nbc-alder-raptor-2023-52-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Metro Exodus · 1280x720 Low Quality AF:4x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700": 268.0,
+        "intel-core-i7-13700k": 261.0,
+        "intel-core-i7-12700": 233.0,
+        "intel-core-i5-12400f": 203.0,
+        "intel-core-i5-13400": 196.9
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 127.73,
+        "intel-core-i7-13700k": 117.16,
+        "intel-core-i7-12700": 124.52,
+        "intel-core-i5-12400f": 112.65,
+        "intel-core-i5-13400": 110.05
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-52-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Metro Exodus · 1920x1080 Ultra Quality AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700": 181.8,
+        "intel-core-i7-13700k": 180.5,
+        "intel-core-i7-12700": 157.1,
+        "intel-core-i5-13400": 144.0,
+        "intel-core-i5-12400f": 141.8
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 91.32,
+        "intel-core-i7-13700k": 90.82,
+        "intel-core-i7-12700": 88.03,
+        "intel-core-i5-13400": 81.05,
+        "intel-core-i5-12400f": 80.39
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-52-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Metro Exodus · 2560x1440 Ultra Quality AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700": 172.1,
+        "intel-core-i7-13700k": 170.6,
+        "intel-core-i7-12700": 153.4,
+        "intel-core-i5-13400": 141.0,
+        "intel-core-i5-12400f": 136.6
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 81.37,
+        "intel-core-i7-13700k": 83.63,
+        "intel-core-i7-12700": 86.94,
+        "intel-core-i5-13400": 84.07,
+        "intel-core-i5-12400f": 79.85
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-52-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "Metro Exodus · 3840x2160 Ultra Quality AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700": 136.9,
+        "intel-core-i7-13700k": 136.9,
+        "intel-core-i7-12700": 132.4,
+        "intel-core-i5-13400": 126.7,
+        "intel-core-i5-12400f": 124.1
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 71.43,
+        "intel-core-i7-13700k": 72.87,
+        "intel-core-i7-12700": 68.05,
+        "intel-core-i5-13400": 68.66,
+        "intel-core-i5-12400f": 74.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-53-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "The Quarry · 1280x720 Low Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700k": 363.0,
+        "intel-core-i7-13700": 358.0,
+        "intel-core-i7-12700": 289.0,
+        "intel-core-i5-13400": 259.0,
+        "intel-core-i5-12400f": 217.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 71.8,
+        "intel-core-i7-13700": 74.5,
+        "intel-core-i7-12700": 36.6,
+        "intel-core-i5-13400": 57.4,
+        "intel-core-i5-12400f": 16.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-53-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "The Quarry · 1920x1080 Ultra Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700": 245.0,
+        "intel-core-i7-13700k": 245.0,
+        "intel-core-i7-12700": 227.0,
+        "intel-core-i5-13400": 200.0,
+        "intel-core-i5-12400f": 174.3
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700": 40.1,
+        "intel-core-i7-13700k": 48.8,
+        "intel-core-i7-12700": 17.8,
+        "intel-core-i5-13400": 21.0,
+        "intel-core-i5-12400f": 37.6
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-53-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "The Quarry · 2560x1440 Ultra Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 192.7,
+        "intel-core-i7-13700": 191.7,
+        "intel-core-i7-12700": 184.6,
+        "intel-core-i5-13400": 181.4,
+        "intel-core-i5-12400f": 167.8
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 40.5,
+        "intel-core-i7-13700": 39.4,
+        "intel-core-i7-12700": 29.9,
+        "intel-core-i5-13400": 39.3,
+        "intel-core-i5-12400f": 23.7
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-53-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "The Quarry · 3840x2160 Ultra Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-12700": 76.5,
+        "intel-core-i5-13400": 76.5,
+        "intel-core-i7-13700": 76.4,
+        "intel-core-i5-12400f": 76.2,
+        "intel-core-i7-13700k": 76.2
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-12700": 22.6,
+        "intel-core-i5-13400": 27.1,
+        "intel-core-i7-13700": 35.7,
+        "intel-core-i5-12400f": 24.3,
+        "intel-core-i7-13700k": 28.7
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-54-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2020 · 1280x720 Ultra Low Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700k": 465.0,
+        "intel-core-i7-13700": 461.0,
+        "intel-core-i7-12700": 388.0,
+        "intel-core-i5-12400f": 322.0,
+        "intel-core-i5-13400": 292.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 325.0,
+        "intel-core-i7-13700": 323.0,
+        "intel-core-i7-12700": 314.0,
+        "intel-core-i5-12400f": 266.0,
+        "intel-core-i5-13400": 253.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-54-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2020 · 1920x1080 Ultra High Preset AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 369.0,
+        "intel-core-i7-13700": 361.0,
+        "intel-core-i7-12700": 311.0,
+        "intel-core-i5-12400f": 262.0,
+        "intel-core-i5-13400": 233.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 251.0,
+        "intel-core-i7-13700": 300.0,
+        "intel-core-i7-12700": 217.0,
+        "intel-core-i5-12400f": 215.0,
+        "intel-core-i5-13400": 192.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-54-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2020 · 2560x1440 Ultra High Preset AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 361.0,
+        "intel-core-i7-13700": 358.0,
+        "intel-core-i7-12700": 308.0,
+        "intel-core-i5-12400f": 258.0,
+        "intel-core-i5-13400": 231.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 279.0,
+        "intel-core-i7-13700": 211.0,
+        "intel-core-i7-12700": 246.0,
+        "intel-core-i5-12400f": 204.0,
+        "intel-core-i5-13400": 194.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-54-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2020 · 3840x2160 Ultra High Preset AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 284.0,
+        "intel-core-i7-13700": 283.0,
+        "intel-core-i7-12700": 275.0,
+        "intel-core-i5-12400f": 247.0,
+        "intel-core-i5-13400": 229.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 242.0,
+        "intel-core-i7-13700": 240.0,
+        "intel-core-i7-12700": 197.0,
+        "intel-core-i5-12400f": 202.0,
+        "intel-core-i5-13400": 184.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-55-0",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2021 · 1280x720 Ultra Low Preset",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1280x720",
+      "values": {
+        "intel-core-i7-13700k": 588.0,
+        "intel-core-i7-13700": 572.0,
+        "intel-core-i7-12700": 448.0,
+        "intel-core-i5-12400f": 393.0,
+        "intel-core-i5-13400": 337.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 466.0,
+        "intel-core-i7-13700": 447.0,
+        "intel-core-i7-12700": 363.0,
+        "intel-core-i5-12400f": 309.0,
+        "intel-core-i5-13400": 277.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-55-1",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2021 · 1920x1080 Ultra High Preset + Raytracing AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-i7-13700k": 261.0,
+        "intel-core-i7-13700": 256.0,
+        "intel-core-i7-12700": 221.0,
+        "intel-core-i5-12400f": 204.0,
+        "intel-core-i5-13400": 189.0
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 218.0,
+        "intel-core-i7-13700": 214.0,
+        "intel-core-i7-12700": 188.0,
+        "intel-core-i5-12400f": 166.0,
+        "intel-core-i5-13400": 158.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-55-2",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2021 · 2560x1440 Ultra High Preset + Raytracing AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "2560x1440",
+      "values": {
+        "intel-core-i7-13700k": 258.0,
+        "intel-core-i7-13700": 253.0,
+        "intel-core-i7-12700": 214.0,
+        "intel-core-i5-12400f": 201.0,
+        "intel-core-i5-13400": 190.4
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 216.0,
+        "intel-core-i7-13700": 200.0,
+        "intel-core-i7-12700": 168.0,
+        "intel-core-i5-12400f": 158.0,
+        "intel-core-i5-13400": 159.0
+      }
+    },
+    {
+      "id": "nbc-alder-raptor-2023-55-3",
+      "source": "nbc-alder-raptor-2023",
+      "test": "F1 2021 · 3840x2160 Ultra High Preset + Raytracing AA:T AF:16x",
+      "version": "2023",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "3840x2160",
+      "values": {
+        "intel-core-i7-13700k": 197.5,
+        "intel-core-i7-13700": 196.8,
+        "intel-core-i7-12700": 193.1,
+        "intel-core-i5-12400f": 185.0,
+        "intel-core-i5-13400": 176.2
+      },
+      "configuration": "DDR5-5200 · RTX 4090 · límites de potencia desactivados · no stock Intel",
+      "minimumValues": {
+        "intel-core-i7-13700k": 169.0,
+        "intel-core-i7-13700": 166.0,
+        "intel-core-i7-12700": 162.0,
+        "intel-core-i5-12400f": 153.0,
+        "intel-core-i5-13400": 144.0
+      }
+    },
+    {
+      "id": "mogalabo-265f-2026-0",
+      "source": "mogalabo-265f-2026",
+      "test": "Cinebench 2024 · Multi Core",
+      "version": "2024",
+      "unit": "puntos",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-7-265f": 1472.0,
+        "amd-ryzen-7-9800x3d": 1280.0,
+        "intel-core-i7-14700f": 1181.0,
+        "amd-ryzen-7-9700x": 1172.0,
+        "amd-ryzen-7-7800x3d": 1069.0,
+        "amd-ryzen-7-7700": 1064.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada"
+    },
+    {
+      "id": "mogalabo-265f-2026-1",
+      "source": "mogalabo-265f-2026",
+      "test": "Cinebench 2024 · Single Core",
+      "version": "2024",
+      "unit": "puntos",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-7-265f": 135.0,
+        "amd-ryzen-7-9700x": 134.0,
+        "amd-ryzen-7-9800x3d": 131.0,
+        "intel-core-i7-14700f": 123.0,
+        "amd-ryzen-7-7700": 113.0,
+        "amd-ryzen-7-7800x3d": 111.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada"
+    },
+    {
+      "id": "mogalabo-265f-2026-7",
+      "source": "mogalabo-265f-2026",
+      "test": "Final Fantasy XIV Dawntrail · Máximo · Nativo",
+      "version": "2026",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 250.0,
+        "amd-ryzen-7-7800x3d": 239.0,
+        "amd-ryzen-7-9700x": 218.0,
+        "amd-ryzen-7-7700": 206.0,
+        "intel-core-ultra-7-265f": 199.0,
+        "intel-core-i7-14700f": 196.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "quality": "Máximo",
+      "upscaling": "Nativo",
+      "frameGeneration": "No indicada; no se mezcla con títulos FG de esta fuente",
+      "summaryEligible": true
+    },
+    {
+      "id": "mogalabo-265f-2026-8",
+      "source": "mogalabo-265f-2026",
+      "test": "Deus Ex: Mankind Divided · Ultra · Nativo",
+      "version": "2026",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 279.0,
+        "amd-ryzen-7-7800x3d": 270.0,
+        "amd-ryzen-7-9700x": 196.0,
+        "amd-ryzen-7-7700": 183.0,
+        "intel-core-ultra-7-265f": 181.0,
+        "intel-core-i7-14700f": 171.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "quality": "Ultra",
+      "upscaling": "Nativo",
+      "frameGeneration": "No indicada; no se mezcla con títulos FG de esta fuente",
+      "summaryEligible": true
+    },
+    {
+      "id": "mogalabo-265f-2026-9",
+      "source": "mogalabo-265f-2026",
+      "test": "Fortnite · Máximo sin Nanite · XeSS Calidad",
+      "version": "2026",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 285.0,
+        "amd-ryzen-7-7800x3d": 279.0,
+        "amd-ryzen-7-9700x": 274.0,
+        "amd-ryzen-7-7700": 270.0,
+        "intel-core-i7-14700f": 269.0,
+        "intel-core-ultra-7-265f": 250.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "quality": "Máximo sin Nanite",
+      "upscaling": "XeSS Calidad",
+      "frameGeneration": "No indicada; no se mezcla con títulos FG de esta fuente",
+      "summaryEligible": false
+    },
+    {
+      "id": "mogalabo-265f-2026-10",
+      "source": "mogalabo-265f-2026",
+      "test": "Skull and Bones · Ultra sin RT · FSR Calidad",
+      "version": "2026",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 202.0,
+        "amd-ryzen-7-7800x3d": 196.0,
+        "amd-ryzen-7-9700x": 192.0,
+        "amd-ryzen-7-7700": 184.0,
+        "intel-core-ultra-7-265f": 181.0,
+        "intel-core-i7-14700f": 162.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "quality": "Ultra sin RT",
+      "upscaling": "FSR Calidad",
+      "frameGeneration": "No indicada; no se mezcla con títulos FG de esta fuente",
+      "summaryEligible": false
+    },
+    {
+      "id": "mogalabo-265f-2026-11",
+      "source": "mogalabo-265f-2026",
+      "test": "Rainbow Six Siege X · Ultra+ · FSR Calidad",
+      "version": "2026",
+      "unit": "FPS",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 410.0,
+        "amd-ryzen-7-7800x3d": 410.0,
+        "amd-ryzen-7-9700x": 401.0,
+        "intel-core-i7-14700f": 388.0,
+        "amd-ryzen-7-7700": 384.0,
+        "intel-core-ultra-7-265f": 383.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "quality": "Ultra+",
+      "upscaling": "FSR Calidad",
+      "frameGeneration": "No indicada; no se mezcla con títulos FG de esta fuente",
+      "summaryEligible": false
+    },
+    {
+      "id": "mogalabo-265f-2026-13",
+      "source": "mogalabo-265f-2026",
+      "test": "PCMark 10 Extended · Essentials",
+      "version": "10",
+      "unit": "puntos",
+      "category": "Rendimiento general",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-7-9800x3d": 11595.0,
+        "intel-core-i7-14700f": 11395.0,
+        "intel-core-ultra-7-265f": 11315.0,
+        "amd-ryzen-7-7700": 11011.0,
+        "amd-ryzen-7-9700x": 11000.0,
+        "amd-ryzen-7-7800x3d": 10880.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "synthetic": true
+    },
+    {
+      "id": "mogalabo-265f-2026-14",
+      "source": "mogalabo-265f-2026",
+      "test": "PCMark 10 Extended · Productivity",
+      "version": "10",
+      "unit": "puntos",
+      "category": "Rendimiento general",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-7-9800x3d": 8827.0,
+        "amd-ryzen-7-9700x": 8754.0,
+        "intel-core-ultra-7-265f": 8528.0,
+        "intel-core-i7-14700f": 8040.0,
+        "amd-ryzen-7-7700": 7819.0,
+        "amd-ryzen-7-7800x3d": 7805.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "synthetic": true
+    },
+    {
+      "id": "mogalabo-265f-2026-15",
+      "source": "mogalabo-265f-2026",
+      "test": "PCMark 10 Extended · Digital Content Creation",
+      "version": "10",
+      "unit": "puntos",
+      "category": "Rendimiento general",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-7-9800x3d": 12171.0,
+        "amd-ryzen-7-9700x": 11873.0,
+        "intel-core-ultra-7-265f": 11735.0,
+        "amd-ryzen-7-7700": 10311.0,
+        "amd-ryzen-7-7800x3d": 9962.0,
+        "intel-core-i7-14700f": 9896.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada",
+      "synthetic": true
+    },
+    {
+      "id": "mogalabo-265f-2026-16",
+      "source": "mogalabo-265f-2026",
+      "test": "Blender Benchmark · CPU · Total",
+      "version": "No especificada",
+      "unit": "muestras/min",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-7-265f": 365.0,
+        "amd-ryzen-7-9800x3d": 331.0,
+        "amd-ryzen-7-9700x": 298.0,
+        "intel-core-i7-14700f": 294.0,
+        "amd-ryzen-7-7800x3d": 272.0,
+        "amd-ryzen-7-7700": 268.0
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada"
+    },
+    {
+      "id": "mogalabo-265f-2026-17",
+      "source": "mogalabo-265f-2026",
+      "test": "AviUtl · Codificación x264 de MOV 4K · 10 minutos",
+      "version": "No especificada",
+      "unit": "s",
+      "category": "Productividad",
+      "direction": "lower",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-7-9800x3d": 722,
+        "amd-ryzen-7-9700x": 771,
+        "amd-ryzen-7-7800x3d": 820,
+        "amd-ryzen-7-7700": 834,
+        "intel-core-ultra-7-265f": 854,
+        "intel-core-i7-14700f": 877
+      },
+      "configuration": "RX 9070 XT · DDR5-4800 en 265F · Windows 11 24H2 · parámetros por defecto; memoria de los rivales no detallada"
+    },
+    {
+      "id": "blender-open-cda79106-483f-48c6-b6d7-0d6dbe25c9b5",
+      "source": "blender-open-cda79106-483f-48c6-b6d7-0d6dbe25c9b5",
+      "test": "Blender · Open Data · 4.5.0 · Linux",
+      "version": "4.5.0",
+      "unit": "muestras/min",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-5-5600gt": 171.9
+      },
+      "publicSystems": true,
+      "configuration": "Linux · CPU · muestra individual · no comparación controlada"
+    },
+    {
+      "id": "blender-open-67523945-db17-46ec-ae62-dd06feb62d86",
+      "source": "blender-open-67523945-db17-46ec-ae62-dd06feb62d86",
+      "test": "Blender · Open Data · 5.1.1 · Windows",
+      "version": "5.1.1",
+      "unit": "muestras/min",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-5-5600gt": 157.57
+      },
+      "publicSystems": true,
+      "configuration": "Windows · CPU · muestra individual · no comparación controlada"
+    },
+    {
+      "id": "blender-open-34c277cc-9a20-4b0b-b8b5-8c9bc122039f",
+      "source": "blender-open-34c277cc-9a20-4b0b-b8b5-8c9bc122039f",
+      "test": "Blender · Open Data · 4.3.0 · Linux",
+      "version": "4.3.0",
+      "unit": "muestras/min",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-7-5800xt": 254.29
+      },
+      "publicSystems": true,
+      "configuration": "Linux · CPU · muestra individual · no comparación controlada"
     }
   ],
   "reportedComparisons": [
@@ -37769,6 +39620,38 @@
         "intel-core-i9-13900ks": 343.08,
         "intel-core-i9-14900k": 352.09
       }
+    },
+    {
+      "id": "mogalabo-265f-2026-power-18",
+      "source": "mogalabo-265f-2026",
+      "test": "Cinebench 2024 · 10 minutos · Media CPU package",
+      "category": "Productividad",
+      "values": {
+        "amd-ryzen-7-9800x3d": 127.0,
+        "amd-ryzen-7-7700": 89.0,
+        "amd-ryzen-7-9700x": 87.0,
+        "intel-core-i7-14700f": 75.0,
+        "amd-ryzen-7-7800x3d": 74.0,
+        "intel-core-ultra-7-265f": 66.0
+      },
+      "scope": "CPU package · HWiNFO",
+      "metric": "mean"
+    },
+    {
+      "id": "mogalabo-265f-2026-power-19",
+      "source": "mogalabo-265f-2026",
+      "test": "Cinebench 2024 · 10 minutos · Pico CPU package",
+      "category": "Productividad",
+      "values": {
+        "intel-core-ultra-7-265f": 174.0,
+        "amd-ryzen-7-9800x3d": 131.0,
+        "intel-core-i7-14700f": 100.0,
+        "amd-ryzen-7-7700": 90.0,
+        "amd-ryzen-7-9700x": 88.0,
+        "amd-ryzen-7-7800x3d": 78.0
+      },
+      "scope": "CPU package · HWiNFO",
+      "metric": "maximumObserved"
     }
   ],
   "powerReports": [
@@ -46698,6 +48581,57 @@
       "chapters": [],
       "consulted": "2026-12-02",
       "verification": "Modelo exacto en el título. Título y canal verificados mediante YouTube oEmbed; reproducción y disponibilidad regional dependen de YouTube."
+    },
+    {
+      "id": "MuKQJ7qMCQ4",
+      "url": "https://www.youtube.com/watch?v=MuKQJ7qMCQ4",
+      "title": "Ryzen 9 9950X test. Comparison with i9-14900K and i9-13900K",
+      "channel": "i2HARD",
+      "published": "2024-11-03",
+      "cpus": [
+        "amd-ryzen-9-9950x",
+        "intel-core-i9-13900kf",
+        "intel-core-i9-14900kf"
+      ],
+      "chapters": [
+        {
+          "time": 222,
+          "label": "Pruebas sintéticas",
+          "kind": "apps"
+        },
+        {
+          "time": 302,
+          "label": "Consumo y temperatura",
+          "kind": "apps"
+        },
+        {
+          "time": 457,
+          "label": "Cyberpunk 2077",
+          "kind": "games"
+        },
+        {
+          "time": 480,
+          "label": "Starfield",
+          "kind": "games"
+        },
+        {
+          "time": 498,
+          "label": "Hogwarts Legacy",
+          "kind": "games"
+        },
+        {
+          "time": 604,
+          "label": "PUBG",
+          "kind": "games"
+        },
+        {
+          "time": 628,
+          "label": "Counter-Strike 2",
+          "kind": "games"
+        }
+      ],
+      "consulted": "2026-12-03",
+      "verification": "Descripción publicada por i2HARD identifica explícitamente CPUs KF aunque el título omite la F; no se asigna a los modelos K."
     }
   ],
   "integratedGraphicsReferences": {

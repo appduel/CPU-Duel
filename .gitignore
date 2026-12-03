@@ -3,3 +3,8 @@ dist/
 __pycache__/
 node_modules/
 *.log
+android/build/
+android/app/src/main/assets/
+android/app/src/main/res/values/strings.xml
+*.jks
+*.keystore

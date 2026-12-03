@@ -1,0 +1,42 @@
+name: Validate CPU Duel
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  data-and-offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build.py
+      - run: python scripts/validate.py
+      - run: python tests/test_price_updater.py
+      - run: node tests/prices.cjs && node tests/offline.cjs && node tests/performance.cjs
+  android-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.1'
+      - run: python3 scripts/build.py && python3 scripts/prepare_android.py
+      - name: Compile Android source without accessing a signing key
+        run: CPU_UNSIGNED=1 bash android/build.sh android/build/CPU-Duel-unsigned.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CPU-Duel-unsigned-build-check
+          path: android/build/CPU-Duel-unsigned.apk
+          retention-days: 7

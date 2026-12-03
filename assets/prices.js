@@ -41,6 +41,6 @@ function setupPrices20(){
  try{const saved=localStorage.getItem('cpu-duel-country');if(market20[saved])$('#app-country').value=saved}catch{}
  $('#app-country').onchange=()=>{try{localStorage.setItem('cpu-duel-country',$('#app-country').value)}catch{}renderPrices()};
  // Static hosting reads a new committed feed; standalone HTML keeps its embedded snapshot.
- if(location.protocol==='http:'||location.protocol==='https:')fetch('./data/prices.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(feed=>{if(validPriceFeed20(feed)&&feed.updated>=pricing20.updated){pricing20=feed;renderPriceOffers20()}}).catch(()=>{});
+ // Connectivity module owns cache validation, refresh and reconnection.
 }
 setupPrices20();

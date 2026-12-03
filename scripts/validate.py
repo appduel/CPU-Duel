@@ -23,3 +23,20 @@ for element,data in [('cpu-database',db),('cpu-prices',feed)]:
 for path in set(re.findall(r'assets/processors/[a-f0-9]+\.[a-z]+',h)):assert (ROOT/path).is_file(),path
 assert not re.search(r'<(?:button|a)[^>]*>[^<]*(?:descargar|exportar|modificar)[^<]*JSON',h,re.I)
 print('PASS: catalog, sources, numeric values, minimum FPS, exact-model offers, currencies, URLs, no kits, FX, embedded data, images and no JSON export UI.')
+
+assert len(sourceids)==len(db['sources'])
+assert len({t['id'] for t in db['benchmarks']})==len(db['benchmarks'])
+assert len({v['id'] for v in db['videos']})==len(db['videos'])
+for video in db['videos']:
+ assert re.fullmatch(r'[A-Za-z0-9_-]{11}',video['id'])
+ assert video['url']=='https://www.youtube.com/watch?v='+video['id']
+ assert all(cpu in ids for cpu in video['cpus'])
+ for chapter in video.get('chapters',[]):assert isinstance(chapter['time'],(int,float)) and chapter['time']>=0
+for record in db['powerMeasurements']:
+ assert record['source'] in sourceids
+ for cpu,watts in record['values'].items():assert cpu in ids and math.isfinite(watts) and watts>0
+for cpu in db['cpus']:
+ if cpu.get('highLoad'):assert cpu['highLoad']['source'] in sourceids and cpu['highLoad']['watts']>0
+assert (ROOT/'manifest.webmanifest').is_file() and (ROOT/'sw.js').is_file()
+assert 'summaryEligible!==false' in h
+print('PASS: video IDs and chapters, power provenance, duplicate IDs, offline manifest and headline exclusions.')

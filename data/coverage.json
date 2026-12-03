@@ -1,0 +1,1890 @@
+{
+  "catalogueDate": "2026-12-03",
+  "models": 126,
+  "benchmarkRecords": 586,
+  "numericResults": 9521,
+  "sources": 238,
+  "videos": 146,
+  "modelsWithGames": 76,
+  "modelsWithLabApplications": 73,
+  "modelsWithoutBenchmarks": [
+    "amd-ryzen-7-5705ge",
+    "amd-ryzen-7-5705g",
+    "amd-ryzen-5-5605ge",
+    "amd-ryzen-5-5605g",
+    "amd-ryzen-3-5305ge",
+    "amd-ryzen-3-5305g"
+  ],
+  "modelsWithoutVideo": [
+    "amd-ryzen-5-7500",
+    "amd-ryzen-5-7400",
+    "amd-ryzen-7-5705ge",
+    "amd-ryzen-7-5705g",
+    "amd-ryzen-7-5700ge",
+    "amd-ryzen-5-5605ge",
+    "amd-ryzen-5-5605g",
+    "amd-ryzen-5-5600t",
+    "amd-ryzen-3-5305ge",
+    "amd-ryzen-3-5305g",
+    "intel-core-ultra-9-285",
+    "intel-core-ultra-7-265f",
+    "intel-core-ultra-5-245",
+    "intel-core-i9-14900",
+    "intel-core-i9-13900f",
+    "intel-core-i9-13900",
+    "intel-core-i5-13600"
+  ],
+  "coverage": [
+    {
+      "id": "amd-ryzen-9-9950x3d2",
+      "name": "Ryzen 9 9950X3D2 Dual Edition",
+      "brand": "AMD",
+      "games": 25,
+      "applications": 15,
+      "publicApplications": 0,
+      "igpu": 4,
+      "synthetic": 13,
+      "videos": 2,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-9950x3d",
+      "name": "Ryzen 9 9950X3D",
+      "brand": "AMD",
+      "games": 31,
+      "applications": 17,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 13,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-9950x",
+      "name": "Ryzen 9 9950X",
+      "brand": "AMD",
+      "games": 68,
+      "applications": 29,
+      "publicApplications": 0,
+      "igpu": 12,
+      "synthetic": 15,
+      "videos": 5,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-9900x3d",
+      "name": "Ryzen 9 9900X3D",
+      "brand": "AMD",
+      "games": 35,
+      "applications": 17,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 13,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-9900x",
+      "name": "Ryzen 9 9900X",
+      "brand": "AMD",
+      "games": 50,
+      "applications": 25,
+      "publicApplications": 0,
+      "igpu": 12,
+      "synthetic": 15,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-9800x3d",
+      "name": "Ryzen 7 9800X3D",
+      "brand": "AMD",
+      "games": 86,
+      "applications": 39,
+      "publicApplications": 0,
+      "igpu": 12,
+      "synthetic": 20,
+      "videos": 3,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR",
+        "BR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-9700x",
+      "name": "Ryzen 7 9700X",
+      "brand": "AMD",
+      "games": 65,
+      "applications": 29,
+      "publicApplications": 0,
+      "igpu": 12,
+      "synthetic": 18,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-9600x",
+      "name": "Ryzen 5 9600X",
+      "brand": "AMD",
+      "games": 59,
+      "applications": 25,
+      "publicApplications": 0,
+      "igpu": 12,
+      "synthetic": 15,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-8700g",
+      "name": "Ryzen 7 8700G",
+      "brand": "AMD",
+      "games": 78,
+      "applications": 60,
+      "publicApplications": 0,
+      "igpu": 28,
+      "synthetic": 21,
+      "videos": 2,
+      "countriesWithPrice": [
+        "AR",
+        "CL"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-8600g",
+      "name": "Ryzen 5 8600G",
+      "brand": "AMD",
+      "games": 78,
+      "applications": 60,
+      "publicApplications": 0,
+      "igpu": 28,
+      "synthetic": 21,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR",
+        "BR",
+        "CL"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-8500g",
+      "name": "Ryzen 5 8500G",
+      "brand": "AMD",
+      "games": 28,
+      "applications": 23,
+      "publicApplications": 0,
+      "igpu": 14,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-7950x3d",
+      "name": "Ryzen 9 7950X3D",
+      "brand": "AMD",
+      "games": 48,
+      "applications": 37,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 19,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-7950x",
+      "name": "Ryzen 9 7950X",
+      "brand": "AMD",
+      "games": 53,
+      "applications": 77,
+      "publicApplications": 0,
+      "igpu": 10,
+      "synthetic": 19,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-7900x3d",
+      "name": "Ryzen 9 7900X3D",
+      "brand": "AMD",
+      "games": 14,
+      "applications": 23,
+      "publicApplications": 0,
+      "igpu": 4,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-7900x",
+      "name": "Ryzen 9 7900X",
+      "brand": "AMD",
+      "games": 81,
+      "applications": 87,
+      "publicApplications": 0,
+      "igpu": 18,
+      "synthetic": 19,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-7900",
+      "name": "Ryzen 9 7900",
+      "brand": "AMD",
+      "games": 42,
+      "applications": 63,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "name": "Ryzen 7 7800X3D",
+      "brand": "AMD",
+      "games": 94,
+      "applications": 68,
+      "publicApplications": 0,
+      "igpu": 20,
+      "synthetic": 24,
+      "videos": 3,
+      "countriesWithPrice": [
+        "PE",
+        "MX"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-7700x3d",
+      "name": "Ryzen 7 7700X3D",
+      "brand": "AMD",
+      "games": 25,
+      "applications": 13,
+      "publicApplications": 0,
+      "igpu": 4,
+      "synthetic": 13,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR",
+        "CL"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-7700x",
+      "name": "Ryzen 7 7700X",
+      "brand": "AMD",
+      "games": 90,
+      "applications": 87,
+      "publicApplications": 0,
+      "igpu": 18,
+      "synthetic": 19,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-7700",
+      "name": "Ryzen 7 7700",
+      "brand": "AMD",
+      "games": 105,
+      "applications": 92,
+      "publicApplications": 0,
+      "igpu": 20,
+      "synthetic": 24,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-7600x3d",
+      "name": "Ryzen 5 7600X3D",
+      "brand": "AMD",
+      "games": 25,
+      "applications": 12,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 13,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-7600x",
+      "name": "Ryzen 5 7600X",
+      "brand": "AMD",
+      "games": 115,
+      "applications": 100,
+      "publicApplications": 0,
+      "igpu": 22,
+      "synthetic": 21,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-7600",
+      "name": "Ryzen 5 7600",
+      "brand": "AMD",
+      "games": 42,
+      "applications": 63,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-7500x3d",
+      "name": "Ryzen 5 7500X3D",
+      "brand": "AMD",
+      "games": 25,
+      "applications": 13,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 13,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-7500f",
+      "name": "Ryzen 5 7500F",
+      "brand": "AMD",
+      "games": 46,
+      "applications": 25,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 13,
+      "videos": 5,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-7500",
+      "name": "Ryzen 5 7500",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-7400f",
+      "name": "Ryzen 5 7400F",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-7400",
+      "name": "Ryzen 5 7400",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-9-5950x",
+      "name": "Ryzen 9 5950X",
+      "brand": "AMD",
+      "games": 92,
+      "applications": 91,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 17,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-9-5900xt",
+      "name": "Ryzen 9 5900XT",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-9-5900x",
+      "name": "Ryzen 9 5900X",
+      "brand": "AMD",
+      "games": 83,
+      "applications": 91,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 17,
+      "videos": 3,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-5800xt",
+      "name": "Ryzen 7 5800XT",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-7-5800x3d",
+      "name": "Ryzen 7 5800X3D",
+      "brand": "AMD",
+      "games": 115,
+      "applications": 100,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 21,
+      "videos": 3,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-5800x",
+      "name": "Ryzen 7 5800X",
+      "brand": "AMD",
+      "games": 170,
+      "applications": 128,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 21,
+      "videos": 3,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-5705ge",
+      "name": "Ryzen 7 5705GE",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 0,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-7-5705g",
+      "name": "Ryzen 7 5705G",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 0,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-7-5700x3d",
+      "name": "Ryzen 7 5700X3D",
+      "brand": "AMD",
+      "games": 32,
+      "applications": 12,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 13,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-5700x",
+      "name": "Ryzen 7 5700X",
+      "brand": "AMD",
+      "games": 28,
+      "applications": 63,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 17,
+      "videos": 3,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-5700ge",
+      "name": "Ryzen 7 5700GE",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-7-5700g",
+      "name": "Ryzen 7 5700G",
+      "brand": "AMD",
+      "games": 83,
+      "applications": 91,
+      "publicApplications": 0,
+      "igpu": 18,
+      "synthetic": 17,
+      "videos": 3,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-7-5700",
+      "name": "Ryzen 7 5700",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5605ge",
+      "name": "Ryzen 5 5605GE",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 0,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5605g",
+      "name": "Ryzen 5 5605G",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 0,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5600xt",
+      "name": "Ryzen 5 5600XT",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5600x3d",
+      "name": "Ryzen 5 5600X3D",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5600x",
+      "name": "Ryzen 5 5600X",
+      "brand": "AMD",
+      "games": 133,
+      "applications": 116,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 21,
+      "videos": 4,
+      "countriesWithPrice": [
+        "PE",
+        "MX"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-5600t",
+      "name": "Ryzen 5 5600T",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5600gt",
+      "name": "Ryzen 5 5600GT",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 2,
+      "igpu": 15,
+      "synthetic": 11,
+      "videos": 4,
+      "countriesWithPrice": [
+        "MX",
+        "BR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5600ge",
+      "name": "Ryzen 5 5600GE",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5600g",
+      "name": "Ryzen 5 5600G",
+      "brand": "AMD",
+      "games": 69,
+      "applications": 79,
+      "publicApplications": 0,
+      "igpu": 16,
+      "synthetic": 17,
+      "videos": 5,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-5600f",
+      "name": "Ryzen 5 5600F",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5600",
+      "name": "Ryzen 5 5600",
+      "brand": "AMD",
+      "games": 51,
+      "applications": 35,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 17,
+      "videos": 5,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-5-5500x3d",
+      "name": "Ryzen 5 5500X3D",
+      "brand": "AMD",
+      "games": 3,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 3,
+      "countriesWithPrice": [
+        "PE"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5500gt",
+      "name": "Ryzen 5 5500GT",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 19,
+      "synthetic": 11,
+      "videos": 3,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5500f",
+      "name": "Ryzen 5 5500F",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 2,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "name": "Ryzen 5 5500",
+      "brand": "AMD",
+      "games": 56,
+      "applications": 87,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 17,
+      "videos": 3,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "amd-ryzen-3-5305ge",
+      "name": "Ryzen 3 5305GE",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 0,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-3-5305g",
+      "name": "Ryzen 3 5305G",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 0,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-3-5300ge",
+      "name": "Ryzen 3 5300GE",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "amd-ryzen-3-5300g",
+      "name": "Ryzen 3 5300G",
+      "brand": "AMD",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 7,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-ultra-9-285k",
+      "name": "Core Ultra 9 285K",
+      "brand": "Intel",
+      "games": 85,
+      "applications": 31,
+      "publicApplications": 1,
+      "igpu": 12,
+      "synthetic": 15,
+      "videos": 6,
+      "countriesWithPrice": [
+        "PE"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-9-285",
+      "name": "Core Ultra 9 285",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-ultra-7-270k-plus",
+      "name": "Core Ultra 7 270K Plus",
+      "brand": "Intel",
+      "games": 35,
+      "applications": 13,
+      "publicApplications": 0,
+      "igpu": 4,
+      "synthetic": 13,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-7-265kf",
+      "name": "Core Ultra 7 265KF",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-ultra-7-265k",
+      "name": "Core Ultra 7 265K",
+      "brand": "Intel",
+      "games": 70,
+      "applications": 25,
+      "publicApplications": 2,
+      "igpu": 12,
+      "synthetic": 15,
+      "videos": 2,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-7-265f",
+      "name": "Core Ultra 7 265F",
+      "brand": "Intel",
+      "games": 5,
+      "applications": 4,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 14,
+      "videos": 0,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-7-265",
+      "name": "Core Ultra 7 265",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-ultra-5-250k-plus",
+      "name": "Core Ultra 5 250K Plus",
+      "brand": "Intel",
+      "games": 37,
+      "applications": 13,
+      "publicApplications": 1,
+      "igpu": 4,
+      "synthetic": 13,
+      "videos": 5,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR",
+        "BR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-5-245kf",
+      "name": "Core Ultra 5 245KF",
+      "brand": "Intel",
+      "games": 12,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-ultra-5-245k",
+      "name": "Core Ultra 5 245K",
+      "brand": "Intel",
+      "games": 50,
+      "applications": 25,
+      "publicApplications": 1,
+      "igpu": 12,
+      "synthetic": 15,
+      "videos": 2,
+      "countriesWithPrice": [
+        "AR",
+        "CL"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-5-245",
+      "name": "Core Ultra 5 245",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-ultra-5-235",
+      "name": "Core Ultra 5 235",
+      "brand": "Intel",
+      "games": 25,
+      "applications": 13,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 13,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-5-225f",
+      "name": "Core Ultra 5 225F",
+      "brand": "Intel",
+      "games": 25,
+      "applications": 13,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 13,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "AR",
+        "BR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-ultra-5-225",
+      "name": "Core Ultra 5 225",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE",
+        "AR",
+        "BR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-14900ks",
+      "name": "Core i9-14900KS",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-14900kf",
+      "name": "Core i9-14900KF",
+      "brand": "Intel",
+      "games": 24,
+      "applications": 2,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-14900k",
+      "name": "Core i9-14900K",
+      "brand": "Intel",
+      "games": 78,
+      "applications": 44,
+      "publicApplications": 1,
+      "igpu": 18,
+      "synthetic": 23,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE",
+        "BR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i9-14900f",
+      "name": "Core i9-14900F",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-14900",
+      "name": "Core i9-14900",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-14700kf",
+      "name": "Core i7-14700KF",
+      "brand": "Intel",
+      "games": 12,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "name": "Core i7-14700K",
+      "brand": "Intel",
+      "games": 87,
+      "applications": 50,
+      "publicApplications": 2,
+      "igpu": 20,
+      "synthetic": 21,
+      "videos": 3,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i7-14700f",
+      "name": "Core i7-14700F",
+      "brand": "Intel",
+      "games": 5,
+      "applications": 4,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 14,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-14700",
+      "name": "Core i7-14700",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR",
+        "BR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-14600kf",
+      "name": "Core i5-14600KF",
+      "brand": "Intel",
+      "games": 36,
+      "applications": 1,
+      "publicApplications": 2,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR",
+        "BR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-14600k",
+      "name": "Core i5-14600K",
+      "brand": "Intel",
+      "games": 87,
+      "applications": 48,
+      "publicApplications": 0,
+      "igpu": 20,
+      "synthetic": 21,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-14600",
+      "name": "Core i5-14600",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-14500",
+      "name": "Core i5-14500",
+      "brand": "Intel",
+      "games": 25,
+      "applications": 12,
+      "publicApplications": 0,
+      "igpu": 4,
+      "synthetic": 13,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-14400f",
+      "name": "Core i5-14400F",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-14400",
+      "name": "Core i5-14400",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR",
+        "BR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i3-14100f",
+      "name": "Core i3-14100F",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i3-14100",
+      "name": "Core i3-14100",
+      "brand": "Intel",
+      "games": 20,
+      "applications": 12,
+      "publicApplications": 0,
+      "igpu": 4,
+      "synthetic": 13,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR",
+        "CL"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i9-13900ks",
+      "name": "Core i9-13900KS",
+      "brand": "Intel",
+      "games": 28,
+      "applications": 37,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i9-13900kf",
+      "name": "Core i9-13900KF",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-13900k",
+      "name": "Core i9-13900K",
+      "brand": "Intel",
+      "games": 51,
+      "applications": 65,
+      "publicApplications": 0,
+      "igpu": 2,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i9-13900f",
+      "name": "Core i9-13900F",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-13900",
+      "name": "Core i9-13900",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-13700kf",
+      "name": "Core i7-13700KF",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-13700k",
+      "name": "Core i7-13700K",
+      "brand": "Intel",
+      "games": 108,
+      "applications": 89,
+      "publicApplications": 0,
+      "igpu": 10,
+      "synthetic": 17,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i7-13700f",
+      "name": "Core i7-13700F",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-13700",
+      "name": "Core i7-13700",
+      "brand": "Intel",
+      "games": 57,
+      "applications": 12,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-13600kf",
+      "name": "Core i5-13600KF",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-13600k",
+      "name": "Core i5-13600K",
+      "brand": "Intel",
+      "games": 65,
+      "applications": 75,
+      "publicApplications": 0,
+      "igpu": 10,
+      "synthetic": 17,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-13600",
+      "name": "Core i5-13600",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 0,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-13500",
+      "name": "Core i5-13500",
+      "brand": "Intel",
+      "games": 28,
+      "applications": 49,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-13400f",
+      "name": "Core i5-13400F",
+      "brand": "Intel",
+      "games": 7,
+      "applications": 26,
+      "publicApplications": 1,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-13400",
+      "name": "Core i5-13400",
+      "brand": "Intel",
+      "games": 85,
+      "applications": 35,
+      "publicApplications": 0,
+      "igpu": 8,
+      "synthetic": 17,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i3-13100f",
+      "name": "Core i3-13100F",
+      "brand": "Intel",
+      "games": 9,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "CL"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i3-13100",
+      "name": "Core i3-13100",
+      "brand": "Intel",
+      "games": 28,
+      "applications": 23,
+      "publicApplications": 0,
+      "igpu": 6,
+      "synthetic": 17,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i3-12100f",
+      "name": "Core i3-12100F",
+      "brand": "Intel",
+      "games": 14,
+      "applications": 40,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 3,
+      "countriesWithPrice": [
+        "AR",
+        "CL"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i3-12100",
+      "name": "Core i3-12100",
+      "brand": "Intel",
+      "games": 14,
+      "applications": 12,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-12400",
+      "name": "Core i5-12400",
+      "brand": "Intel",
+      "games": 28,
+      "applications": 64,
+      "publicApplications": 0,
+      "igpu": 2,
+      "synthetic": 11,
+      "videos": 3,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-12400f",
+      "name": "Core i5-12400F",
+      "brand": "Intel",
+      "games": 57,
+      "applications": 12,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 3,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i5-12600k",
+      "name": "Core i5-12600K",
+      "brand": "Intel",
+      "games": 51,
+      "applications": 64,
+      "publicApplications": 0,
+      "igpu": 2,
+      "synthetic": 11,
+      "videos": 5,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-12600kf",
+      "name": "Core i5-12600KF",
+      "brand": "Intel",
+      "games": 1,
+      "applications": 1,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-12700",
+      "name": "Core i7-12700",
+      "brand": "Intel",
+      "games": 57,
+      "applications": 12,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-12700f",
+      "name": "Core i7-12700F",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i7-12700k",
+      "name": "Core i7-12700K",
+      "brand": "Intel",
+      "games": 51,
+      "applications": 87,
+      "publicApplications": 0,
+      "igpu": 6,
+      "synthetic": 17,
+      "videos": 4,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i7-12700kf",
+      "name": "Core i7-12700KF",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-12900",
+      "name": "Core i9-12900",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 40,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [
+        "AR"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i9-12900f",
+      "name": "Core i9-12900F",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-12900k",
+      "name": "Core i9-12900K",
+      "brand": "Intel",
+      "games": 78,
+      "applications": 79,
+      "publicApplications": 0,
+      "igpu": 6,
+      "synthetic": 17,
+      "videos": 5,
+      "countriesWithPrice": [
+        "PE",
+        "MX"
+      ],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i9-12900kf",
+      "name": "Core i9-12900KF",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [
+        "PE",
+        "MX",
+        "AR"
+      ],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i3-12300",
+      "name": "Core i3-12300",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 2,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    },
+    {
+      "id": "intel-core-i9-12900ks",
+      "name": "Core i9-12900KS",
+      "brand": "Intel",
+      "games": 14,
+      "applications": 52,
+      "publicApplications": 0,
+      "igpu": 4,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-12500",
+      "name": "Core i5-12500",
+      "brand": "Intel",
+      "games": 14,
+      "applications": 40,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 4,
+      "countriesWithPrice": [],
+      "measuredHighLoad": true
+    },
+    {
+      "id": "intel-core-i5-12600",
+      "name": "Core i5-12600",
+      "brand": "Intel",
+      "games": 0,
+      "applications": 0,
+      "publicApplications": 0,
+      "igpu": 0,
+      "synthetic": 11,
+      "videos": 1,
+      "countriesWithPrice": [],
+      "measuredHighLoad": false
+    }
+  ]
+}
