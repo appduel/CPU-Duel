@@ -157,6 +157,7 @@ def discover_peru(store, seeds, cpus, fetch=get):
 def run():
     parser=argparse.ArgumentParser();parser.add_argument('--limit',type=int,default=5000); args=parser.parse_args()
     feed=json.loads((ROOT/'data/prices.json').read_text());cpus=json.loads((ROOT/'data/cpus.json').read_text())['cpus']
+    feed['offers']=[o for o in feed['offers'] if 'crishardwarestore.com.pe' not in o['url'] and re.sub(r'[^a-z]','',o['store'].lower()) not in {'crishardware','crishardwarestore','compunetstore','totemhardware','tecware'}]
     audit={'runAt':datetime.now(timezone.utc).isoformat(),'checked':[],'errors':[]}
     try:
         fx=json.loads(get('https://open.er-api.com/v6/latest/USD'))
