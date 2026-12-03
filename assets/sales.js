@@ -1,5 +1,6 @@
 /* Official sales documents and explicitly labelled manufacturer laboratory indices. */
 const salesDocs23=DATABASE.salesDocuments||[];
+const historical5000=DATABASE.amdHistoricalReferences;
 let salesFilter23='pair',labCategory23='all',labTest23='';
 function salesDocuments23(cpus=activePair||[],filter=salesFilter23){return salesDocs23.filter(d=>filter==='all'||filter==='pair'&&d.cpus.some(id=>cpus.includes(id))||filter===d.family)}
 function ensureSales23(){
@@ -14,10 +15,10 @@ function renderSales23(){
  if(!activePair)return;ensureSales23();
  let root=$('#sales-documents23');if(!root){root=document.createElement('div');root.id='sales-documents23';$('#sales h2').after(root)}
  const docs=salesDocuments23();
- root.innerHTML='<div class="sales23-heading"><span class="capsule">7 documentos AMD · Español</span><label>Material para<select id="sales-family23">'+[['pair','Esta comparación'],['all','Todas las familias'],...[...new Set(salesDocs23.map(d=>d.family))].map(v=>[v,v])].map(([v,l])=>'<option value="'+esc(v)+'"'+(v===salesFilter23?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label></div><div class="sales23-grid">'+docs.map(d=>'<article class="sales23-card"><button class="sales23-cover" data-sales-open="'+d.id+'" aria-label="'+esc('Ver '+d.title)+'"><img loading="lazy" src="'+d.pages[0]+'" alt="'+esc(d.title)+'"/></button><div><small>'+esc(d.kind+' · '+d.date)+'</small><h3>'+esc(d.title)+'</h3>'+(d.note?'<details><summary>Alcance</summary><p>'+esc(d.note)+'</p></details>':'')+'<button data-sales-open="'+d.id+'">Ver documento</button></div></article>').join('')+'</div>'+(!docs.length?'<p>Sin documento específico para esta selección. Elige otra familia para explorar el material disponible.</p>':'');
+ root.innerHTML='<div class="sales23-heading"><span class="capsule">7 documentos AMD · Español</span><label>Material para<select id="sales-family23">'+[['pair','Esta comparación'],['all','Todas las familias'],...[...new Set([...salesDocs23.map(d=>d.family),'Ryzen 5000'])].map(v=>[v,v])].map(([v,l])=>'<option value="'+esc(v)+'"'+(v===salesFilter23?' selected':'')+'>'+esc(l)+'</option>').join('')+'</select></label></div><div class="sales23-grid">'+docs.map(d=>'<article class="sales23-card"><button class="sales23-cover" data-sales-open="'+d.id+'" aria-label="'+esc('Ver '+d.title)+'"><img loading="lazy" src="'+d.pages[0]+'" alt="'+esc(d.title)+'"/></button><div><small>'+esc(d.kind+' · '+d.date)+'</small><h3>'+esc(d.title)+'</h3>'+(d.note?'<details><summary>Alcance</summary><p>'+esc(d.note)+'</p></details>':'')+'<button data-sales-open="'+d.id+'">Ver documento</button></div></article>').join('')+'</div>'+(!docs.length&&salesFilter23!=='Ryzen 5000'?'<p>Sin documento específico para esta selección. Elige otra familia para explorar el material disponible.</p>':'');
  $('#sales-family23').onchange=e=>{salesFilter23=e.target.value;renderSales23()};
  root.onclick=e=>{const b=e.target.closest('[data-sales-open]');if(b)openSalesDoc23(b.dataset.salesOpen)};
- renderLabs23();
+ renderLabs23();renderHistorical5000();
 }
 function openSalesDoc23(id){
  const d=salesDocs23.find(d=>d.id===id);if(!d)return;
@@ -61,3 +62,12 @@ if(typeof TRANSLATIONS!=='undefined'){TRANSLATIONS.push(
  ['Sin documento específico para esta selección. Elige otra familia para explorar el material disponible.','Sem documento específico para esta seleção. Escolha outra família para explorar os materiais disponíveis.','No specific document for this selection. Choose another family to explore available material.'],
  ['Datos del fabricante · índice relativo publicado; no son FPS ni puntajes brutos. Consulta las condiciones y la gráfica original.','Dados do fabricante · índice relativo publicado; não são FPS nem pontuações brutas. Consulte as condições e o gráfico original.','Manufacturer data · published relative index; not FPS or raw scores. Check the conditions and original chart.']
  );applyLanguage()}
+
+function renderHistorical5000(){
+ const host=$('#sales-documents23');if(!host||!historical5000)return;
+ const h=historical5000, ids=activePair||[], show=salesFilter23==='all'||salesFilter23==='Ryzen 5000'||salesFilter23==='pair'&&ids.some(id=>byId(id)?.series==='Ryzen 5000');
+ let panel=$('#historical5000');if(!panel){panel=document.createElement('section');panel.id='historical5000';panel.className='info-card';host.after(panel)}
+ panel.hidden=!show;if(!show)return;
+ const groups=h.groups.filter(g=>salesFilter23!=='pair'||ids.includes(g.cpu));const s=h.rawScores;
+ panel.innerHTML='<h3>Ryzen 5000 · AMD Performance Labs (2020)</h3><p>Referencias históricas del fabricante. No se mezclan con FPS, rankings ni pruebas independientes.</p>'+groups.map(g=>'<details open><summary>'+esc(g.title)+'</summary><p>'+esc(g.notes)+'</p><div style="display:grid;gap:8px">'+g.rows.map(([test,ref,pct])=>'<div style="border-bottom:1px solid var(--line);padding:8px 0"><b>'+esc(test)+'</b><div style="color:var(--muted);font-size:13px">vs. '+esc(ref)+'</div><strong style="color:#f47742">Hasta +'+pct+'%</strong></div>').join('')+'</div></details>').join('')+'<details open><summary>'+esc(s.title)+'</summary><p>'+esc(s.notes)+'</p>'+s.scores.map(([id,v])=>'<p>'+esc(byId(id).name)+' · '+v+' puntos</p>').join('')+'<p>'+esc(s.reference.name)+' · '+s.reference.value+' puntos</p></details>'+link('https://github.com/appduel/CPU-Duel/blob/main/docs/amd-ryzen-5000-performance.md','Consultar transcripción y fuentes');
+}
