@@ -5,7 +5,7 @@ No browser sessions, CAPTCHA bypass, guessed prices or cross-model estimates.
 """
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin, unquote
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -105,6 +105,55 @@ def compra_offers(catalogue, cpus):
           'method':'Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock'}})
     return found
 
+# Public retail catalogues; never import unverified listing prices.
+PERU_CATALOGUES = [["Importaciones Impacto","https://www.impacto.com.pe/search?brand=AMD","https://www.impacto.com.pe/search?brand=INTEL"],["SercoPlus","https://sercoplus.com/37-procesadores"],["Memory Kings","https://www.memorykings.pe/filtros/9/amd","https://www.memorykings.pe/filtros/1/intel-procesadores"],["C&C Computer","https://cyccomputer.pe/"],["Compu & Vision","https://compuvisionperu.pe/CYM/shop-list-prod-mac2.php","https://compuvisionperu.pe/"],["Infotec","https://infotec.com.pe/31-procesadores"],["Grupo Computer Shop","https://computershopperu.com/","https://computershopperu.com/categoria/91-amd-ryzen-series-7000"],["Mi PC Lista","https://mipclista.com.pe/"],["Mesajil Hermanos","https://mesajil.com/categoria-producto/componentes-para-pc/procesador"],["Loginstore","https://www.loginstore.com/componentes-para-pc/procesadores"],["Cybercat S.A.C","https://www.cybercatsac.com/productos-cybercat"],["Venty","https://ventyweb.com/c/componentes/"],["Rayotec","https://rayotec.pe/product-category/procesadores/"],["Teslards","https://store.teslards.pe/product-category/procesador/amd/","https://store.teslards.pe/shop/"]]
+def site_host(url):
+    return (urlsplit(url).hostname or '').removeprefix('www.')
+
+class CatalogueLinks(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.links=[]; self.current=None
+    def handle_starttag(self, tag, attrs):
+        if tag=='a':
+            a=dict(attrs); self.current=[a.get('href',''),a.get('title','')+' '+a.get('aria-label','')]
+    def handle_data(self, data):
+        if self.current is not None: self.current[1]+=' '+data
+    def handle_endtag(self, tag):
+        if tag=='a' and self.current is not None:
+            self.links.append(self.current); self.current=None
+
+def discover_peru(store, seeds, cpus, fetch=get):
+    hosts={site_host(u) for u in seeds}; seen=set(); queue=list(seeds); candidates={}; failures=[]
+    while queue and len(seen)<12:
+        page=queue.pop(0)
+        if page in seen: continue
+        seen.add(page)
+        try:
+            parser=CatalogueLinks(); parser.feed(fetch(page))
+        except Exception as e:
+            failures.append({'url':page,'reason':str(e)}); continue
+        for href,label in parser.links:
+            url=urljoin(page,href).split('#')[0]; u=urlsplit(url)
+            if u.scheme!='https' or site_host(url) not in hosts or u.username or not href: continue
+            if re.search(r'add.to.cart|carrito|checkout|compare|wishlist|login',url,re.I): continue
+            title=label+' '+unquote(u.path)
+            model=exact_model(title,cpus)
+            if model and url not in seen and url not in seeds:
+                candidates[url]=model
+            elif url not in seen and url not in queue and len(queue)<20 and (re.search(r'procesador|microprocesador|processor|ryzen.series|intel.core',title,re.I) or re.search(r'(?:[?&]page=|/page/)\d+',url)):
+                queue.append(url)
+    def verify(item):
+        url,model=item
+        offer={'id':hashlib.sha256(url.encode()).hexdigest()[:16],'cpu':model,'country':'PE','currency':'PEN','store':store,'url':url,'condition':'Producto individual','shippingIncluded':False}
+        try:
+            return check_product(offer,cpus,fetch),None
+        except Exception as e:
+            return None,{'url':url,'reason':str(e)}
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        results=list(executor.map(verify,list(candidates.items())[:100]))
+    offers=[o for o,e in results if o]
+    return offers,{'store':store,'pages':len(seen),'candidates':len(candidates),'verified':len(offers),'errors':(failures+[e for o,e in results if e])[:20]}
+
 def run():
     parser=argparse.ArgumentParser();parser.add_argument('--limit',type=int,default=5000); args=parser.parse_args()
     feed=json.loads((ROOT/'data/prices.json').read_text());cpus=json.loads((ROOT/'data/cpus.json').read_text())['cpus']
@@ -137,6 +186,19 @@ def run():
             audit['checked'].append({'url':old['url'],'result':'not_verified' if error else 'verified',
              'reason':error,'retainedDate':old['checkedAt'] if error else None})
             if new:feed['offers'][feed['offers'].index(old)]=new
+    audit['peruCatalogues']=[]
+    # Run one store at a time; preserve prior offers on unavailable catalogues.
+    for store,*seeds in PERU_CATALOGUES:
+        try:
+            fresh,report=discover_peru(store,seeds,cpus)
+            audit['peruCatalogues'].append(report)
+            old={o['url']:o for o in feed['offers']}
+            for o in fresh:
+                if o['url'] in old: o['id']=old[o['url']]['id']
+                old[o['url']]=o
+            feed['offers']=list(old.values())
+        except Exception as e:
+            audit['errors'].append({'source':store,'reason':str(e)})
     feed['updated']=TODAY
     (ROOT/'data/prices.json').write_text(json.dumps(feed,ensure_ascii=False,indent=2)+'\n')
     (ROOT/'data/price-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n')
