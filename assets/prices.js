@@ -24,6 +24,16 @@ function renderCpuPrices22(){
 function ensurePricePlacement20(){
  const prices=$('#prices'),technology=$('#technology');if(!prices||!technology)return;const parent=prices.parentElement;if(parent?.tagName==='DETAILS')parent.hidden=true;if(technology.nextElementSibling!==prices)technology.after(prices);prices.hidden=false;const nav=$('.quick-links');if(nav&&!nav.querySelector('[data-section="prices"]')){const button=document.createElement('button');button.dataset.section='prices';button.setAttribute('aria-pressed','false');button.textContent='Precios';const before=nav.querySelector('[data-section="videos"]');if(before)before.before(button);else nav.append(button)}
 }
+const peruReferenceStores20=[["Importaciones Impacto","11c83553_b"],["SercoPlus","11gyxf5ksv"],["Memory Kings","11h9rxnbfy"],["C&C Computer","11b86vrh6q"],["Compu & Vision","11b5ywp3g7"],["Infotec","11b5ysch94"],["Grupo Computer Shop","11x0qbxln2"],["Mi PC Lista","11x60v5x88"],["Totem Hardware","11mvv6rnbt"],["Compunet Store","11h8h19v1b"],["Mesajil Hermanos","11fjvzs83k"],["Loginstore","1ptyggbqz"],["Cybercat S.A.C","11pq0vhbz2"],["Venty","11bbwp44gc"],["Rayotec","11y2cxk05k"],["Teslards","11ll7hc1tr"],["Tecware","11gwgn3gb6"]];
+function renderPeruReferences20(country){
+ const cards=$('#price-cards');if(!cards)return;
+ let panel=$('#peru-reference-stores20');
+ if(!panel){panel=document.createElement('details');panel.id='peru-reference-stores20';panel.className='info-card price20-more';cards.after(panel);}
+ panel.hidden=country!=='PE';
+ if(country!=='PE')return;
+ const available=new Set(pricing20.offers.filter(o=>o.country==='PE'&&o.status!=='out_of_stock').map(o=>o.store.toLowerCase()));
+ panel.innerHTML='<summary><b>🇵🇪 Tiendas de referencia – Perú ('+peruReferenceStores20.length+')</b></summary><p>Referencias comerciales para cotizar procesadores. La inclusión no implica stock, precio verificado ni afiliación.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px">'+peruReferenceStores20.map(([name,id])=>'<div style="border:1px solid var(--line);border-radius:9px;padding:10px;min-width:0">'+link('https://www.google.com/search?kgmid=%2Fg%2F'+id,name)+(available.has(name.toLowerCase())?'<small style="display:block;color:var(--muted)">Con ofertas registradas</small>':'')+'</div>').join('')+'</div>';
+}
 function renderPriceOffers20(){
  if(!activePair)return;const country=$('#app-country').value,m=market20[country],all=pricing20.offers.filter(o=>o.country===country&&o.status!=='out_of_stock'),count=new Set(all.map(o=>o.cpu)).size;
  renderCpuPrices22();
@@ -34,7 +44,7 @@ function renderPriceOffers20(){
  $('#price-cards').innerHTML=pair().map(c=>{const offers=offersForCpu20(c.id,country),first=offers[0],search='https://www.google.com/search?q='+encodeURIComponent(c.name+' precio '+m[0]);return '<article class="info-card price20-card '+brandClass(c)+'"><h3>'+esc(c.name)+'</h3>'+(first?'<div class="price20-label">Menor precio entre las ofertas consultadas</div>'+compactOffer20(first,true)+(offers.length>1?'<details class="price20-more"><summary>Ver otras ofertas ('+(offers.length-1)+')</summary>'+offers.slice(1).map(o=>compactOffer20(o)).join('')+'</details>':''):'<div class="price20-missing"><b>Sin oferta verificada en este país</b><p>Conservamos el modelo y sus pruebas. No usamos el precio de otra variante.</p>'+link(search,'Buscar precio')+'</div>')+'</article>'}).join('');
 }
 const renderPricesBefore20=renderPrices;
-renderPrices=function(){renderPricesBefore20();ensurePricePlacement20();renderPriceOffers20()};
+renderPrices=function(){renderPricesBefore20();ensurePricePlacement20();renderPriceOffers20();renderPeruReferences20($('#app-country').value)};
 const chipsetBefore20=chipsetAdvice;
 chipsetAdvice=function(c){
  const base=chipsetBefore20(c);if(c.brand!=='AMD')return base;
