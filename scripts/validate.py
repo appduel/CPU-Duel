@@ -3,7 +3,7 @@ from urllib.parse import urlsplit
 import json,re,math
 ROOT=Path(__file__).resolve().parents[1]
 db=json.loads((ROOT/'data/cpus.json').read_text());feed=json.loads((ROOT/'data/prices.json').read_text());h=(ROOT/'index.html').read_text();ids={c['id'] for c in db['cpus']};currencies={'PE':'PEN','MX':'MXN','AR':'ARS','BR':'BRL','CL':'CLP'}
-assert len(ids)==len(db['cpus'])==126
+assert len(ids)==len(db['cpus']) and len(ids)>=126
 sourceids={s['id'] for s in db['sources']}
 for test in db['benchmarks']:
  assert test['source'] in sourceids
@@ -40,3 +40,16 @@ for cpu in db['cpus']:
 assert (ROOT/'manifest.webmanifest').is_file() and (ROOT/'sw.js').is_file()
 assert 'summaryEligible!==false' in h
 print('PASS: video IDs and chapters, power provenance, duplicate IDs, offline manifest and headline exclusions.')
+
+# Uploaded AMD documents and relative laboratory indices retain exact provenance.
+import hashlib
+for doc in db.get('salesDocuments',[]):
+ assert set(doc['cpus'])<=ids and doc['pages']
+ pdf=ROOT/doc['pdf'];assert pdf.is_file() and hashlib.sha256(pdf.read_bytes()).hexdigest()==doc['sha256']
+ assert all((ROOT/page).is_file() for page in doc['pages'])
+for t in db['benchmarks']:
+ if not t.get('relative'):continue
+ assert t.get('manufacturerProvided') and t.get('summaryEligible') is False and t.get('rankingEligible') is False
+ assert 'índice relativo' in t['unit'] and 'FPS' not in t['unit'] and 100 in t['values'].values()
+ assert next(s for s in db['sources'] if s['id']==t['source']).get('manufacturerProvided')
+print('PASS: sales PDFs match original hashes; offline pages exist; manufacturer indices have base 100 and cannot enter global rankings or gaming aggregates.')

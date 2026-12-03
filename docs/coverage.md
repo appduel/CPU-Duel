@@ -1,14 +1,16 @@
 # Cobertura de CPU Duel v1.0
 
-Catálogo: 2026-12-03. 126 modelos, 586 pruebas y 9521 resultados numéricos. 238 fuentes y 146 videos.
+Catálogo: 2026-12-03. 127 modelos, 650 pruebas y 9656 resultados numéricos. 246 fuentes y 146 videos.
+
+64 registros (135 valores) son índices relativos del fabricante, no FPS ni puntajes brutos. Hay 7 documentos de venta con páginas disponibles sin conexión.
 
 Los contadores son registros disponibles, no certifican que todos los pares compartan el mismo laboratorio. Un FPS con GPU dedicada no representa los gráficos integrados. Los resultados comunitarios individuales no generan porcentajes comparativos.
 
 ## Límites verificables
 
-- 76 modelos tienen juegos medidos; 73 tienen aplicaciones de laboratorio.
+- 77 modelos tienen juegos medidos; 74 tienen aplicaciones de laboratorio.
 - 6 variantes no tienen una medición pública verificada en esta base. Conservan su ficha oficial; no heredan cifras de otra variante.
-- 17 modelos no tienen video exacto verificado. La app ofrece una búsqueda del modelo, identificada como búsqueda.
+- 18 modelos no tienen video exacto verificado. La app ofrece una búsqueda del modelo, identificada como búsqueda.
 - No se incorporó Assassin’s Creed Shadows de Mogalabo por una configuración publicada incompatible (DLSS con Radeon), ni su promedio mixto con cuadros generados.
 - Los nuevos registros Notebookcheck tienen límites de potencia desactivados. Se indica en cada medición.
 - Los nuevos resultados de Blender Open Data son envíos individuales con versión y sistema, consultados mediante el índice de la ficha oficial.
@@ -17,14 +19,14 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 
 | Modelo | Juegos | Apps de laboratorio | Apps públicas | iGPU | Sintéticas | Videos | Países con precio |
 |---|---:|---:|---:|---:|---:|---:|---|
-| Ryzen 9 9950X3D2 Dual Edition | 25 | 15 | 0 | 4 | 13 | 2 | AR |
-| Ryzen 9 9950X3D | 31 | 17 | 0 | 8 | 13 | 2 | PE, AR |
+| Ryzen 9 9950X3D2 Dual Edition | 25 | 36 | 0 | 4 | 13 | 2 | AR |
+| Ryzen 9 9950X3D | 31 | 38 | 0 | 8 | 13 | 2 | PE, AR |
 | Ryzen 9 9950X | 68 | 29 | 0 | 12 | 15 | 5 | PE, AR |
 | Ryzen 9 9900X3D | 35 | 17 | 0 | 8 | 13 | 1 | AR |
 | Ryzen 9 9900X | 50 | 25 | 0 | 12 | 15 | 1 | PE, AR |
-| Ryzen 7 9800X3D | 86 | 39 | 0 | 12 | 20 | 3 | PE, MX, AR, BR |
-| Ryzen 7 9700X | 65 | 29 | 0 | 12 | 18 | 1 | PE, MX, AR |
-| Ryzen 5 9600X | 59 | 25 | 0 | 12 | 15 | 1 | PE, MX, AR |
+| Ryzen 7 9800X3D | 99 | 46 | 0 | 12 | 20 | 3 | PE, MX, AR, BR |
+| Ryzen 7 9700X | 65 | 32 | 0 | 12 | 18 | 1 | PE, MX, AR |
+| Ryzen 5 9600X | 59 | 28 | 0 | 12 | 15 | 1 | PE, MX, AR |
 | Ryzen 7 8700G | 78 | 60 | 0 | 28 | 21 | 2 | AR, CL |
 | Ryzen 5 8600G | 78 | 60 | 0 | 28 | 21 | 1 | PE, MX, AR, BR, CL |
 | Ryzen 5 8500G | 28 | 23 | 0 | 14 | 17 | 1 | PE, MX, AR |
@@ -37,7 +39,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 7 7700X3D | 25 | 13 | 0 | 4 | 13 | 1 | AR, CL |
 | Ryzen 7 7700X | 90 | 87 | 0 | 18 | 19 | 1 | PE, AR |
 | Ryzen 7 7700 | 105 | 92 | 0 | 20 | 24 | 2 | MX, AR |
-| Ryzen 5 7600X3D | 25 | 12 | 0 | 8 | 13 | 1 | AR |
+| Ryzen 5 7600X3D | 29 | 12 | 0 | 8 | 13 | 1 | AR |
 | Ryzen 5 7600X | 115 | 100 | 0 | 22 | 21 | 1 | PE, AR |
 | Ryzen 5 7600 | 42 | 63 | 0 | 8 | 17 | 1 | MX, AR |
 | Ryzen 5 7500X3D | 25 | 13 | 0 | 8 | 13 | 2 | PE |
@@ -77,14 +79,14 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 3 5305G | 0 | 0 | 0 | 0 | 0 | 0 | Sin oferta verificada |
 | Ryzen 3 5300GE | 0 | 0 | 0 | 0 | 11 | 2 | Sin oferta verificada |
 | Ryzen 3 5300G | 0 | 0 | 0 | 7 | 11 | 2 | Sin oferta verificada |
-| Core Ultra 9 285K | 85 | 31 | 1 | 12 | 15 | 6 | PE |
+| Core Ultra 9 285K | 98 | 38 | 1 | 12 | 15 | 6 | PE |
 | Core Ultra 9 285 | 0 | 0 | 1 | 0 | 11 | 0 | MX, AR |
-| Core Ultra 7 270K Plus | 35 | 13 | 0 | 4 | 13 | 2 | PE, AR |
+| Core Ultra 7 270K Plus | 35 | 16 | 0 | 4 | 13 | 2 | PE, AR |
 | Core Ultra 7 265KF | 0 | 0 | 1 | 0 | 11 | 2 | MX |
 | Core Ultra 7 265K | 70 | 25 | 2 | 12 | 15 | 2 | AR |
 | Core Ultra 7 265F | 5 | 4 | 0 | 0 | 14 | 0 | AR |
 | Core Ultra 7 265 | 0 | 0 | 1 | 0 | 11 | 1 | AR |
-| Core Ultra 5 250K Plus | 37 | 13 | 1 | 4 | 13 | 5 | PE, MX, AR, BR |
+| Core Ultra 5 250K Plus | 41 | 16 | 1 | 4 | 13 | 5 | PE, MX, AR, BR |
 | Core Ultra 5 245KF | 12 | 0 | 1 | 0 | 11 | 1 | MX, AR |
 | Core Ultra 5 245K | 50 | 25 | 1 | 12 | 15 | 2 | AR, CL |
 | Core Ultra 5 245 | 0 | 0 | 0 | 0 | 11 | 0 | Sin oferta verificada |
@@ -143,3 +145,4 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Core i9-12900KS | 14 | 52 | 0 | 4 | 11 | 1 | Sin oferta verificada |
 | Core i5-12500 | 14 | 40 | 0 | 0 | 11 | 4 | Sin oferta verificada |
 | Core i5-12600 | 0 | 0 | 0 | 0 | 11 | 1 | Sin oferta verificada |
+| Ryzen 7 9850X3D | 26 | 7 | 0 | 0 | 0 | 0 | Sin oferta verificada |

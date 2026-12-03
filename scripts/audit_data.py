@@ -17,7 +17,7 @@ for c in db['cpus']:
      'countriesWithPrice':[country for country in feed['countries'] if any(o['cpu']==c['id'] and o['country']==country and o['status']!='out_of_stock' for o in feed['offers'])],
      'measuredHighLoad':bool(c.get('highLoad'))})
 report={'catalogueDate':db['updated'],'models':len(rows),'benchmarkRecords':len(db['benchmarks']),
- 'numericResults':sum(len(t['values']) for t in db['benchmarks']), 'sources':len(db['sources']),'videos':len(db['videos']),
+ 'numericResults':sum(len(t['values']) for t in db['benchmarks']), 'manufacturerRelativeRecords':sum(bool(t.get('relative')) for t in db['benchmarks']), 'manufacturerRelativeValues':sum(len(t['values']) for t in db['benchmarks'] if t.get('relative')), 'salesDocuments':len(db.get('salesDocuments',[])), 'sources':len(db['sources']),'videos':len(db['videos']),
  'modelsWithGames':sum(r['games']>0 for r in rows),'modelsWithLabApplications':sum(r['applications']>0 for r in rows),
  'modelsWithoutBenchmarks':[r['id'] for r in rows if not any([r['games'],r['applications'],r['publicApplications'],r['igpu'],r['synthetic']])],
  'modelsWithoutVideo':[r['id'] for r in rows if r['videos']==0], 'coverage':rows}
@@ -28,6 +28,8 @@ counts={country:{'offers':sum(o['country']==country and o['status']!='out_of_sto
 text=f'''# Cobertura de CPU Duel v1.0
 
 Catálogo: {db['updated']}. {len(rows)} modelos, {len(db['benchmarks'])} pruebas y {report['numericResults']} resultados numéricos. {len(db['sources'])} fuentes y {len(db['videos'])} videos.
+
+{report['manufacturerRelativeRecords']} registros ({report['manufacturerRelativeValues']} valores) son índices relativos del fabricante, no FPS ni puntajes brutos. Hay {report['salesDocuments']} documentos de venta con páginas disponibles sin conexión.
 
 Los contadores son registros disponibles, no certifican que todos los pares compartan el mismo laboratorio. Un FPS con GPU dedicada no representa los gráficos integrados. Los resultados comunitarios individuales no generan porcentajes comparativos.
 

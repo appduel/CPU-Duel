@@ -4897,6 +4897,31 @@
         "date": "2026-12-01",
         "benchmarkVersion": "PerformanceTest V10"
       }
+    },
+    {
+      "id": "amd-ryzen-7-9850x3d",
+      "brand": "AMD",
+      "name": "Ryzen 7 9850X3D",
+      "series": "Ryzen 9000",
+      "cores": 8,
+      "threads": 16,
+      "boost": 5.6,
+      "l2": 8,
+      "l3": 96,
+      "watts": 120,
+      "maxW": null,
+      "arch": "Zen 5",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "gpu": "AMD Radeon Graphics",
+      "npu": null,
+      "url": "https://www.amd.com/es/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9850x3d.html",
+      "hybrid": null,
+      "segment": "Escritorio",
+      "workstation": false,
+      "imageUrl": "https://www.amd.com/content/dam/amd/en/images/products/processors/ryzen/2900400-ryzen-7-9800x3d-product.jpg",
+      "imageScope": "family",
+      "base": 4.7
     }
   ],
   "sources": [
@@ -7398,6 +7423,110 @@
       "published": "2026-06-04",
       "consulted": "2026-12-03",
       "methodology": "Resultado comunitario individual, CPU, Linux, Blender 4.3.0; puntuación total de escenas en muestras/min. Consultado mediante índice público de la ficha oficial. No es una media ni un laboratorio compartido; no se calcula ventaja frente a otro equipo."
+    },
+    {
+      "id": "amd-lab23-9850-games",
+      "publisher": "AMD Performance Labs",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-9850x3d-competitive/documento.pdf#page=1",
+      "title": "Ryzen 7 9850X3D · comparativa · GNR-56",
+      "published": "2026-01",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Diciembre de 2025. Windows 11 Pro, RTX 5090 (581.29), 32 GB; AMD X870E DDR5-6000, Intel Z890 DDR5-8000. GNR-56/GNR-58. Porcentajes redondeados de las gráficas; no son FPS ni puntos brutos. 1080p, detalle alto salvo Black Ops 7 y Metro Exodus EE: ultra. Datos al 17/12/2025. GNR-56. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-9850x3d-competitive",
+      "page": 1
+    },
+    {
+      "id": "amd-lab23-9850-apps",
+      "publisher": "AMD Performance Labs",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-9850x3d-competitive/documento.pdf#page=2",
+      "title": "Ryzen 7 9850X3D · comparativa · GNR-58",
+      "published": "2026-01",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Diciembre de 2025. Windows 11 Pro, RTX 5090 (581.29), 32 GB; AMD X870E DDR5-6000, Intel Z890 DDR5-8000. GNR-56/GNR-58. Porcentajes redondeados de las gráficas; no son FPS ni puntos brutos. GNR-58. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-9850x3d-competitive",
+      "page": 2
+    },
+    {
+      "id": "amd-lab23-200s-games",
+      "publisher": "AMD Performance Labs",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-ultra-200s/documento.pdf#page=1",
+      "title": "Ryzen frente a Intel Core Ultra 200S · RPL-78",
+      "published": "2026-05",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Abril de 2026. Windows 11 Pro, RTX 5090, VBS y SAM/ReBAR activados; AMD X870E DDR5-6000, Intel Z890 DDR5-8000. El encabezado identifica 250K Plus/270K Plus; las notas los abrevian como 250K/270K. Se conserva esa salvedad. GNR-79/RPL-78: GeForce 591.86, 1080p alto, IBOT Intel habilitada. No se importan FPS/dólar como rendimiento puro. RPL-78. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-ultra-200s",
+      "page": 1
+    },
+    {
+      "id": "amd-lab23-200s-photo",
+      "publisher": "AMD Performance Labs",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-ultra-200s/documento.pdf#page=1",
+      "title": "Ryzen frente a Intel Core Ultra 200S · GNR-80",
+      "published": "2026-05",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Abril de 2026. Windows 11 Pro, RTX 5090, VBS y SAM/ReBAR activados; AMD X870E DDR5-6000, Intel Z890 DDR5-8000. El encabezado identifica 250K Plus/270K Plus; las notas los abrevian como 250K/270K. Se conserva esa salvedad. GNR-80: GeForce 595.97, 9600X/9700X 65 W; Intel 125 W, APO habilitado en 270K Plus. Versiones de las aplicaciones no publicadas. GNR-80. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-ultra-200s",
+      "page": 1
+    },
+    {
+      "id": "amd-lab23-9950-amd",
+      "publisher": "AMD Performance Labs",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-9950x3d2-guide/documento.pdf#page=2",
+      "title": "Ryzen 9 9950X3D2 · creadores y desarrolladores · GNR-66 / GNR-68 / GNR-69",
+      "published": "2026-04",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Febrero de 2026. Ryzen 9 9950X3D2 frente a 9950X3D; X870E, 32 GB DDR5-6000, Windows 11 Pro, RTX 5090 (591.86). Mejores resultados publicados; valores relativos redondeados, no puntos ni tiempos brutos. GNR-66 / GNR-68 / GNR-69. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-9950x3d2-guide",
+      "page": 2
+    },
+    {
+      "id": "amd-lab23-9950-render",
+      "publisher": "BOXX Performance Labs · publicado por AMD",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-9950x3d2-guide/documento.pdf#page=2",
+      "title": "Ryzen 9 9950X3D2 · creadores y desarrolladores · GNR-72",
+      "published": "2026-04",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Febrero de 2026. Ryzen 9 9950X3D2 frente a 9950X3D; X870E, 32 GB DDR5-6000, Windows 11 Pro, RTX 5090 (591.86). Mejores resultados publicados; valores relativos redondeados, no puntos ni tiempos brutos. V-RAY Benchmark 6.00.02, Blender 4.5. GNR-72. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-9950x3d2-guide",
+      "page": 2
+    },
+    {
+      "id": "amd-lab23-9950-science",
+      "publisher": "BOXX Performance Labs · publicado por AMD",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-9950x3d2-guide/documento.pdf#page=2",
+      "title": "Ryzen 9 9950X3D2 · creadores y desarrolladores · GNR-70 / GNR-71",
+      "published": "2026-04",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Febrero de 2026. Ryzen 9 9950X3D2 frente a 9950X3D; X870E, 32 GB DDR5-6000, Windows 11 Pro, RTX 5090 (591.86). Mejores resultados publicados; valores relativos redondeados, no puntos ni tiempos brutos. MATLAB y SPEC Workstation 4.0; compilaciones de aplicaciones según el documento. GNR-70 / GNR-71. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-9950x3d2-guide",
+      "page": 2
+    },
+    {
+      "id": "amd-lab23-9950-content",
+      "publisher": "BOXX Performance Labs · publicado por AMD",
+      "language": "es",
+      "url": "https://appduel.github.io/CPU-Duel/assets/sales/ryzen-9950x3d2-guide/documento.pdf#page=2",
+      "title": "Ryzen 9 9950X3D2 · creadores y desarrolladores · GNR-73",
+      "published": "2026-04",
+      "consulted": "2026-12-03",
+      "manufacturerProvided": true,
+      "methodology": "Febrero de 2026. Ryzen 9 9950X3D2 frente a 9950X3D; X870E, 32 GB DDR5-6000, Windows 11 Pro, RTX 5090 (591.86). Mejores resultados publicados; valores relativos redondeados, no puntos ni tiempos brutos. Puget Bench for Creators DaVinci Resolve y Geekbench 6.5.0 multi-core. GNR-73. Documento publicado por AMD y aportado por el usuario. Índice relativo: la CPU de referencia vale 100; no se mezclan bancos para crear una media general. No es una prueba independiente de CPU Duel.",
+      "document": "ryzen-9950x3d2-guide",
+      "page": 2
     }
   ],
   "benchmarks": [
@@ -37070,6 +37199,1357 @@
       },
       "publicSystems": true,
       "configuration": "Linux · CPU · muestra individual · no comparación controlada"
+    },
+    {
+      "id": "amd-lab23-001",
+      "source": "amd-lab23-9850-games",
+      "test": "Call of Duty: Black Ops 7 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 105
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-002",
+      "source": "amd-lab23-9850-games",
+      "test": "Anno 117: Pax Romana · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 106
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-003",
+      "source": "amd-lab23-9850-games",
+      "test": "Assassin’s Creed Shadows · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 107
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-004",
+      "source": "amd-lab23-9850-games",
+      "test": "Monster Hunter Wilds · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 111
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-005",
+      "source": "amd-lab23-9850-games",
+      "test": "F1 25 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 115
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-006",
+      "source": "amd-lab23-9850-games",
+      "test": "Marvel Rivals · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 116
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-007",
+      "source": "amd-lab23-9850-games",
+      "test": "Metro Exodus Enhanced Edition · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 126
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-008",
+      "source": "amd-lab23-9850-games",
+      "test": "Star Wars Outlaws · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 127
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-009",
+      "source": "amd-lab23-9850-games",
+      "test": "Cyberpunk 2077 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 128
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-010",
+      "source": "amd-lab23-9850-games",
+      "test": "Warhammer 40,000: Space Marine 2 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 134
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-011",
+      "source": "amd-lab23-9850-games",
+      "test": "Hogwarts Legacy · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 142
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-012",
+      "source": "amd-lab23-9850-games",
+      "test": "Watch Dogs: Legion · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 152
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-013",
+      "source": "amd-lab23-9850-games",
+      "test": "Baldur’s Gate 3 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9850x3d": 156
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-014",
+      "source": "amd-lab23-9850-games",
+      "test": "Monster Hunter Wilds · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 99
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-015",
+      "source": "amd-lab23-9850-games",
+      "test": "Marvel Rivals · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 101
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-016",
+      "source": "amd-lab23-9850-games",
+      "test": "F1 25 · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 102
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-017",
+      "source": "amd-lab23-9850-games",
+      "test": "Hitman 3 · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 103
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-018",
+      "source": "amd-lab23-9850-games",
+      "test": "Warhammer 40,000: Space Marine 2 · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 103
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-019",
+      "source": "amd-lab23-9850-games",
+      "test": "Starfield · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 103
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-020",
+      "source": "amd-lab23-9850-games",
+      "test": "Watch Dogs: Legion · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 104
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-021",
+      "source": "amd-lab23-9850-games",
+      "test": "Star Wars Outlaws · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 104
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-022",
+      "source": "amd-lab23-9850-games",
+      "test": "Metro Exodus Enhanced Edition · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 105
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-023",
+      "source": "amd-lab23-9850-games",
+      "test": "Cyberpunk 2077 · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 105
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-024",
+      "source": "amd-lab23-9850-games",
+      "test": "Anno 117: Pax Romana · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 106
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-025",
+      "source": "amd-lab23-9850-games",
+      "test": "Baldur’s Gate 3 · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 106
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-026",
+      "source": "amd-lab23-9850-games",
+      "test": "Hogwarts Legacy · generacional · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 108
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-027",
+      "source": "amd-lab23-9850-apps",
+      "test": "VRay 6.0.0 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9800x3d": 65,
+        "amd-ryzen-7-9850x3d": 65
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-028",
+      "source": "amd-lab23-9850-apps",
+      "test": "Cinebench 2024 · 1 subproceso · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9800x3d": 92,
+        "amd-ryzen-7-9850x3d": 99
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-029",
+      "source": "amd-lab23-9850-apps",
+      "test": "Geekbench 6.4.0 · un núcleo · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9800x3d": 100,
+        "amd-ryzen-7-9850x3d": 106
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-030",
+      "source": "amd-lab23-9850-apps",
+      "test": "Procyon Office Productivity · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9800x3d": 101,
+        "amd-ryzen-7-9850x3d": 108
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-031",
+      "source": "amd-lab23-9850-apps",
+      "test": "PCMark 10 Extended · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9800x3d": 108,
+        "amd-ryzen-7-9850x3d": 110
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-032",
+      "source": "amd-lab23-9850-apps",
+      "test": "Procyon Photo Editing · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9800x3d": 109,
+        "amd-ryzen-7-9850x3d": 113
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-033",
+      "source": "amd-lab23-9850-apps",
+      "test": "Puget Bench for Creators Photoshop · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-9-285k": 100,
+        "amd-ryzen-7-9800x3d": 128,
+        "amd-ryzen-7-9850x3d": 132
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-034",
+      "source": "amd-lab23-200s-games",
+      "test": "Cyberpunk 2077 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-5-250k-plus": 100,
+        "amd-ryzen-5-7600x3d": 101
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "1080p alto; IBOT Intel activada para Cyberpunk 2077 y Shadow of the Tomb Raider. Índice relativo publicado: Intel = 100; no son FPS."
+    },
+    {
+      "id": "amd-lab23-035",
+      "source": "amd-lab23-200s-games",
+      "test": "Counter-Strike 2 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-5-250k-plus": 100,
+        "amd-ryzen-5-7600x3d": 105
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "1080p alto; IBOT Intel activada para Cyberpunk 2077 y Shadow of the Tomb Raider. Índice relativo publicado: Intel = 100; no son FPS."
+    },
+    {
+      "id": "amd-lab23-036",
+      "source": "amd-lab23-200s-games",
+      "test": "Shadow of the Tomb Raider · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-5-250k-plus": 100,
+        "amd-ryzen-5-7600x3d": 106
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "1080p alto; IBOT Intel activada para Cyberpunk 2077 y Shadow of the Tomb Raider. Índice relativo publicado: Intel = 100; no son FPS."
+    },
+    {
+      "id": "amd-lab23-037",
+      "source": "amd-lab23-200s-games",
+      "test": "Assassin’s Creed Shadows · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Gaming",
+      "direction": "higher",
+      "resolution": "1920x1080",
+      "values": {
+        "intel-core-ultra-5-250k-plus": 100,
+        "amd-ryzen-5-7600x3d": 108
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "1080p alto; IBOT Intel activada para Cyberpunk 2077 y Shadow of the Tomb Raider. Índice relativo publicado: Intel = 100; no son FPS."
+    },
+    {
+      "id": "amd-lab23-038",
+      "source": "amd-lab23-200s-photo",
+      "test": "Procyon Photo Editing · Overall Score · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-5-250k-plus": 100,
+        "amd-ryzen-5-9600x": 108
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-039",
+      "source": "amd-lab23-200s-photo",
+      "test": "Procyon Image Retouching Score · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-5-250k-plus": 100,
+        "amd-ryzen-5-9600x": 128
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-040",
+      "source": "amd-lab23-200s-photo",
+      "test": "Puget Bench for Creators Photoshop · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-5-250k-plus": 100,
+        "amd-ryzen-5-9600x": 117
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-041",
+      "source": "amd-lab23-200s-photo",
+      "test": "Procyon Photo Editing · Overall Score · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-7-270k-plus": 100,
+        "amd-ryzen-7-9700x": 106
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-042",
+      "source": "amd-lab23-200s-photo",
+      "test": "Procyon Image Retouching Score · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-7-270k-plus": 100,
+        "amd-ryzen-7-9700x": 123
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-043",
+      "source": "amd-lab23-200s-photo",
+      "test": "Puget Bench for Creators Photoshop · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "intel-core-ultra-7-270k-plus": 100,
+        "amd-ryzen-7-9700x": 123
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-044",
+      "source": "amd-lab23-9950-render",
+      "test": "VRay 6.0 · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 107
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-045",
+      "source": "amd-lab23-9950-render",
+      "test": "Blender 4.5 Benchmark · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 107
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-046",
+      "source": "amd-lab23-9950-content",
+      "test": "Puget Bench for Creators DaVinci Resolve · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 107
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-047",
+      "source": "amd-lab23-9950-content",
+      "test": "Geekbench 6.5.0 · Multi-Core · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 105
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-048",
+      "source": "amd-lab23-9950-science",
+      "test": "MATLAB · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 103
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-049",
+      "source": "amd-lab23-9950-science",
+      "test": "SPEC Workstation 4.0 Data Science · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 113
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-050",
+      "source": "amd-lab23-9950-amd",
+      "test": "Chromium Compile · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 105
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-051",
+      "source": "amd-lab23-9950-amd",
+      "test": "Unreal Engine Compile · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 108
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-052",
+      "source": "amd-lab23-9950-science",
+      "test": "SPEC Workstation 4.0 · Servicios financieros · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 106
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-053",
+      "source": "amd-lab23-9950-science",
+      "test": "SPEC Workstation 4.0 · IA y aprendizaje automático · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 110
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-054",
+      "source": "amd-lab23-9950-science",
+      "test": "SPEC Workstation 4.0 · Energía · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 113
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-055",
+      "source": "amd-lab23-9950-science",
+      "test": "SPEC Workstation 4.0 · CPU · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 108
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-056",
+      "source": "amd-lab23-9950-science",
+      "test": "LAMMPS · dinámica molecular · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 110
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-057",
+      "source": "amd-lab23-9950-science",
+      "test": "SRMP · datos sísmicos · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 110
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-058",
+      "source": "amd-lab23-9950-science",
+      "test": "MFEM · elementos finitos · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 112
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-059",
+      "source": "amd-lab23-9950-science",
+      "test": "Ciencia de datos · procesamiento · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 113
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-060",
+      "source": "amd-lab23-9950-science",
+      "test": "OpenFOAM · dinámica de fluidos · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 126
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-061",
+      "source": "amd-lab23-9950-science",
+      "test": "Poisson · ecuaciones 2D · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 163
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": false,
+      "documentPage": 2,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-062",
+      "source": "amd-lab23-9950-amd",
+      "test": "Promedio de renderizado publicado · 6 aplicaciones · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 107
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": true,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-063",
+      "source": "amd-lab23-9950-amd",
+      "test": "Promedio de productividad publicado · más de 10 aplicaciones · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 103
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": true,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
+    },
+    {
+      "id": "amd-lab23-064",
+      "source": "amd-lab23-9950-science",
+      "test": "Promedio de IA y simulación publicado · aplicaciones seleccionadas · índice relativo · fabricante",
+      "version": "Publicado 2026",
+      "unit": "índice relativo · base 100",
+      "category": "Productividad",
+      "direction": "higher",
+      "resolution": null,
+      "values": {
+        "amd-ryzen-9-9950x3d": 100,
+        "amd-ryzen-9-9950x3d2": 107
+      },
+      "relative": true,
+      "manufacturerProvided": true,
+      "summaryEligible": false,
+      "rankingEligible": false,
+      "aggregate": true,
+      "documentPage": 1,
+      "configuration": "Índice transcrito de la gráfica publicada: referencia = 100. Porcentajes redondeados; no se reconstruyen FPS, segundos ni puntajes brutos."
     }
   ],
   "reportedComparisons": [
@@ -49068,6 +50548,170 @@
       "field": "values",
       "originalValue": 0.0,
       "reason": "La fuente publica 0 FPS sin aclarar la causa. Se excluye de resultados numéricos y porcentajes."
+    },
+    {
+      "importBatch": "amd-lab23",
+      "document": "ryzen-7000-business",
+      "reason": "No se agregan Xeon al catálogo ni se importa la cifra Phoronix contradictoria: 433.01/188.23 no equivale al +192% citado."
+    },
+    {
+      "importBatch": "amd-lab23",
+      "document": "ryzen-ultra-200s",
+      "reason": "El valor FPS/dólar depende de precios históricos de abril de 2026 y no se usa como porcentaje de velocidad ni como precio local vigente."
+    }
+  ],
+  "salesDocuments": [
+    {
+      "id": "ryzen-9000-competitive",
+      "title": "Ryzen 9000 · guía comparativa",
+      "family": "Ryzen 9000",
+      "kind": "Comparativo",
+      "date": "2026-03",
+      "language": "es-LA",
+      "cpus": [
+        "amd-ryzen-9-9950x3d2",
+        "amd-ryzen-9-9950x3d",
+        "amd-ryzen-9-9950x",
+        "amd-ryzen-9-9900x3d",
+        "amd-ryzen-9-9900x",
+        "amd-ryzen-7-9800x3d",
+        "amd-ryzen-7-9700x",
+        "amd-ryzen-5-9600x",
+        "amd-ryzen-7-9850x3d"
+      ],
+      "note": "",
+      "pdf": "assets/sales/ryzen-9000-competitive/documento.pdf",
+      "pages": [
+        "assets/sales/ryzen-9000-competitive/pagina-1.jpg",
+        "assets/sales/ryzen-9000-competitive/pagina-2.jpg"
+      ],
+      "sha256": "a19e51daa10e3151f56ba617764435c669bc732044900b6345c54310044c1cf2",
+      "originalName": "242718253-E_Ryzen 9000 Series QRG_Competitive_es-LA.pdf"
+    },
+    {
+      "id": "ryzen-9000-guide",
+      "title": "Ryzen 9000 · guía de producto",
+      "family": "Ryzen 9000",
+      "kind": "Producto",
+      "date": "2026-03",
+      "language": "es-LA",
+      "cpus": [
+        "amd-ryzen-9-9950x3d2",
+        "amd-ryzen-9-9950x3d",
+        "amd-ryzen-9-9950x",
+        "amd-ryzen-9-9900x3d",
+        "amd-ryzen-9-9900x",
+        "amd-ryzen-7-9800x3d",
+        "amd-ryzen-7-9700x",
+        "amd-ryzen-5-9600x",
+        "amd-ryzen-7-9850x3d"
+      ],
+      "note": "",
+      "pdf": "assets/sales/ryzen-9000-guide/documento.pdf",
+      "pages": [
+        "assets/sales/ryzen-9000-guide/pagina-1.jpg",
+        "assets/sales/ryzen-9000-guide/pagina-2.jpg"
+      ],
+      "sha256": "13d3e25daf5685b72ecafdc8ed732127184c6141c90a6ca20626aa9f27a73409",
+      "originalName": "242718254-E_Ryzen 9000 Series QRG_Non-competitive_es-LA.pdf"
+    },
+    {
+      "id": "ryzen-9850x3d-competitive",
+      "title": "Ryzen 7 9850X3D · comparativa",
+      "family": "Ryzen 9850X3D",
+      "kind": "Comparativo",
+      "date": "2026-01",
+      "language": "es-LA",
+      "cpus": [
+        "amd-ryzen-7-9850x3d"
+      ],
+      "note": "",
+      "pdf": "assets/sales/ryzen-9850x3d-competitive/documento.pdf",
+      "pages": [
+        "assets/sales/ryzen-9850x3d-competitive/pagina-1.jpg",
+        "assets/sales/ryzen-9850x3d-competitive/pagina-2.jpg"
+      ],
+      "sha256": "f98f6f7af40086aad82052ecf7713ac82342388447dab652eebaac16afa3b88e",
+      "originalName": "264242751_Ryzen 9850X3D HTS_Competitive_es-LA.pdf"
+    },
+    {
+      "id": "ryzen-9850x3d-guide",
+      "title": "Ryzen 7 9850X3D · cómo vender",
+      "family": "Ryzen 9850X3D",
+      "kind": "Producto",
+      "date": "2026-01",
+      "language": "es-LA",
+      "cpus": [
+        "amd-ryzen-7-9850x3d"
+      ],
+      "note": "",
+      "pdf": "assets/sales/ryzen-9850x3d-guide/documento.pdf",
+      "pages": [
+        "assets/sales/ryzen-9850x3d-guide/pagina-1.jpg",
+        "assets/sales/ryzen-9850x3d-guide/pagina-2.jpg"
+      ],
+      "sha256": "882ed19687a8ad7ca9c12d7a7206f5ed36dbbf2c638d6503383185b9b6a1dc9e",
+      "originalName": "264242752_Ryzen 9850X3D HTS_Non-competitive_es-LA.pdf"
+    },
+    {
+      "id": "ryzen-9950x3d2-guide",
+      "title": "Ryzen 9 9950X3D2 · creadores y desarrolladores",
+      "family": "Ryzen 9950X3D2",
+      "kind": "Producto",
+      "date": "2026-04",
+      "language": "es-LA",
+      "cpus": [
+        "amd-ryzen-9-9950x3d2"
+      ],
+      "note": "",
+      "pdf": "assets/sales/ryzen-9950x3d2-guide/documento.pdf",
+      "pages": [
+        "assets/sales/ryzen-9950x3d2-guide/pagina-1.jpg",
+        "assets/sales/ryzen-9950x3d2-guide/pagina-2.jpg"
+      ],
+      "sha256": "64159652cb76b281dcd6672a9d601a8012dccf51429bcd31cf6211cd4683c559",
+      "originalName": "264327872_Ryzen 9 9950X3D2 HTS_Non-competitive_es-LA.pdf"
+    },
+    {
+      "id": "ryzen-ultra-200s",
+      "title": "Ryzen frente a Intel Core Ultra 200S",
+      "family": "Ryzen 7000 / 9000",
+      "kind": "Comparativo",
+      "date": "2026-05",
+      "language": "es-LA",
+      "cpus": [
+        "amd-ryzen-5-7600x3d",
+        "amd-ryzen-5-9600x",
+        "amd-ryzen-7-9700x"
+      ],
+      "note": "",
+      "pdf": "assets/sales/ryzen-ultra-200s/documento.pdf",
+      "pages": [
+        "assets/sales/ryzen-ultra-200s/pagina-1.jpg",
+        "assets/sales/ryzen-ultra-200s/pagina-2.jpg"
+      ],
+      "sha256": "63cdac701b83e26b24544fa25f46ff75008de138d6b1dddc491766c06f834e13",
+      "originalName": "264746550_Ryzen vs Intel Core Ultra 200S_Battlecard_es-LA.pdf"
+    },
+    {
+      "id": "ryzen-7000-business",
+      "title": "Ryzen 7000 · servidores de entrada para pymes",
+      "family": "Ryzen 7000",
+      "kind": "Empresas",
+      "date": "2023-11",
+      "language": "es-LA",
+      "cpus": [
+        "amd-ryzen-7-7700x",
+        "amd-ryzen-9-7950x"
+      ],
+      "note": "Material para servidores de entrada; no corresponde a Ryzen 7040 móvil. Revisa la plataforma empresarial y el soporte ECC del equipo.",
+      "pdf": "assets/sales/ryzen-7000-business/documento.pdf",
+      "pages": [
+        "assets/sales/ryzen-7000-business/pagina-1.jpg",
+        "assets/sales/ryzen-7000-business/pagina-2.jpg"
+      ],
+      "sha256": "192a89b05b70b343f84e2a38ec5439c00ae6c0647111c58b383091c947e368d2",
+      "originalName": "220212-AMDRyzen-7040BoM-Battlecard-Final_es-LA.pdf"
     }
   ]
 }

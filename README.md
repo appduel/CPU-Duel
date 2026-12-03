@@ -70,3 +70,11 @@ Para compilar Android: JDK 21, Android Platform 35 y Build Tools 35.0.1. Ejecuta
 ## Validación y límites
 
 Se comprobaron integridad de datos, porcentajes al invertir 8.925 pares, conversiones en 630 combinaciones modelo/país, dos chipsets por AMD, fallos de red/caché y compilación Android. La APK se inspecciona y su firma se verifica. Falta una prueba de instalación y funcionamiento en un teléfono físico; no se afirma que se haya realizado.
+
+## Material de venta y AMD Performance Labs
+
+“Cómo vender Ryzen” muestra siete documentos originales en español según los modelos seleccionados; también permite explorar todas las familias. Las páginas se incluyen en la web y en la copia interna de Android para lectura offline. El PDF original se abre desde la web pública.
+
+Se incorporan 64 registros relativos transcritos de gráficas AMD: Ryzen 9850X3D/9800X3D frente a Core Ultra 9 285K; 7600X3D/9600X/9700X frente a Ultra 200S Plus; 9950X3D2 frente a 9950X3D. BOXX Performance Labs se identifica como laboratorio donde corresponde. Estos índices usan base 100, no son FPS ni puntuaciones brutas y no se combinan con laboratorios independientes para el ranking o los resúmenes generales. Se conservan las pérdidas de AMD publicadas, incluidas VRay y Cinebench de un hilo.
+
+El documento cuyo archivo original menciona “7040” corresponde a Ryzen 7000 para servidores de entrada (7700X/7950X). Sus comparaciones Xeon y una cifra contradictoria de Phoronix no se incorporan al catálogo de escritorio. Las cifras de FPS/dólar de abril de 2026 tampoco sustituyen precios actuales o porcentajes de velocidad. El manifest `salesDocuments` conserva hash SHA-256 y nombre original de cada PDF.

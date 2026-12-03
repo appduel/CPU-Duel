@@ -72,7 +72,7 @@ public final class MainActivity extends Activity {
                 String path=uri.getPath();
                 if(path==null || !path.startsWith("/assets/") || path.contains("..") || !"GET".equals(request.getMethod())) return missing();
                 String file=path.substring(8);
-                String mime=file.endsWith(".html")?"text/html":file.endsWith(".json")?"application/json":file.endsWith(".css")?"text/css":file.endsWith(".js")?"text/javascript":file.endsWith(".png")?"image/png":file.endsWith(".webp")?"image/webp":file.endsWith(".svg")?"image/svg+xml":"application/octet-stream";
+                String mime=file.endsWith(".html")?"text/html":file.endsWith(".json")?"application/json":file.endsWith(".css")?"text/css":file.endsWith(".js")?"text/javascript":file.endsWith(".jpg")||file.endsWith(".jpeg")?"image/jpeg":file.endsWith(".pdf")?"application/pdf":file.endsWith(".png")?"image/png":file.endsWith(".webp")?"image/webp":file.endsWith(".svg")?"image/svg+xml":"application/octet-stream";
                 try { return new WebResourceResponse(mime,"UTF-8",getAssets().open(file)); }
                 catch(IOException e) { return missing(); }
             }
