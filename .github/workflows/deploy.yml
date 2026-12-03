@@ -31,15 +31,18 @@ jobs:
       - name: Refresh exact-model prices on scheduled or manual runs
         if: github.event_name != 'push'
         run: python scripts/update_prices.py
+      - name: Import approved Ryzen 5000 documents when package is present
+        run: python scripts/import_ryzen5000.py
       - run: python scripts/audit_data.py && python scripts/build.py
       - run: python scripts/validate.py && python tests/test_price_updater.py
       - run: node tests/prices.cjs && node tests/offline.cjs && node tests/performance.cjs
-      - name: Preserve refreshed catalogue and audit
-        if: github.event_name != 'push'
+      - name: Preserve refreshed catalogue, documents and audit
+        if: github.event_name != 'push' || hashFiles('ryzen5000-import.zip') != ''
         run: |
           git config user.name 'CPU Duel updater'
           git config user.email 'actions@users.noreply.github.com'
-          git add data/prices.json data/price-audit.json data/coverage.json docs/coverage.md docs/price-coverage.json index.html sw.js
+          git add data/prices.json data/price-audit.json data/coverage.json docs/coverage.md docs/price-coverage.json index.html sw.js data/cpus.json assets/sales
+          if [ -f ryzen5000-import.zip ]; then git rm -- ryzen5000-import.zip; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Actualizar precios verificados y conservar fechas pendientes'
             git push origin HEAD:main
