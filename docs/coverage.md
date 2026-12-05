@@ -26,7 +26,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 9 9900X | 50 | 25 | 0 | 12 | 15 | 1 | PE, AR |
 | Ryzen 7 9800X3D | 99 | 46 | 0 | 12 | 20 | 3 | PE, MX, AR, BR |
 | Ryzen 7 9700X | 65 | 32 | 0 | 12 | 18 | 1 | PE, MX, AR |
-| Ryzen 5 9600X | 59 | 28 | 0 | 12 | 15 | 1 | MX, AR |
+| Ryzen 5 9600X | 59 | 28 | 0 | 12 | 15 | 1 | PE, MX, AR |
 | Ryzen 7 8700G | 78 | 60 | 0 | 28 | 21 | 2 | PE, AR, CL |
 | Ryzen 5 8600G | 78 | 60 | 0 | 28 | 21 | 1 | PE, MX, AR, BR, CL |
 | Ryzen 5 8500G | 28 | 23 | 0 | 14 | 17 | 1 | PE, MX, AR |
@@ -62,7 +62,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 7 5700 | 0 | 0 | 0 | 0 | 11 | 2 | PE, MX, AR |
 | Ryzen 5 5605GE | 0 | 0 | 0 | 0 | 0 | 0 | Sin oferta verificada |
 | Ryzen 5 5605G | 0 | 0 | 0 | 0 | 0 | 0 | Sin oferta verificada |
-| Ryzen 5 5600XT | 0 | 0 | 0 | 0 | 11 | 1 | AR |
+| Ryzen 5 5600XT | 0 | 0 | 0 | 0 | 11 | 1 | PE, AR |
 | Ryzen 5 5600X3D | 0 | 0 | 0 | 0 | 11 | 2 | Sin oferta verificada |
 | Ryzen 5 5600X | 133 | 116 | 0 | 0 | 21 | 4 | MX |
 | Ryzen 5 5600T | 0 | 0 | 0 | 0 | 11 | 0 | AR |
@@ -79,7 +79,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 3 5305G | 0 | 0 | 0 | 0 | 0 | 0 | Sin oferta verificada |
 | Ryzen 3 5300GE | 0 | 0 | 0 | 0 | 11 | 2 | Sin oferta verificada |
 | Ryzen 3 5300G | 0 | 0 | 0 | 7 | 11 | 2 | Sin oferta verificada |
-| Core Ultra 9 285K | 98 | 38 | 1 | 12 | 15 | 6 | PE |
+| Core Ultra 9 285K | 98 | 38 | 1 | 12 | 15 | 6 | PE, AR |
 | Core Ultra 9 285 | 0 | 0 | 1 | 0 | 11 | 0 | PE, MX, AR |
 | Core Ultra 7 270K Plus | 35 | 16 | 0 | 4 | 13 | 2 | AR |
 | Core Ultra 7 265KF | 0 | 0 | 1 | 0 | 11 | 2 | PE, MX |
@@ -94,12 +94,12 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Core Ultra 5 225F | 25 | 13 | 0 | 0 | 13 | 1 | PE, AR, BR |
 | Core Ultra 5 225 | 0 | 0 | 0 | 0 | 11 | 2 | PE, AR, BR |
 | Core i9-14900KS | 0 | 0 | 1 | 0 | 11 | 2 | PE |
-| Core i9-14900KF | 24 | 2 | 1 | 0 | 11 | 2 | PE |
-| Core i9-14900K | 78 | 44 | 1 | 18 | 23 | 2 | PE, BR |
+| Core i9-14900KF | 24 | 2 | 1 | 0 | 11 | 2 | PE, AR |
+| Core i9-14900K | 78 | 44 | 1 | 18 | 23 | 2 | PE, AR, BR |
 | Core i9-14900F | 0 | 0 | 1 | 0 | 11 | 1 | PE, AR |
 | Core i9-14900 | 0 | 0 | 0 | 0 | 11 | 0 | PE, MX, AR |
 | Core i7-14700KF | 12 | 0 | 1 | 0 | 11 | 1 | PE |
-| Core i7-14700K | 87 | 50 | 2 | 20 | 21 | 3 | Sin oferta verificada |
+| Core i7-14700K | 87 | 50 | 2 | 20 | 21 | 3 | AR |
 | Core i7-14700F | 5 | 4 | 1 | 0 | 14 | 2 | PE, MX, AR |
 | Core i7-14700 | 0 | 0 | 1 | 0 | 11 | 1 | PE, AR, BR |
 | Core i5-14600KF | 36 | 1 | 2 | 0 | 11 | 1 | PE, AR, BR |

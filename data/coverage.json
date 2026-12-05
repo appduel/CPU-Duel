@@ -164,6 +164,7 @@
       "synthetic": 15,
       "videos": 1,
       "countriesWithPrice": [
+        "PE",
         "MX",
         "AR"
       ],
@@ -701,6 +702,7 @@
       "synthetic": 11,
       "videos": 1,
       "countriesWithPrice": [
+        "PE",
         "AR"
       ],
       "measuredHighLoad": false
@@ -938,7 +940,8 @@
       "synthetic": 15,
       "videos": 6,
       "countriesWithPrice": [
-        "PE"
+        "PE",
+        "AR"
       ],
       "measuredHighLoad": true
     },
@@ -1176,7 +1179,8 @@
       "synthetic": 11,
       "videos": 2,
       "countriesWithPrice": [
-        "PE"
+        "PE",
+        "AR"
       ],
       "measuredHighLoad": false
     },
@@ -1192,6 +1196,7 @@
       "videos": 2,
       "countriesWithPrice": [
         "PE",
+        "AR",
         "BR"
       ],
       "measuredHighLoad": true
@@ -1254,7 +1259,9 @@
       "igpu": 20,
       "synthetic": 21,
       "videos": 3,
-      "countriesWithPrice": [],
+      "countriesWithPrice": [
+        "AR"
+      ],
       "measuredHighLoad": true
     },
     {
