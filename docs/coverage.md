@@ -35,7 +35,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 9 7900X3D | 14 | 23 | 0 | 4 | 17 | 1 | Sin oferta verificada |
 | Ryzen 9 7900X | 81 | 87 | 0 | 18 | 19 | 2 | PE, MX, AR |
 | Ryzen 9 7900 | 42 | 63 | 0 | 8 | 17 | 1 | MX, AR |
-| Ryzen 7 7800X3D | 94 | 68 | 0 | 20 | 24 | 3 | PE, MX |
+| Ryzen 7 7800X3D | 94 | 68 | 0 | 20 | 24 | 3 | PE, MX, AR |
 | Ryzen 7 7700X3D | 25 | 13 | 0 | 4 | 13 | 1 | PE, AR, CL |
 | Ryzen 7 7700X | 90 | 87 | 0 | 18 | 19 | 1 | PE, AR |
 | Ryzen 7 7700 | 105 | 92 | 0 | 20 | 24 | 2 | MX, AR |
