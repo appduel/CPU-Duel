@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "countries": {
     "PE": {
       "name": "Perú",
@@ -26,13 +26,13 @@
   "fx": {
     "base": "USD",
     "rates": {
-      "PEN": 3.478457,
-      "MXN": 19.922427,
-      "ARS": 1628.0915,
-      "BRL": 5.710325,
-      "CLP": 1024.149419
+      "PEN": 3.468223,
+      "MXN": 19.883082,
+      "ARS": 1629.1393,
+      "BRL": 5.757306,
+      "CLP": 1035.896157
     },
-    "asOf": "Fri, 11 Dec 2026 00:02:31 +0000",
+    "asOf": "Sat, 12 Dec 2026 00:02:32 +0000",
     "source": "https://open.er-api.com/v6/latest/USD",
     "provider": "ExchangeRate-API",
     "method": "Unidades de moneda local por 1 USD. Conversión referencial; no es una cotización de compra ni el tipo de cambio de la tarjeta o tienda."
@@ -406,12 +406,12 @@
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Processador AMD Ryzen 5 5600GT, 3.6GHz (4.6GHz Turbo), Cache 19MB, 6 Núcleos, Vídeo Integrado Radeon, AM4 - 100-100001488BOX",
         "sourceUrl": "https://www.kabum.com.br/produto/523518/processador-amd-ryzen-5-5600gt-4-6ghz-cache-19mb-am4-6-nucleos-12-threads-placa-de-video-com-cooler-100-100001488",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -426,12 +426,12 @@
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Processador AMD Ryzen 7 9800X3D, 4.7GHz (5.2GHz Max Turbo), Cache 104MB, 8 Núcleos, 16 Threads, AM5, Com Vídeo Integrado - 100-100001084WOF",
         "sourceUrl": "https://www.kabum.com.br/produto/662405/processador-amd-ryzen-7-9800x3d-4-7ghz-5-2ghz-max-turbo-cache-104mb-8-nucleos-16-threads-am5-com-video-integrado-100-100001084wof",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -461,18 +461,18 @@
       "cpu": "intel-core-i5-14600kf",
       "country": "BR",
       "currency": "BRL",
-      "amount": 1299.99,
+      "amount": 1599.99,
       "store": "KaBuM!",
       "url": "https://www.kabum.com.br/produto/497579/processador-intel-core-i5-14600kf-3-5ghz-5-3-ghz-max-turbo-cache-24mb-14-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071514600kf",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Processador Intel Core i5-14600KF, 3.5GHz (5.3 GHz Max Turbo), Cache 24MB, 14 Núcleos, 20 Threads, LGA 1700, Sem Vídeo Integrado - BX8071514600KF",
         "sourceUrl": "https://www.kabum.com.br/produto/497579/processador-intel-core-i5-14600kf-3-5ghz-5-3-ghz-max-turbo-cache-24mb-14-nucleos-20-threads-lga-1700-sem-video-integrado-bx8071514600kf",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1273,18 +1273,18 @@
       "cpu": "intel-core-ultra-5-250k-plus",
       "country": "MX",
       "currency": "MXN",
-      "amount": 5069.0,
+      "amount": 5059.0,
       "store": "Cyberpuerta",
       "url": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-Intel-Core-Ultra-5-250K-Plus-con-Intel-Graphics-LGA-1851-5-3GHz-18-Nucleos-30MB-Cache-No-incluye-Disipador-Ultra-Series-2-Arrow-Lake.html",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Intel Core Ultra 5 250K Plus Procesador LGA 1851",
         "sourceUrl": "https://www.cyberpuerta.mx/Computo-Hardware/Componentes/Procesadores/Procesadores-para-PC/Procesador-Intel-Core-Ultra-5-250K-Plus-con-Intel-Graphics-LGA-1851-5-3GHz-18-Nucleos-30MB-Cache-No-incluye-Disipador-Ultra-Series-2-Arrow-Lake.html",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1340,12 +1340,12 @@
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Procesador AMD Ryzen 5 5500, 3.60 / 4.20 GHz, 16MB L3 Cache, 6-Cores, AM4, 7nm, 65W",
         "sourceUrl": "https://www.epictechperu.com/producto/CPAM4R55500",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1360,12 +1360,12 @@
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Procesador AMD Ryzen 5 8500G 3.50 / 5.00 GHz, 16MB L3 Cache, 6-Cores, 4nm, TDP: 65W",
         "sourceUrl": "https://www.epictechperu.com/producto/CPAM5R58500GMPK",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1374,18 +1374,18 @@
       "cpu": "intel-core-i5-12400f",
       "country": "PE",
       "currency": "PEN",
-      "amount": 679.9,
+      "amount": 669.9,
       "store": "EpicTech",
       "url": "https://www.epictechperu.com/producto/CPILI512400F",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Procesador Intel Core i5-12400F, 2.50 / 4.40GHz, 18MB Caché L3, LGA1700, 117W, Intel 7(10nm)",
         "sourceUrl": "https://www.epictechperu.com/producto/CPILI512400F",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1483,12 +1483,12 @@
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "condition": "Producto individual",
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "shippingIncluded": false,
       "evidence": {
         "title": "Processador AMD Ryzen 5 8600G, 4.3 GHz (5.0GHz Max Turbo), Cache 22MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo Integrado - 100-100001237BOX",
         "sourceUrl": "https://www.kabum.com.br/produto/520365/processador-amd-ryzen-5-8600g-4-3-ghz-5-0ghz-max-turbo-cache-22mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001237box",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1544,12 +1544,12 @@
       "shippingIncluded": false,
       "amount": 408.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 5500 3.6|4.2GHZ 16MB AM4, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/341399/procesador-amd-ryzen-5-5500-3-6-4-2ghz-16mb-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1564,12 +1564,12 @@
       "shippingIncluded": false,
       "amount": 841.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 7600 3.8|5.1GHz 32MB AM5, graficos Radeon, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/346433/procesador-amd-ryzen-5-7600-3-8-5-1ghz-32mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1584,12 +1584,12 @@
       "shippingIncluded": false,
       "amount": 950.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 7600X 4.7|5.3GHz 32MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/345495/procesador-amd-ryzen-5-7600x-4-7-5-3ghz-32mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1604,12 +1604,12 @@
       "shippingIncluded": false,
       "amount": 968.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 7600X3D 4.1|4.7GHz 96MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/372399/procesador-amd-ryzen-5-7600x3d-4-1-4-7ghz-96mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1624,12 +1624,12 @@
       "shippingIncluded": false,
       "amount": 580.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 8500G 3.9|5.0GHz 16MB AM5, graficos Radeon 740M, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/349387/procesador-amd-ryzen-5-8500g-3-9-5-0ghz-16mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1644,12 +1644,12 @@
       "shippingIncluded": false,
       "amount": 711.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 8600G 4.3|5.0GHz 16MB AM5, graficos Radeon 760M, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/349388/procesador-amd-ryzen-5-8600g-4-3-5-0ghz-16mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1664,12 +1664,12 @@
       "shippingIncluded": false,
       "amount": 637.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 5700 3.7|4.6GHz 16MB AM4, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/350162/procesador-amd-ryzen-7-5700-3-7-4-6ghz-16mb-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1684,12 +1684,12 @@
       "shippingIncluded": false,
       "amount": 897.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 5700G 3.8|4.6GHz 16MB AM4, graficos Radeon, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/329520/procesador-amd-ryzen-7-5700g-3-8-4-6ghz-16mb-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1704,12 +1704,12 @@
       "shippingIncluded": false,
       "amount": 862.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 5700X 3.4|4.6GHz 32MB AM4 ",
         "sourceUrl": "https://www.memorykings.pe/producto/337672/procesador-amd-ryzen-7-5700x-3-4-4-6ghz-32mb-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1724,12 +1724,12 @@
       "shippingIncluded": false,
       "amount": 1601.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 5800X3D 3.4|4.5GHZ 96MB AM4 ",
         "sourceUrl": "https://www.memorykings.pe/producto/372094/procesador-amd-ryzen-7-5800x3d-3-4-4-5ghz-96mb-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1744,12 +1744,12 @@
       "shippingIncluded": false,
       "amount": 950.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 5800XT 3.8|4.8GHz 32MB AM4 ",
         "sourceUrl": "https://www.memorykings.pe/producto/351543/procesador-amd-ryzen-7-5800xt-3-8-4-8ghz-32mb-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1764,12 +1764,12 @@
       "shippingIncluded": false,
       "amount": 1372.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 7700X 4.5|5.4GHz 32MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/345496/procesador-amd-ryzen-7-7700x-4-5-5-4ghz-32mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1784,12 +1784,12 @@
       "shippingIncluded": false,
       "amount": 1443.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 7700X3D 4.0|4.5GHz 96MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/371768/procesador-amd-ryzen-7-7700x3d-4-0-4-5ghz-96mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1804,12 +1804,12 @@
       "shippingIncluded": false,
       "amount": 1756.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 7800X3D 4.2|5.0GHz 96MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/347048/procesador-amd-ryzen-7-7800x3d-4-2-5-0ghz-96mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1824,12 +1824,12 @@
       "shippingIncluded": false,
       "amount": 1443.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 9700X 3.8|5.5GHz 32MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/350621/procesador-amd-ryzen-7-9700x-3-8-5-5ghz-32mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1844,12 +1844,12 @@
       "shippingIncluded": false,
       "amount": 1971.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 9800X3D 4.7|5.2GHz 96MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/351761/procesador-amd-ryzen-7-9800x3d-4-7-5-2ghz-96mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1864,12 +1864,12 @@
       "shippingIncluded": false,
       "amount": 2182.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 9850X3D 4.7|5.6GHz 96MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/355637/procesador-amd-ryzen-7-9850x3d-4-7-5-6ghz-96mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1884,12 +1884,12 @@
       "shippingIncluded": false,
       "amount": 1619.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 9 7900X 4.7|5.6GHz 64MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/345497/procesador-amd-ryzen-9-7900x-4-7-5-6ghz-64mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1904,12 +1904,12 @@
       "shippingIncluded": false,
       "amount": 1819.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 9 9900X 4.4|5.6GHz 64MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/350622/procesador-amd-ryzen-9-9900x-4-4-5-6ghz-64mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1924,12 +1924,12 @@
       "shippingIncluded": false,
       "amount": 2604.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 9 9900X3D 4.4|5.5GHz 128MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/352902/procesador-amd-ryzen-9-9900x3d-4-4-5-5ghz-128mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1944,12 +1944,12 @@
       "shippingIncluded": false,
       "amount": 2552.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 9 9950X 4.3|5.7GHz 64MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/350623/procesador-amd-ryzen-9-9950x-4-3-5-7ghz-64mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1964,12 +1964,12 @@
       "shippingIncluded": false,
       "amount": 3027.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 9 9950X3D 4.3|5.7GHz 128MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/352507/procesador-amd-ryzen-9-9950x3d-4-3-5-7ghz-128mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -1984,12 +1984,12 @@
       "shippingIncluded": false,
       "amount": 1812.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-12900K 3.2|5.2GHz 30MB 1700, graficos Intel 770.",
         "sourceUrl": "https://www.memorykings.pe/producto/333181/procesador-intel-core-i9-12900k-3-2-5-2ghz-30mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2004,12 +2004,12 @@
       "shippingIncluded": false,
       "amount": 387.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i3-12100F 3.3|4.3GHz 12MB 1700, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/336944/procesador-intel-core-i3-12100f-3-3-4-3ghz-12mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2024,12 +2024,12 @@
       "shippingIncluded": false,
       "amount": 443.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i3-14100F 3.5|4.7GHz 12MB 1700, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/349391/procesador-intel-core-i3-14100f-3-5-4-7ghz-12mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2044,12 +2044,12 @@
       "shippingIncluded": false,
       "amount": 781.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i5-12400 4.4GHZ 18MB 1700 Caché 18MB, LGA-1700, Graficos Intel UHD 730, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/336763/procesador-intel-core-i5-12400-4-4ghz-18mb-1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2064,12 +2064,12 @@
       "shippingIncluded": false,
       "amount": 654.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i5-12400F 2.50|4.40GHZ 18MB 1700, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/337674/procesador-intel-core-i5-12400f-2-50-4-40ghz-18mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2084,12 +2084,12 @@
       "shippingIncluded": false,
       "amount": 802.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i5-14400 2.5|4.7GHz 20MB 1700, graficos Intel 730, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/349378/procesador-intel-core-i5-14400-2-5-4-7ghz-20mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2104,12 +2104,12 @@
       "shippingIncluded": false,
       "amount": 700.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i5-14400F 2.5|4.7GHz 20MB 1700, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/349379/procesador-intel-core-i5-14400f-2-5-4-7ghz-20mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2124,12 +2124,12 @@
       "shippingIncluded": false,
       "amount": 1098.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i5-14600KF 2.7|5.3GHz 24MB 1700",
         "sourceUrl": "https://www.memorykings.pe/producto/348848/procesador-intel-core-i5-14600kf-2-7-5-3ghz-24mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2144,12 +2144,12 @@
       "shippingIncluded": false,
       "amount": 1485.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i7-12700 2.1|4.9GHz 25MB 1700 graficos Intel 770, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/337384/procesador-intel-core-i7-12700-2-1-4-9ghz-25mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2164,12 +2164,12 @@
       "shippingIncluded": false,
       "amount": 1337.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i7-12700F 2.10|4.90GHZ 25MB 1700, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/336779/procesador-intel-core-i7-12700f-2-10-4-90ghz-25mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2184,12 +2184,12 @@
       "shippingIncluded": false,
       "amount": 1355.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i7-12700KF 3.6|5.0GHz 25MB 1700",
         "sourceUrl": "https://www.memorykings.pe/producto/333185/procesador-intel-core-i7-12700kf-3-6-5-0ghz-25mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2204,12 +2204,12 @@
       "shippingIncluded": false,
       "amount": 1531.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i7-14700 2.10|5.40GHZ 33MB 1700, Graficos Intel UHD 770, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/349376/procesador-intel-core-i7-14700-2-10-5-40ghz-33mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2224,12 +2224,12 @@
       "shippingIncluded": false,
       "amount": 1355.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i7-14700F 2.1|5.4GHz 33MB 1700, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/349465/procesador-intel-core-i7-14700f-2-1-5-4ghz-33mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2244,12 +2244,12 @@
       "shippingIncluded": false,
       "amount": 1742.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i7-14700KF 3.4|5.6GHz 33MB 1700",
         "sourceUrl": "https://www.memorykings.pe/producto/348849/procesador-intel-core-i7-14700kf-3-4-5-6ghz-33mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2264,12 +2264,12 @@
       "shippingIncluded": false,
       "amount": 1971.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-12900 2.4|5.1GHz 30MB 1700, graficos Intel 770, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/341667/procesador-intel-core-i9-12900-2-4-5-1ghz-30mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2284,12 +2284,12 @@
       "shippingIncluded": false,
       "amount": 2006.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-12900KF 3.2|5.2GHz 30MB 1700",
         "sourceUrl": "https://www.memorykings.pe/producto/333225/procesador-intel-core-i9-12900kf-3-2-5-2ghz-30mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2304,12 +2304,12 @@
       "shippingIncluded": false,
       "amount": 2675.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-14900 2.0|5.8GHz 36MB 1700, graficos Intel 770, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/350181/procesador-intel-core-i9-14900-2-0-5-8ghz-36mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2324,12 +2324,12 @@
       "shippingIncluded": false,
       "amount": 2587.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-14900F 2.0|5.8GHz 36MB 1700, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/349797/procesador-intel-core-i9-14900f-2-0-5-8ghz-36mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2344,12 +2344,12 @@
       "shippingIncluded": false,
       "amount": 2569.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-14900K 3.2|6.0GHz 36MB 1700, graficos Intel 770",
         "sourceUrl": "https://www.memorykings.pe/producto/348852/procesador-intel-core-i9-14900k-3-2-6-0ghz-36mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2364,12 +2364,12 @@
       "shippingIncluded": false,
       "amount": 2404.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-14900KF 3.2|6.0GHz 36MB 1700",
         "sourceUrl": "https://www.memorykings.pe/producto/348853/procesador-intel-core-i9-14900kf-3-2-6-0ghz-36mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2384,12 +2384,12 @@
       "shippingIncluded": false,
       "amount": 3220.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i9-14900KS 3.2|6.2GHz 36MB 1700, Gráficos Intel 770",
         "sourceUrl": "https://www.memorykings.pe/producto/350182/procesador-intel-core-i9-14900ks-3-2-6-2ghz-36mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2404,12 +2404,12 @@
       "shippingIncluded": false,
       "amount": 700.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 5 225F 3.3|4.9GHz 20MB 1851, incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/352256/procesador-intel-core-ultra-5-225f-3-3-4-9ghz-20mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2424,12 +2424,12 @@
       "shippingIncluded": false,
       "amount": 992.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 5 245K 4.2|5.2GHz 24MB 1851, graficos Intel",
         "sourceUrl": "https://www.memorykings.pe/producto/351121/procesador-intel-core-ultra-5-245k-4-2-5-2ghz-24mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2444,12 +2444,12 @@
       "shippingIncluded": false,
       "amount": 827.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 5 245KF 4.2|5.2GHz 24MB 1851",
         "sourceUrl": "https://www.memorykings.pe/producto/351465/procesador-intel-core-ultra-5-245kf-4-2-5-2ghz",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2464,12 +2464,12 @@
       "shippingIncluded": false,
       "amount": 985.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 5 250K Plus 4.2|5.3GHz 30MB 1851 gráficos Intel",
         "sourceUrl": "https://www.memorykings.pe/producto/355776/procesador-intel-core-ultra-5-250k-plus-4-2-5-3ghz",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2484,12 +2484,12 @@
       "shippingIncluded": false,
       "amount": 1584.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 7 265 2.4|5.3GHz 30MB 1851 graficos Intel, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/352639/procesador-intel-core-ultra-7-265-2-4-5-3ghz-30mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2504,12 +2504,12 @@
       "shippingIncluded": false,
       "amount": 1531.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 7 265F 2.4|5.3GHz 30MB 1851 incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/352640/procesador-intel-core-ultra-7-265f-2-4-5-3ghz-30mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2524,12 +2524,12 @@
       "shippingIncluded": false,
       "amount": 1418.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 7 265K 3.90|5.50GHZ 30MB 1851 graficos Intel",
         "sourceUrl": "https://www.memorykings.pe/producto/351122/procesador-intel-core-ultra-7-265k-3-90-5-50ghz",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2544,12 +2544,12 @@
       "shippingIncluded": false,
       "amount": 1365.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 7 265KF 3.9|5.5GHz 30MB 1851",
         "sourceUrl": "https://www.memorykings.pe/producto/351188/procesador-intel-core-ultra-7-265kf-3-9-5-5ghz",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2584,12 +2584,12 @@
       "shippingIncluded": false,
       "amount": 2949.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 9 285K 3.7|5.7GHz 36MB graficos Intel",
         "sourceUrl": "https://www.memorykings.pe/producto/351189/procesador-intel-core-ultra-9-285k-3-7-5-7ghz-36mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2604,12 +2604,12 @@
       "shippingIncluded": false,
       "amount": 574.4466,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 8500G AM5 3.5GHz  16MB L3 6 Core",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-5-8500g-am5-3-5ghz-16mb-l3-6-core",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2624,12 +2624,12 @@
       "shippingIncluded": false,
       "amount": 708.5988,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 8600G 4.3GHz 16MB 6C AM5",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-5-8600g-4-3ghz-16mb-6c-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2644,12 +2644,12 @@
       "shippingIncluded": false,
       "amount": 870.2693999999999,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 5700X 8 core 3.4GHz 32MB Cache L3  Socket AM4",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-7-5700x-8-core-3-4ghz-32mb-cache-l3-socket-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2664,12 +2664,12 @@
       "shippingIncluded": false,
       "amount": 1633.905,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 7800X3D 5.0GHz 96MB Cache 8 Core Socket AM5",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-7-7800x3d-5-0ghz-40mb-cache-8-core-socket-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2684,12 +2684,12 @@
       "shippingIncluded": false,
       "amount": 959.7042,
       "status": "out_of_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 8700G 4.2GHz 16MB Cache 8 Core Socket AM5",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-7-8700g-4-2ghz-16mb-cache-8-core-socket-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2704,12 +2704,12 @@
       "shippingIncluded": false,
       "amount": 1437.8364,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 9700X AM5 3.8GHz 32MB 8 Core L3 Cache",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-7-9700x-am5-3-8ghz-32mb-6-core-l3-cache",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2724,12 +2724,12 @@
       "shippingIncluded": false,
       "amount": 3027.024,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 9 9950X3D AM5 4.30/5.7GHz 128MB L3 L6-Core",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-9-9950x3d-am5-4-30-5-7ghz-128mb-l3-l6-core",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2744,12 +2744,12 @@
       "shippingIncluded": false,
       "amount": 732.6774,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 5 225 3.30  4.9GHZ 20MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-5-225-3-30-4-9ghz-20mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2764,12 +2764,12 @@
       "shippingIncluded": false,
       "amount": 670.761,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 5 225F 3.30  4.9GHZ 20MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-5-225f-3-30-4-9ghz-20mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2784,12 +2784,12 @@
       "shippingIncluded": false,
       "amount": 1105.6499999999999,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 5 245K 4.2 5.20GHZ 24MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-5-245k-4-2-5-20ghz-24mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2804,12 +2804,12 @@
       "shippingIncluded": false,
       "amount": 1221.48,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 5 245KF 4.2 5.20GHZ 24MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-5-245kf-4-2-5-20ghz-24mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2824,12 +2824,12 @@
       "shippingIncluded": false,
       "amount": 1561.9499999999998,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 7 265 2.4 5.30GHZ 30MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-7-265-2-4-5-30ghz-30mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2844,12 +2844,12 @@
       "shippingIncluded": false,
       "amount": 1444.716,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 7 265F 2.4 5.30GHZ 30MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-7-265f-2-4-5-30ghz-30mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2864,12 +2864,12 @@
       "shippingIncluded": false,
       "amount": 1410.318,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 7 265K 3.9 5.50GHZ 30MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-7-265k-3-9-5-50ghz-30mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2884,12 +2884,12 @@
       "shippingIncluded": false,
       "amount": 2685.1499999999996,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 9 285 3.50 5.60GHz 40MB LGA1851",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-ultra-9-285-3-50-5-60ghz-40mb-lga1851",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2904,12 +2904,12 @@
       "shippingIncluded": false,
       "amount": 601.9649999999999,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i3-12100 3.3GHz 12MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i3-12100-3-3ghz-12mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2924,12 +2924,12 @@
       "shippingIncluded": false,
       "amount": 500.17499999999995,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i3-13100F 3.4GHz 12MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i3-13100f-3-4ghz-12mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2944,12 +2944,12 @@
       "shippingIncluded": false,
       "amount": 605.4047999999999,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i3-14100 3.5GHz 12MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i3-14100-3-5ghz-12mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2964,12 +2964,12 @@
       "shippingIncluded": false,
       "amount": 749.8763999999999,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i5-12400 2.5GHz 18MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i5-12400-2-5ghz-18mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -2984,12 +2984,12 @@
       "shippingIncluded": false,
       "amount": 842.751,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i5-14400 2.5GHz 20MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i5-14400-2-5ghz-20mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3004,12 +3004,12 @@
       "shippingIncluded": false,
       "amount": 684.5202,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i5-14400F 2.5GHz 20MB Cache LGA1700 OEM",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i5-14400f-2-5ghz-20mb-cache-lga1700-oem",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3024,12 +3024,12 @@
       "shippingIncluded": false,
       "amount": 1582.308,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i7-14700 3.4GHz 33MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i7-14700-3-4ghz-33mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3044,12 +3044,12 @@
       "shippingIncluded": false,
       "amount": 2544.75,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i9-14900 2GHz/5.8Ghz 36MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i9-14900-2ghz-5-8ghz-36mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3064,12 +3064,12 @@
       "shippingIncluded": false,
       "amount": 2242.89,
       "status": "out_of_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i9-14900K 3.2GHz 36MB Cache LGA1700",
         "sourceUrl": "https://mesajil.com/producto/procesador-intel-core-i9-14900k-3-2ghz-36mb-cache-lga1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3084,12 +3084,12 @@
       "shippingIncluded": false,
       "amount": 427.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 5500 3.6GHz 16MB AM4",
         "sourceUrl": "https://ventyweb.com/producto/procesador-amd-ryzen-5-5500-36ghz-16mb-am4/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3104,12 +3104,12 @@
       "shippingIncluded": false,
       "amount": 605.72,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 8500G 3.5GHz 16MB AM5",
         "sourceUrl": "https://ventyweb.com/producto/procesador-amd-ryzen-5-8500g-350500-ghz-6/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3124,12 +3124,12 @@
       "shippingIncluded": false,
       "amount": 744.2,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 8600G 4.3GHz 16MB AM5",
         "sourceUrl": "https://ventyweb.com/producto/procesador-amd-ryzen-5-8600g-430500-ghz-6-core-16mb-cache-am5/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3144,12 +3144,12 @@
       "shippingIncluded": false,
       "amount": 840.75,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 5700G 3.8GHz 20MB AM4",
         "sourceUrl": "https://ventyweb.com/producto/procesador-amd-ryzen-7-5700g-38ghz-8-core-20mb-am4-ult/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3164,12 +3164,12 @@
       "shippingIncluded": false,
       "amount": 1442.53,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 7700X 4.5GHz 32MB AM5",
         "sourceUrl": "https://ventyweb.com/producto/procesador-amd-ryzen-7-7700x-45ghz-8-core-32mb-cache-am5/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3184,12 +3184,12 @@
       "shippingIncluded": false,
       "amount": 1084.76,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 7 8700G 4.2GHz 16MB AM5",
         "sourceUrl": "https://ventyweb.com/producto/procesador-amd-ryzen-7-8700g-420510-ghz-8-core-16mb-cache-am5/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3204,12 +3204,12 @@
       "shippingIncluded": false,
       "amount": 642.65,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i3-14100 3.5GHz 12MB LGA1700",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-i3-14100-3547ghz-12mb-cache-lga-1700/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3224,12 +3224,12 @@
       "shippingIncluded": false,
       "amount": 823.93,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i5-12400 2.5GHz 18MB LGA1700",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-i5-12400-2544ghz-18mb-cache-lga-1700/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3244,12 +3244,12 @@
       "shippingIncluded": false,
       "amount": 778.59,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i5-14400F 2.5GHz 20MB LGA1700",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-i5-14400f-2547ghz-20mb-cache-lga-1700/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3264,12 +3264,12 @@
       "shippingIncluded": false,
       "amount": 1506.7,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core i7-14700F 2.1GHz 33MB LGA1700",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-i7-14700f-210ghz-33mb-cache-lga-1700/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3284,12 +3284,12 @@
       "shippingIncluded": false,
       "amount": 789.47,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 5 225 3.3GHz 20MB LGA1851",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-ultra-5-225-3049ghz-20mb-intel-smart-lga-1851/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3304,12 +3304,12 @@
       "shippingIncluded": false,
       "amount": 783.55,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 5 225F 3.3GHz 20MB LGA1851",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-ultra-5-225f-3349ghz-20mb-cache-lga-1851/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3324,12 +3324,12 @@
       "shippingIncluded": false,
       "amount": 1509.59,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "PROCESADOR INTEL CORE ULTRA 7 265 2.4/5.3GHZ 20MB INTEL SMART LGA 1851 - Venty",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-ultra-7-265-2453ghz-20mb-intel-smart-lga-1851/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3344,12 +3344,12 @@
       "shippingIncluded": false,
       "amount": 1577.03,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador Intel Core Ultra 7 265F 2.4GHz 30MB LGA1851",
         "sourceUrl": "https://ventyweb.com/producto/procesador-intel-core-ultra-7-265f-2453ghz-20mb-intel-smart-lga-1851/",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3364,12 +3364,12 @@
       "shippingIncluded": false,
       "amount": 668.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 5600XT 3.7|4.7GHz 32MB AM4, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/354289/procesador-amd-ryzen-5-5600xt-3-7-4-7ghz-32mb-am4",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3384,12 +3384,12 @@
       "shippingIncluded": false,
       "amount": 985.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 9600X 3.9|5.4GHz 32MB AM5, graficos Radeon",
         "sourceUrl": "https://www.memorykings.pe/producto/350620/procesador-amd-ryzen-5-9600x-3-9-5-4ghz-32mb-am5",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3404,12 +3404,12 @@
       "shippingIncluded": false,
       "amount": 1049.139,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador AMD Ryzen 5 9600X AM5 3.9GHz 32MB 6 Core 38Mb Cache",
         "sourceUrl": "https://mesajil.com/producto/procesador-amd-ryzen-7-9600x-am5-3-9ghz-32mb-6-core-38mb-cache",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -3474,1006 +3474,6 @@
       }
     },
     {
-      "id": "a3999a2b6b5275e4",
-      "cpu": "amd-ryzen-7-5700g",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 375265,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12369",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 5700G 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "35516fddc313217d",
-      "cpu": "intel-core-i7-12700k",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 539200,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12737",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i7 12700K 5.0GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "e29ae4bc35149e0e",
-      "cpu": "intel-core-i7-12700kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 574924,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12738",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i7 12700KF 5.0GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "e8ae4ed73f1d4986",
-      "cpu": "intel-core-i5-12600k",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 395368,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12796",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 12600K 4.90GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "018a9ecc6e5c8a51",
-      "cpu": "intel-core-i5-12400",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 311410,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12797",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 12400 4.4GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "e284c51707381ce6",
-      "cpu": "intel-core-i5-12400f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 260370,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12798",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 12400F 4.4GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "37391bc3cd163e77",
-      "cpu": "intel-core-i5-12600kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 344104,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12799",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 12600KF 4.90GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "67544f580f21fb84",
-      "cpu": "intel-core-i7-12700f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 545760,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12867",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i7 12700F 4.9GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "097ca067c6a1dff3",
-      "cpu": "intel-core-i9-12900kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 727250,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/12884",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 12900KF 5.2GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "759f4aff7e450c8f",
-      "cpu": "intel-core-i7-12700",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 570607,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/13281",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i7 12700 4.9GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "e41dcc76315aaabc",
-      "cpu": "amd-ryzen-7-5700x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 353136,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/13355",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 5700X 4.6GHz Turbo AM4 - No incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "2e77adbcb38e04e5",
-      "cpu": "intel-core-i3-12100",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 229957,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/13368",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i3 12100 4.3GHz Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "362795787f2937ce",
-      "cpu": "intel-core-i3-12100f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 168206,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/13369",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i3 12100F 4.3GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "dcfc3f2329d0ee01",
-      "cpu": "amd-ryzen-7-7700x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 626346,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14065",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 7700X 5.4GHz Turbo AM5 - No incluye Cooler - C/VIDEO",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "17bb2447d5d5dca6",
-      "cpu": "amd-ryzen-5-7600x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 402599,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14066",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 7600X 5.3GHz Turbo AM5 - No incluye Cooler - C/VIDEO",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "f3e3edaa6d5a53e7",
-      "cpu": "amd-ryzen-9-7900x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 720002,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14084",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 9 7900X 5.6GHz Turbo AM5 - No incluye Cooler - C/Video",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "e73d1096a3ab2311",
-      "cpu": "intel-core-i9-12900f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 723258,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14152",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 12900F 5.1GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "82683ddbe2801901",
-      "cpu": "intel-core-i9-12900",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 806550,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14153",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 12900 5.1GHz Turbo Socket 1700 Alder Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "9f1ef3466bfa8150",
-      "cpu": "amd-ryzen-5-7600",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 364177,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14309",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 7600 5.1GHz Turbo AM5 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "a572825325fdad94",
-      "cpu": "amd-ryzen-7-7700",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 576900,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14359",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 7700 5.3GHz Turbo AM5 ",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "5354c08f8ce19bdf",
-      "cpu": "amd-ryzen-7-7800x3d",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 663153,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/14664",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 7800X3D 5.0GHz Turbo AM5 - No incluye cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "60e4452c96caf7d1",
-      "cpu": "amd-ryzen-5-8600g",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 317792,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15206",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 8600G 5.0GHz Turbo AM5 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "df13af1657b930cc",
-      "cpu": "intel-core-i5-14400",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 341994,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15233",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 14400 4.7GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "2c41926f58e78eff",
-      "cpu": "intel-core-i7-14700k",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 733789,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15235",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i7 14700K 5.6GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "5e32e0a2cbc86a18",
-      "cpu": "intel-core-i7-14700f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 637631,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15236",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i7 14700F 5.4GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "1f7167f5881d47fc",
-      "cpu": "intel-core-i9-14900k",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 999008,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15237",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 14900K 6.0GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "65496b841b7ad5be",
-      "cpu": "intel-core-i9-14900kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 955975,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15238",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 14900KF 6.0GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "b756619794c37f72",
-      "cpu": "intel-core-i3-14100",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 243204,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15239",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i3 14100 4.7GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "ebf73578a5570558",
-      "cpu": "intel-core-i3-14100f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 175455,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15240",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i3 14100F 4.7GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "8f3352da61e476f6",
-      "cpu": "intel-core-i5-14400f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 303127,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15241",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 14400F 4.7GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "4a9866c1b14099a2",
-      "cpu": "intel-core-i5-14600k",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 475218,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15251",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 14600K 5.3GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "d9379763ba10ea1e",
-      "cpu": "intel-core-i5-14600kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 446841,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15252",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 14600KF 5.3GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "9225e40d85b9bf30",
-      "cpu": "intel-core-i7-14700",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 629208,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15253",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i7 14700 5.4GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "cee5ae9448163f7b",
-      "cpu": "amd-ryzen-5-8500g",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 274673,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15473",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 8500G 5.0GHz Turbo AM5 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "88930a37c3f93d4e",
-      "cpu": "amd-ryzen-7-5700",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 250306,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15474",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "fc6e033f7ba0d791",
-      "cpu": "amd-ryzen-9-5900xt",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 594206,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/15983",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 9 5900XT 4.8GHz Turbo AM4 - No incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "63060b75dca17a64",
-      "cpu": "amd-ryzen-7-9700x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 605422,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16037",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 9700X 5.5GHz Turbo AM5 - No Incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "a1c15ad14db4905f",
-      "cpu": "amd-ryzen-9-9900x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 766205,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16038",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 9 9900X 5.6GHz Turbo AM5 - No Incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "ed3e150063d226e6",
-      "cpu": "amd-ryzen-5-9600x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 424085,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16099",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 9600X 5.4GHz Turbo AM5 - No Incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "0f2c3b47c4f99055",
-      "cpu": "amd-ryzen-9-9950x",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 1128263,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16100",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 9 9950X 5.7GHz Turbo AM5 - No incluye cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "62becbde6983136e",
-      "cpu": "intel-core-i9-14900",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 1113300,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16116",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 14900 5.8GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "34dbf0a985148bf2",
-      "cpu": "intel-core-i9-14900f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 1002028,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16202",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i9 14900F 5.8GHz Turbo Socket 1700 Raptor Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "f5b83d14aff8f06a",
-      "cpu": "amd-ryzen-7-9800x3d",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 834071,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16708",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 9800X3D 5.2GHz Turbo AM5 - No Incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "964b2f4092da7e5e",
-      "cpu": "amd-ryzen-5-5600t",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 279849,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16757",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 5600T 4.5GHz Turbo AM4 + Wraith Stealth Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "1e80fd8e205f2793",
-      "cpu": "intel-core-ultra-5-245kf",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 403050,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16837",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 5 245KF 5.2Ghz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "671be5c44399f4ba",
-      "cpu": "intel-core-ultra-5-245k",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 411839,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16838",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 5 245K 5.2Ghz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "8e73e8dbc2a0c264",
-      "cpu": "intel-core-ultra-9-285k",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 1197100,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/16970",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 9 285K 5.7Ghz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "6a02457da144f06d",
-      "cpu": "intel-core-ultra-5-225",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 344050,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/17084",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 5 225 4.9Ghz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "31498cd206a8e984",
-      "cpu": "intel-core-ultra-5-225f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 303190,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/17085",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 5 225F 4.9Ghz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "f3bfa064834a342c",
-      "cpu": "intel-core-ultra-9-285",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 1108157,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/17132",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 9 285 5.6Ghz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
       "id": "9b34170dc407738d",
       "cpu": "amd-ryzen-9-9900x3d",
       "country": "AR",
@@ -4494,226 +3494,6 @@
       }
     },
     {
-      "id": "7d09cd723afcdaf6",
-      "cpu": "amd-ryzen-9-9950x3d",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 1321844,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/17172",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 9 9950X3D 5.7GHz Turbo AM5 - No Incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "fe80455187a23d66",
-      "cpu": "amd-ryzen-9-7900",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 668589,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/18579",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 9 7900 5.4GHz Turbo AM5 - Sin Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "36d8cb761490650d",
-      "cpu": "amd-ryzen-7-5800xt",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 479148,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/18813",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 5800XT 4.8GHz Turbo AM4 - No incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "12dff714d3ecee06",
-      "cpu": "intel-core-i5-14400f",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 268316,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/20110",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core i5 14400F 4.7GHz Turbo Socket 1700 Raptor Lake Tray -No Incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "1c17bf291a8f76c9",
-      "cpu": "intel-core-ultra-5-250k-plus",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 463476,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/20126",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 5 250K PLUS 5.6GHz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "cda18995a8b572bc",
-      "cpu": "intel-core-ultra-7-270k-plus",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 657832,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/20127",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador Intel Core Ultra 7 270K PLUS 5.7GHz Turbo Socket 1851 Arrow Lake",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "c19cac3c6d245e66",
-      "cpu": "amd-ryzen-9-9950x3d2",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 1800149,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/20303",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 9 9950X3D2 Dual Edition 5.6GHz Turbo AM5 - No Incluye Cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "455ddf7e47586b73",
-      "cpu": "amd-ryzen-7-5800x3d",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 675953,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/21020",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 5800X3D 4.5GHz Turbo AM4 10th Anniversary Edition",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "052869a117314c67",
-      "cpu": "amd-ryzen-7-7700x3d",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 594812,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/21104",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 7700X3D 4.5GHz Turbo AM5 - No incluye cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "eb9fe7191b2a0fa6",
-      "cpu": "amd-ryzen-5-7600x3d",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 423761,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/21105",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Producto individual",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 5 7600X3D 4.7GHz Turbo AM5 - No incluye cooler",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
-      "id": "6da64359f7bb0bb1",
-      "cpu": "amd-ryzen-7-5700ge",
-      "country": "AR",
-      "currency": "ARS",
-      "amount": 358650,
-      "store": "Compra Gamer",
-      "url": "https://compragamer.com/producto/21413",
-      "payment": "Precio especial · transferencia o depósito",
-      "condition": "Incluye disipador Wraith Stealth",
-      "status": "in_stock",
-      "checkedAt": "2026-12-11",
-      "shippingIncluded": false,
-      "evidence": {
-        "title": "Procesador AMD Ryzen 7 5700GE 4.6GHz Turbo AM4 + Wraith Stealth Cooler OEM",
-        "sourceUrl": "https://static.compragamer.com/productos",
-        "retrievedAt": "2026-12-11",
-        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
-      }
-    },
-    {
       "id": "b1eb3c6586659f14",
       "cpu": "intel-core-i3-12100",
       "country": "PE",
@@ -4724,12 +3504,12 @@
       "shippingIncluded": false,
       "amount": 528.0,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core i3-12100 4.3GHZ 12MB 1700, graficos Intel UHD 730, incluye Fan-Cooler.",
         "sourceUrl": "https://www.memorykings.pe/producto/337383/procesador-intel-core-i3-12100-4-3ghz-12mb-1700",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
       }
     },
@@ -4744,13 +3524,1233 @@
       "shippingIncluded": false,
       "amount": 763.5,
       "status": "in_stock",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "payment": "Precio estructurado; confirma modalidad en la tienda",
       "evidence": {
         "title": "Procesador INTEL Core Ultra 5 225 3.3|4.9GHz 20MB 1851, graficos Intel, Incluye Fan-Cooler",
         "sourceUrl": "https://www.memorykings.pe/producto/352255/procesador-intel-core-ultra-5-225-3-3-4-9ghz-20mb",
-        "retrievedAt": "2026-12-11",
+        "retrievedAt": "2026-12-12",
         "method": "Product/Offer JSON-LD: modelo, moneda y disponibilidad exactos"
+      }
+    },
+    {
+      "id": "a3999a2b6b5275e4",
+      "cpu": "amd-ryzen-7-5700g",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 375265,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12369",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 5700G 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "35516fddc313217d",
+      "cpu": "intel-core-i7-12700k",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 539200,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12737",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i7 12700K 5.0GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "e29ae4bc35149e0e",
+      "cpu": "intel-core-i7-12700kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 574924,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12738",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i7 12700KF 5.0GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "e8ae4ed73f1d4986",
+      "cpu": "intel-core-i5-12600k",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 395368,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12796",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 12600K 4.90GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "018a9ecc6e5c8a51",
+      "cpu": "intel-core-i5-12400",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 311410,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12797",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 12400 4.4GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "e284c51707381ce6",
+      "cpu": "intel-core-i5-12400f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 260370,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12798",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 12400F 4.4GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "37391bc3cd163e77",
+      "cpu": "intel-core-i5-12600kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 344104,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12799",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 12600KF 4.90GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "67544f580f21fb84",
+      "cpu": "intel-core-i7-12700f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 545760,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12867",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i7 12700F 4.9GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "097ca067c6a1dff3",
+      "cpu": "intel-core-i9-12900kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 727250,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/12884",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 12900KF 5.2GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "759f4aff7e450c8f",
+      "cpu": "intel-core-i7-12700",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 570607,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/13281",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i7 12700 4.9GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "e41dcc76315aaabc",
+      "cpu": "amd-ryzen-7-5700x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 353136,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/13355",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 5700X 4.6GHz Turbo AM4 - No incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "2e77adbcb38e04e5",
+      "cpu": "intel-core-i3-12100",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 229957,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/13368",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i3 12100 4.3GHz Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "362795787f2937ce",
+      "cpu": "intel-core-i3-12100f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 168206,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/13369",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i3 12100F 4.3GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "dcfc3f2329d0ee01",
+      "cpu": "amd-ryzen-7-7700x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 626346,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14065",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 7700X 5.4GHz Turbo AM5 - No incluye Cooler - C/VIDEO",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "17bb2447d5d5dca6",
+      "cpu": "amd-ryzen-5-7600x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 402599,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14066",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 7600X 5.3GHz Turbo AM5 - No incluye Cooler - C/VIDEO",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "f3e3edaa6d5a53e7",
+      "cpu": "amd-ryzen-9-7900x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 720002,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14084",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 7900X 5.6GHz Turbo AM5 - No incluye Cooler - C/Video",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "e73d1096a3ab2311",
+      "cpu": "intel-core-i9-12900f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 723258,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14152",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 12900F 5.1GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "82683ddbe2801901",
+      "cpu": "intel-core-i9-12900",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 806550,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14153",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 12900 5.1GHz Turbo Socket 1700 Alder Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "9f1ef3466bfa8150",
+      "cpu": "amd-ryzen-5-7600",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 364177,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14309",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 7600 5.1GHz Turbo AM5 + Wraith Stealth Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "a572825325fdad94",
+      "cpu": "amd-ryzen-7-7700",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 576900,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14359",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 7700 5.3GHz Turbo AM5 ",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "5354c08f8ce19bdf",
+      "cpu": "amd-ryzen-7-7800x3d",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 663153,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/14664",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 7800X3D 5.0GHz Turbo AM5 - No incluye cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "60e4452c96caf7d1",
+      "cpu": "amd-ryzen-5-8600g",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 317792,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15206",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 8600G 5.0GHz Turbo AM5 + Wraith Stealth Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "df13af1657b930cc",
+      "cpu": "intel-core-i5-14400",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 341994,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15233",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 14400 4.7GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "2c41926f58e78eff",
+      "cpu": "intel-core-i7-14700k",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 733789,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15235",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i7 14700K 5.6GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "5e32e0a2cbc86a18",
+      "cpu": "intel-core-i7-14700f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 637631,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15236",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i7 14700F 5.4GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "1f7167f5881d47fc",
+      "cpu": "intel-core-i9-14900k",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 999008,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15237",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 14900K 6.0GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "65496b841b7ad5be",
+      "cpu": "intel-core-i9-14900kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 955975,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15238",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 14900KF 6.0GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "b756619794c37f72",
+      "cpu": "intel-core-i3-14100",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 243204,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15239",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i3 14100 4.7GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "ebf73578a5570558",
+      "cpu": "intel-core-i3-14100f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 175455,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15240",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i3 14100F 4.7GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "8f3352da61e476f6",
+      "cpu": "intel-core-i5-14400f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 303127,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15241",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 14400F 4.7GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "4a9866c1b14099a2",
+      "cpu": "intel-core-i5-14600k",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 475218,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15251",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 14600K 5.3GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "d9379763ba10ea1e",
+      "cpu": "intel-core-i5-14600kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 446841,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15252",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 14600KF 5.3GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "9225e40d85b9bf30",
+      "cpu": "intel-core-i7-14700",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 629208,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15253",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i7 14700 5.4GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "cee5ae9448163f7b",
+      "cpu": "amd-ryzen-5-8500g",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 274673,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15473",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 8500G 5.0GHz Turbo AM5 + Wraith Stealth Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "88930a37c3f93d4e",
+      "cpu": "amd-ryzen-7-5700",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 250306,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15474",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 5700 4.6GHz Turbo AM4 + Wraith Stealth Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "fc6e033f7ba0d791",
+      "cpu": "amd-ryzen-9-5900xt",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 594206,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/15983",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 5900XT 4.8GHz Turbo AM4 - No incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "63060b75dca17a64",
+      "cpu": "amd-ryzen-7-9700x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 605422,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16037",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 9700X 5.5GHz Turbo AM5 - No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "a1c15ad14db4905f",
+      "cpu": "amd-ryzen-9-9900x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 766205,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16038",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 9900X 5.6GHz Turbo AM5 - No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "ed3e150063d226e6",
+      "cpu": "amd-ryzen-5-9600x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 424085,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16099",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 9600X 5.4GHz Turbo AM5 - No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "0f2c3b47c4f99055",
+      "cpu": "amd-ryzen-9-9950x",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 1128263,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16100",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 9950X 5.7GHz Turbo AM5 - No incluye cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "62becbde6983136e",
+      "cpu": "intel-core-i9-14900",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 1113300,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16116",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 14900 5.8GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "34dbf0a985148bf2",
+      "cpu": "intel-core-i9-14900f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 1002028,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16202",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i9 14900F 5.8GHz Turbo Socket 1700 Raptor Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "f5b83d14aff8f06a",
+      "cpu": "amd-ryzen-7-9800x3d",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 834071,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16708",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 9800X3D 5.2GHz Turbo AM5 - No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "964b2f4092da7e5e",
+      "cpu": "amd-ryzen-5-5600t",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 279849,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16757",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 5600T 4.5GHz Turbo AM4 + Wraith Stealth Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "1e80fd8e205f2793",
+      "cpu": "intel-core-ultra-5-245kf",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 403050,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16837",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 5 245KF 5.2Ghz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "671be5c44399f4ba",
+      "cpu": "intel-core-ultra-5-245k",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 411839,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16838",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 5 245K 5.2Ghz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "8e73e8dbc2a0c264",
+      "cpu": "intel-core-ultra-9-285k",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 1197100,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/16970",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 9 285K 5.7Ghz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "6a02457da144f06d",
+      "cpu": "intel-core-ultra-5-225",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 344050,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/17084",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 5 225 4.9Ghz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "31498cd206a8e984",
+      "cpu": "intel-core-ultra-5-225f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 303190,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/17085",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 5 225F 4.9Ghz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "f3bfa064834a342c",
+      "cpu": "intel-core-ultra-9-285",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 1108157,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/17132",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 9 285 5.6Ghz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "7d09cd723afcdaf6",
+      "cpu": "amd-ryzen-9-9950x3d",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 1321844,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/17172",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 9950X3D 5.7GHz Turbo AM5 - No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "fe80455187a23d66",
+      "cpu": "amd-ryzen-9-7900",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 668589,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/18579",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 7900 5.4GHz Turbo AM5 - Sin Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "36d8cb761490650d",
+      "cpu": "amd-ryzen-7-5800xt",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 479148,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/18813",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 5800XT 4.8GHz Turbo AM4 - No incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "12dff714d3ecee06",
+      "cpu": "intel-core-i5-14400f",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 268316,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/20110",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core i5 14400F 4.7GHz Turbo Socket 1700 Raptor Lake Tray -No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "1c17bf291a8f76c9",
+      "cpu": "intel-core-ultra-5-250k-plus",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 463476,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/20126",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 5 250K PLUS 5.6GHz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "cda18995a8b572bc",
+      "cpu": "intel-core-ultra-7-270k-plus",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 657832,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/20127",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador Intel Core Ultra 7 270K PLUS 5.7GHz Turbo Socket 1851 Arrow Lake",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "c19cac3c6d245e66",
+      "cpu": "amd-ryzen-9-9950x3d2",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 1800149,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/20303",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 9 9950X3D2 Dual Edition 5.6GHz Turbo AM5 - No Incluye Cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "455ddf7e47586b73",
+      "cpu": "amd-ryzen-7-5800x3d",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 675953,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/21020",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 5800X3D 4.5GHz Turbo AM4 10th Anniversary Edition",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "052869a117314c67",
+      "cpu": "amd-ryzen-7-7700x3d",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 594812,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/21104",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 7700X3D 4.5GHz Turbo AM5 - No incluye cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "eb9fe7191b2a0fa6",
+      "cpu": "amd-ryzen-5-7600x3d",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 423761,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/21105",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Producto individual",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 5 7600X3D 4.7GHz Turbo AM5 - No incluye cooler",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
+      }
+    },
+    {
+      "id": "6da64359f7bb0bb1",
+      "cpu": "amd-ryzen-7-5700ge",
+      "country": "AR",
+      "currency": "ARS",
+      "amount": 358650,
+      "store": "Compra Gamer",
+      "url": "https://compragamer.com/producto/21413",
+      "payment": "Precio especial · transferencia o depósito",
+      "condition": "Incluye disipador Wraith Stealth",
+      "status": "in_stock",
+      "checkedAt": "2026-12-12",
+      "shippingIncluded": false,
+      "evidence": {
+        "title": "Procesador AMD Ryzen 7 5700GE 4.6GHz Turbo AM4 + Wraith Stealth Cooler OEM",
+        "sourceUrl": "https://static.compragamer.com/productos",
+        "retrievedAt": "2026-12-12",
+        "method": "Catálogo público: categoría CPU, precioEspecial con impuestos, modelo exacto y stock"
       }
     }
   ]
