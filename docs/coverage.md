@@ -28,7 +28,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 7 9700X | 65 | 32 | 0 | 12 | 18 | 1 | PE, MX, AR |
 | Ryzen 5 9600X | 59 | 28 | 0 | 12 | 15 | 1 | PE, MX, AR |
 | Ryzen 7 8700G | 78 | 60 | 0 | 28 | 21 | 2 | PE, AR, CL |
-| Ryzen 5 8600G | 78 | 60 | 0 | 28 | 21 | 1 | PE, MX, AR, BR, CL |
+| Ryzen 5 8600G | 78 | 60 | 0 | 28 | 21 | 1 | PE, MX, AR, CL |
 | Ryzen 5 8500G | 28 | 23 | 0 | 14 | 17 | 1 | PE, MX, AR |
 | Ryzen 9 7950X3D | 48 | 37 | 0 | 8 | 19 | 1 | Sin oferta verificada |
 | Ryzen 9 7950X | 53 | 77 | 0 | 10 | 19 | 1 | Sin oferta verificada |
