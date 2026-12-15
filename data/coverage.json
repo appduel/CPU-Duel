@@ -65,8 +65,7 @@
       "synthetic": 13,
       "videos": 2,
       "countriesWithPrice": [
-        "PE",
-        "AR"
+        "PE"
       ],
       "measuredHighLoad": true
     },
@@ -200,7 +199,6 @@
       "countriesWithPrice": [
         "PE",
         "MX",
-        "AR",
         "CL"
       ],
       "measuredHighLoad": true
@@ -702,8 +700,7 @@
       "synthetic": 11,
       "videos": 1,
       "countriesWithPrice": [
-        "PE",
-        "AR"
+        "PE"
       ],
       "measuredHighLoad": false
     },
@@ -745,9 +742,7 @@
       "igpu": 0,
       "synthetic": 11,
       "videos": 0,
-      "countriesWithPrice": [
-        "AR"
-      ],
+      "countriesWithPrice": [],
       "measuredHighLoad": false
     },
     {

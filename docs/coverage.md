@@ -20,7 +20,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Modelo | Juegos | Apps de laboratorio | Apps públicas | iGPU | Sintéticas | Videos | Países con precio |
 |---|---:|---:|---:|---:|---:|---:|---|
 | Ryzen 9 9950X3D2 Dual Edition | 25 | 36 | 0 | 4 | 13 | 2 | AR |
-| Ryzen 9 9950X3D | 31 | 38 | 0 | 8 | 13 | 2 | PE, AR |
+| Ryzen 9 9950X3D | 31 | 38 | 0 | 8 | 13 | 2 | PE |
 | Ryzen 9 9950X | 68 | 29 | 0 | 12 | 15 | 5 | PE, AR |
 | Ryzen 9 9900X3D | 35 | 17 | 0 | 8 | 13 | 1 | PE, AR |
 | Ryzen 9 9900X | 50 | 25 | 0 | 12 | 15 | 1 | PE, AR |
@@ -28,7 +28,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 7 9700X | 65 | 32 | 0 | 12 | 18 | 1 | PE, MX, AR |
 | Ryzen 5 9600X | 59 | 28 | 0 | 12 | 15 | 1 | PE, MX, AR |
 | Ryzen 7 8700G | 78 | 60 | 0 | 28 | 21 | 2 | PE, AR, CL |
-| Ryzen 5 8600G | 78 | 60 | 0 | 28 | 21 | 1 | PE, MX, AR, CL |
+| Ryzen 5 8600G | 78 | 60 | 0 | 28 | 21 | 1 | PE, MX, CL |
 | Ryzen 5 8500G | 28 | 23 | 0 | 14 | 17 | 1 | PE, MX, AR |
 | Ryzen 9 7950X3D | 48 | 37 | 0 | 8 | 19 | 1 | Sin oferta verificada |
 | Ryzen 9 7950X | 53 | 77 | 0 | 10 | 19 | 1 | Sin oferta verificada |
@@ -62,10 +62,10 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 7 5700 | 0 | 0 | 0 | 0 | 11 | 2 | PE, MX, AR |
 | Ryzen 5 5605GE | 0 | 0 | 0 | 0 | 0 | 0 | Sin oferta verificada |
 | Ryzen 5 5605G | 0 | 0 | 0 | 0 | 0 | 0 | Sin oferta verificada |
-| Ryzen 5 5600XT | 0 | 0 | 0 | 0 | 11 | 1 | PE, AR |
+| Ryzen 5 5600XT | 0 | 0 | 0 | 0 | 11 | 1 | PE |
 | Ryzen 5 5600X3D | 0 | 0 | 0 | 0 | 11 | 2 | Sin oferta verificada |
 | Ryzen 5 5600X | 133 | 116 | 0 | 0 | 21 | 4 | MX |
-| Ryzen 5 5600T | 0 | 0 | 0 | 0 | 11 | 0 | AR |
+| Ryzen 5 5600T | 0 | 0 | 0 | 0 | 11 | 0 | Sin oferta verificada |
 | Ryzen 5 5600GT | 0 | 0 | 2 | 15 | 11 | 4 | MX, BR |
 | Ryzen 5 5600GE | 0 | 0 | 0 | 0 | 11 | 1 | AR |
 | Ryzen 5 5600G | 69 | 79 | 0 | 16 | 17 | 5 | Sin oferta verificada |
