@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "countries": {
     "PE": {
-      "offers": 98,
+      "offers": 99,
       "models": 60
     },
     "MX": {
@@ -10,8 +10,8 @@
       "models": 29
     },
     "AR": {
-      "offers": 78,
-      "models": 65
+      "offers": 79,
+      "models": 66
     },
     "BR": {
       "offers": 9,
