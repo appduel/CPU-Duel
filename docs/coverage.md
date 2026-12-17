@@ -107,7 +107,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Core i5-14600 | 0 | 0 | 0 | 0 | 11 | 1 | Sin oferta verificada |
 | Core i5-14500 | 25 | 12 | 0 | 4 | 13 | 1 | Sin oferta verificada |
 | Core i5-14400F | 0 | 0 | 1 | 0 | 11 | 1 | PE, MX, AR |
-| Core i5-14400 | 0 | 0 | 1 | 0 | 11 | 1 | PE, AR, BR |
+| Core i5-14400 | 0 | 0 | 1 | 0 | 11 | 1 | PE, AR |
 | Core i3-14100F | 0 | 0 | 0 | 0 | 11 | 1 | PE, AR |
 | Core i3-14100 | 20 | 12 | 0 | 4 | 13 | 1 | PE, AR, CL |
 | Core i9-13900KS | 28 | 37 | 1 | 0 | 17 | 1 | Sin oferta verificada |
