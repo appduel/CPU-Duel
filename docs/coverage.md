@@ -20,7 +20,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Modelo | Juegos | Apps de laboratorio | Apps públicas | iGPU | Sintéticas | Videos | Países con precio |
 |---|---:|---:|---:|---:|---:|---:|---|
 | Ryzen 9 9950X3D2 Dual Edition | 25 | 36 | 0 | 4 | 13 | 2 | AR |
-| Ryzen 9 9950X3D | 31 | 38 | 0 | 8 | 13 | 2 | PE |
+| Ryzen 9 9950X3D | 31 | 38 | 0 | 8 | 13 | 2 | PE, AR |
 | Ryzen 9 9950X | 68 | 29 | 0 | 12 | 15 | 5 | PE, AR |
 | Ryzen 9 9900X3D | 35 | 17 | 0 | 8 | 13 | 1 | PE, AR |
 | Ryzen 9 9900X | 50 | 25 | 0 | 12 | 15 | 1 | PE, AR |
@@ -65,12 +65,12 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 5 5600XT | 0 | 0 | 0 | 0 | 11 | 1 | PE |
 | Ryzen 5 5600X3D | 0 | 0 | 0 | 0 | 11 | 2 | Sin oferta verificada |
 | Ryzen 5 5600X | 133 | 116 | 0 | 0 | 21 | 4 | MX |
-| Ryzen 5 5600T | 0 | 0 | 0 | 0 | 11 | 0 | Sin oferta verificada |
+| Ryzen 5 5600T | 0 | 0 | 0 | 0 | 11 | 0 | AR |
 | Ryzen 5 5600GT | 0 | 0 | 2 | 15 | 11 | 4 | MX, BR |
 | Ryzen 5 5600GE | 0 | 0 | 0 | 0 | 11 | 1 | AR |
 | Ryzen 5 5600G | 69 | 79 | 0 | 16 | 17 | 5 | Sin oferta verificada |
 | Ryzen 5 5600F | 0 | 0 | 0 | 0 | 11 | 2 | Sin oferta verificada |
-| Ryzen 5 5600 | 51 | 35 | 0 | 0 | 17 | 5 | AR |
+| Ryzen 5 5600 | 51 | 35 | 0 | 0 | 17 | 5 | PE, AR |
 | Ryzen 5 5500X3D | 3 | 0 | 0 | 0 | 11 | 3 | Sin oferta verificada |
 | Ryzen 5 5500GT | 0 | 0 | 0 | 19 | 11 | 3 | Sin oferta verificada |
 | Ryzen 5 5500F | 0 | 0 | 0 | 0 | 2 | 1 | Sin oferta verificada |
@@ -145,4 +145,4 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Core i9-12900KS | 14 | 52 | 0 | 4 | 11 | 1 | Sin oferta verificada |
 | Core i5-12500 | 14 | 40 | 0 | 0 | 11 | 4 | Sin oferta verificada |
 | Core i5-12600 | 0 | 0 | 0 | 0 | 11 | 1 | Sin oferta verificada |
-| Ryzen 7 9850X3D | 26 | 7 | 0 | 0 | 0 | 0 | PE |
+| Ryzen 7 9850X3D | 26 | 7 | 0 | 0 | 0 | 0 | PE, AR |
