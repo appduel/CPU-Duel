@@ -102,7 +102,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Core i7-14700K | 87 | 50 | 2 | 20 | 21 | 3 | AR |
 | Core i7-14700F | 5 | 4 | 1 | 0 | 14 | 2 | PE, MX, AR |
 | Core i7-14700 | 0 | 0 | 1 | 0 | 11 | 1 | PE, AR, BR |
-| Core i5-14600KF | 36 | 1 | 2 | 0 | 11 | 1 | PE, AR |
+| Core i5-14600KF | 36 | 1 | 2 | 0 | 11 | 1 | PE, AR, BR |
 | Core i5-14600K | 87 | 48 | 0 | 20 | 21 | 1 | AR |
 | Core i5-14600 | 0 | 0 | 0 | 0 | 11 | 1 | Sin oferta verificada |
 | Core i5-14500 | 25 | 12 | 0 | 4 | 13 | 1 | Sin oferta verificada |
