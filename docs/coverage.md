@@ -48,7 +48,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 5 7400F | 0 | 0 | 0 | 0 | 11 | 2 | Sin oferta verificada |
 | Ryzen 5 7400 | 0 | 0 | 0 | 0 | 11 | 0 | Sin oferta verificada |
 | Ryzen 9 5950X | 92 | 91 | 0 | 0 | 17 | 2 | Sin oferta verificada |
-| Ryzen 9 5900XT | 0 | 0 | 0 | 0 | 11 | 2 | AR |
+| Ryzen 9 5900XT | 0 | 0 | 0 | 0 | 11 | 2 | PE, AR |
 | Ryzen 9 5900X | 83 | 91 | 0 | 0 | 17 | 3 | Sin oferta verificada |
 | Ryzen 7 5800XT | 0 | 0 | 1 | 0 | 11 | 2 | PE, MX, AR |
 | Ryzen 7 5800X3D | 115 | 100 | 0 | 0 | 21 | 3 | PE, MX, AR |
