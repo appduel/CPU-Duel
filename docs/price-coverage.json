@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "countries": {
     "PE": {
       "offers": 111,
@@ -10,12 +10,12 @@
       "models": 29
     },
     "AR": {
-      "offers": 82,
+      "offers": 81,
       "models": 69
     },
     "BR": {
-      "offers": 7,
-      "models": 7
+      "offers": 8,
+      "models": 8
     },
     "CL": {
       "offers": 9,
