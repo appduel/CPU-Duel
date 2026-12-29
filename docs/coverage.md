@@ -38,7 +38,7 @@ Los contadores son registros disponibles, no certifican que todos los pares comp
 | Ryzen 7 7800X3D | 94 | 68 | 0 | 20 | 24 | 3 | PE, MX, AR |
 | Ryzen 7 7700X3D | 25 | 13 | 0 | 4 | 13 | 1 | PE, AR, CL |
 | Ryzen 7 7700X | 90 | 87 | 0 | 18 | 19 | 1 | PE, AR |
-| Ryzen 7 7700 | 105 | 92 | 0 | 20 | 24 | 2 | MX, AR |
+| Ryzen 7 7700 | 105 | 92 | 0 | 20 | 24 | 2 | PE, MX, AR |
 | Ryzen 5 7600X3D | 29 | 12 | 0 | 8 | 13 | 1 | PE, AR |
 | Ryzen 5 7600X | 115 | 100 | 0 | 22 | 21 | 1 | PE, AR |
 | Ryzen 5 7600 | 42 | 63 | 0 | 8 | 17 | 1 | PE, MX, AR |
